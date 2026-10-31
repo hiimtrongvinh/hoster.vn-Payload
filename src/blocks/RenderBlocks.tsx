@@ -31,13 +31,11 @@ const blockComponents: Record<string, React.ComponentType<any>> = {
 const fullWidthBlocks = ['heroSlider', 'services', 'policies', 'whyUs', 'news']
 
 export const RenderBlocks: React.FC<{
-  blocks: NonNullable<Page['layout']>[number][]
+  blocks?: NonNullable<Page['layout']>[number][] | null
 }> = (props) => {
   const { blocks } = props
 
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (!hasBlocks) return null
+  if (!blocks || !Array.isArray(blocks) || blocks.length === 0) return null
 
   return (
     <Fragment>
