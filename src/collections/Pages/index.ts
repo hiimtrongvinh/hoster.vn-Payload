@@ -12,6 +12,11 @@ import { slugField } from 'payload'
 import { populatePublishedAt } from '../../hooks/populatePublishedAt'
 import { generatePreviewPath } from '../../utilities/generatePreviewPath'
 import { revalidateDelete, revalidatePage } from './hooks/revalidatePage'
+import { HeroSlider } from '../../blocks/HeroSlider/config'
+import { Services } from '../../blocks/Services/config'
+import { Policies } from '../../blocks/Policies/config'
+import { WhyUs } from '../../blocks/WhyUs/config'
+import { News } from '../../blocks/News/config'
 
 import {
   MetaDescriptionField,
@@ -72,9 +77,7 @@ export const Pages: CollectionConfig<'pages'> = {
             {
               name: 'layout',
               type: 'blocks',
-              blocks: [CallToAction, Content, MediaBlock, Archive, FormBlock],
-              required: true,
-              admin: {
+              blocks: [HeroSlider, Services, Policies, WhyUs, News, CallToAction, Content, MediaBlock, Archive, FormBlock], admin: {
                 initCollapsed: true,
               },
             },
