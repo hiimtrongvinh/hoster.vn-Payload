@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Hoster.vn – Xem trước 3 phong cách</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0
+        }
+
+        body {
+            font: 600 14px system-ui, sans-serif;
+            background: #111;
+            height: 100vh;
+            display: flex;
+            flex-direction: column
+        }
+
+        .bar {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            padding: 10px 14px;
+            background: #111;
+            color: #fff;
+            flex-wrap: wrap
+        }
+
+        .bar button {
+            background: #2a2a2a;
+            color: #fff;
+            border: 0;
+            padding: 9px 16px;
+            border-radius: 99px;
+            cursor: pointer;
+            font: inherit
+        }
+
+        .bar button.on {
+            background: #fc9a19
+        }
+
+        .bar a {
+            margin-left: auto;
+            color: #fc9a19;
+            text-decoration: none
+        }
+
+        iframe {
+            flex: 1;
+            border: 0;
+            width: 100%;
+            background: #fff;
+            display: none
+        }
+
+        iframe.on {
+            display: block
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bar"><button class="on" data-i="1">Mẫu 1 · An toàn, chuyên nghiệp</button><button data-i="2">Mẫu 2 ·
+            Hiện đại, công nghệ</button><button data-i="3">Mẫu 3 · Thân thiện, năng động</button><a id="op" href="mau-1"
+            target="_blank">Mở toàn trang ↗</a></div>
+    <iframe id="f1" title="Mẫu 1 – An toàn, chuyên nghiệp" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;vi&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+    &lt;title&gt;Hoster.vn – Mẫu 1 – An toàn, chuyên nghiệp&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;700&amp;family=Nunito:wght@600;800;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+    :root{--o:#fc9a19;--od:#e5830a}
+    body{font:16px/1.65 var(--f);color:var(--tx);background:var(--bg);overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .w{max-width:1180px;margin:auto;padding:0 24px}
+    section{padding:var(--sp) 0;position:relative}
+    h2{font:var(--hw) clamp(26px,3.4vw,40px)/1.2 var(--fh);text-align:center;margin-bottom:12px}
+    .sub{text-align:center;color:var(--mu);max-width:620px;margin:0 auto 44px}
+    .btn{display:inline-block;background:var(--o);color:var(--bt);padding:13px 28px;border-radius:var(--r);font:700 15px var(--f);border:0;cursor:pointer;transition:.25s}
+    .btn:hover{background:var(--od);transform:translateY(-2px)}
+    .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+    .hd{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+    .hdi{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+    .lg img{height:40px}nav{display:flex;gap:22px;font-size:14.5px;font-weight:600}nav a:hover{color:var(--o)}
+    .mb{display:none;background:0;border:0;font-size:26px;color:inherit;cursor:pointer}
+    .hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;min-height:100vh;padding-top:110px;padding-bottom:70px;position:relative;z-index:1}
+    .hero{padding:0;overflow:hidden}
+    .hero h1{font:var(--hw) clamp(32px,4.6vw,56px)/1.12 var(--fh);letter-spacing:-.02em}
+    .hero h1 b{color:var(--o)}.hero p{margin:18px 0 26px;color:var(--mu);font-size:18px;max-width:520px}
+    .dm{display:flex;max-width:520px;background:var(--cd);border:var(--bd);border-radius:var(--r);overflow:hidden;padding:5px}
+    .dm input{flex:1;min-width:0;border:0;background:0;padding:0 14px;font:inherit;color:var(--tx);outline:0}
+    .tr{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:13.5px;font-weight:600;color:var(--mu)}
+    .tr i{color:var(--o);font-style:normal;margin-right:6px}
+    .hv{max-height:480px;margin:auto}
+    .card{background:var(--cd);border:var(--bd);border-radius:var(--cr);padding:30px;transition:.3s;display:block}
+    .sv{text-align:center}.sv img{width:46px;height:46px;margin:0 auto 14px;transition:.3s}
+    .sv h3,.pl h3,.po h3,.nw h3{font:700 18px var(--fh)}.sv p,.po p{color:var(--mu);font-size:14.5px;margin-top:6px}
+    .pl{position:relative}.pl .pr{font:var(--hw) 34px var(--fh);margin:10px 0}.pl small{font-size:14px;color:var(--mu);font-weight:500}
+    .pl ul{list-style:none;margin:16px 0 24px}.pl li{padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:15px}.pl li:before{content:&quot;✓ &quot;;color:var(--o);font-weight:800}
+    .tag{position:absolute;top:-13px;right:20px;background:var(--o);color:#fff;font:700 12px var(--f);padding:4px 14px;border-radius:99px;font-style:normal}
+    .nt{text-align:center;color:var(--mu);font-size:13px;margin-top:18px}
+    .wy{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.wy h2{text-align:left}.wy p{color:var(--mu);margin:8px 0 24px}
+    .pg{display:grid;grid-template-columns:1fr 1fr;gap:18px}.po img{width:58px;height:58px;object-fit:contain;margin-bottom:12px}.po{padding:24px}
+    .fq{max-width:800px;margin:auto;display:grid;gap:12px}
+    details{background:var(--cd);border:var(--bd);border-radius:calc(var(--cr)*.7);padding:18px 24px}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    summary:after{content:&quot;+&quot;;color:var(--o);font-size:22px;line-height:1}details[open] summary:after{content:&quot;–&quot;}details p{color:var(--mu);margin-top:10px}
+    .tm blockquote{font-size:15.5px}.tm figcaption{display:flex;gap:12px;align-items:center;margin-top:18px}
+    .av{width:44px;height:44px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-weight:800}
+    .tm small{display:block;color:var(--mu)}
+    .nw{padding:0;overflow:hidden}.nw img{width:100%;height:170px;object-fit:cover}.nw div{padding:20px}.nw small{color:var(--o);font-weight:700}.nw h3{font-size:16px;margin-top:4px}
+    .cb{text-align:center;padding:56px 24px;border-radius:var(--cr);background:var(--o);color:#fff}.cb h2{color:#fff;-webkit-text-fill-color:#fff}.cb p{margin-bottom:24px;opacity:.95}
+    .cb .btn{background:#fff;color:#111;margin:4px}.cb .btn.gh{background:transparent;color:#fff;border:2px solid #fff}
+    .ft{padding:70px 0 26px;color:var(--tx);position:relative}.ft .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;font-size:14.5px}
+    .ft h4{font:700 17px var(--fh);margin-bottom:12px}.ft li{list-style:none;padding:3px 0}.ft a:hover{color:var(--o)}.ft p{margin-bottom:6px}
+    .ft .cp{margin-top:34px;padding-top:18px;border-top:1px solid rgba(128,128,128,.25);font-size:13px;opacity:.8}
+    .fl{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}
+    .fl a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--o);color:#fff;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+    .top{opacity:0;pointer-events:none;transition:.3s}.top.on{opacity:1;pointer-events:auto}
+    .ph{animation:pl 2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(252,154,25,.6)}100%{box-shadow:0 0 0 18px transparent}}
+    @keyframes fl{50%{transform:translateY(-14px) rotate(1deg)}}@keyframes mv{to{border-radius:60% 40% 40% 60%/40% 60% 40% 60%;transform:rotate(12deg)}}
+    
+    /* ===== MẪU 1: AN TOÀN, CHUYÊN NGHIỆP, SẠCH SẼ ===== */
+    .t1{--bg:#fff;--tx:#2b2f3a;--mu:#667085;--cd:#fff;--bd:1px solid #e6e9ef;--cr:12px;--r:6px;--bt:#fff;--f:Montserrat,sans-serif;--fh:Montserrat,sans-serif;--hw:700;--sp:88px}
+    .t1 .hd{background:#fff;border-bottom:1px solid #eef0f4}.t1 .hd.sc{box-shadow:0 4px 24px rgba(16,24,40,.08)}
+    .t1 .hero{background:#fff url(&quot;hoster/banner-slider.jpg&quot;) no-repeat right top/auto 100%}
+    .t1 .dm{box-shadow:0 8px 30px rgba(16,24,40,.08)}
+    .t1 .rv{opacity:1;transform:none}.t1 .alt{background:#f6f7f9}
+    .t1 .sv:hover{background:var(--o);border-color:var(--o);color:#fff}.t1 .sv:hover img{filter:brightness(0) invert(1)}.t1 .sv:hover p{color:#fff}
+    .t1 .hot{border:2px solid var(--o);box-shadow:0 14px 40px rgba(252,154,25,.18)}
+    .t1 .ft{background:#fff5e6}.t1 .fl a{box-shadow:0 6px 16px rgba(16,24,40,.2)}
+    
+    /* ===== MẪU 2: HIỆN ĐẠI, CÔNG NGHỆ, TƯƠNG LAI ===== */
+    .t2{--bg:#070a12;--tx:#d9deea;--mu:#8b96ad;--cd:rgba(255,255,255,.04);--bd:1px solid rgba(255,255,255,.1);--cr:16px;--r:10px;--bt:#0a0d14;--f:&#x27;Space Grotesk&#x27;,sans-serif;--fh:&#x27;Space Grotesk&#x27;,sans-serif;--hw:700;--sp:96px}
+    .t2 .hd{top:12px;left:50%;right:auto;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));border-radius:16px;background:rgba(10,13,22,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1)}
+    .t2 .hdi{padding:0 20px}.t2 .hd.sc{background:rgba(7,10,18,.88)}
+    .t2 .hero{background:radial-gradient(700px 420px at 80% 8%,rgba(252,154,25,.3),transparent 60%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px}
+    .t2 .hero .w{grid-template-columns:1fr;text-align:center;justify-items:center}.t2 .hero p,.t2 .dm{margin-left:auto;margin-right:auto}.t2 .tr{justify-content:center}
+    .t2 .hv{background:#fff;border-radius:24px;padding:20px;max-height:360px;box-shadow:0 0 0 1px rgba(252,154,25,.5),0 0 90px rgba(252,154,25,.35)}
+    .t2 h1,.t2 h2{background:linear-gradient(90deg,#fff,#ffd596 60%,var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .t2 h1 b{-webkit-text-fill-color:var(--o)}.t2 .btn{box-shadow:0 0 28px rgba(252,154,25,.45)}
+    .t2 .g3.sg{grid-template-columns:repeat(4,1fr)}.t2 .sg .sv:nth-child(1),.t2 .sg .sv:nth-child(6){grid-column:span 2}
+    .t2 .sv img{filter:brightness(0) invert(1)}.t2 .card:hover,.t2 details:hover{border-color:rgba(252,154,25,.7);box-shadow:0 0 40px rgba(252,154,25,.16);transform:translateY(-4px)}
+    .t2 .alt{background:linear-gradient(180deg,transparent,rgba(252,154,25,.06),transparent)}
+    .t2 .hot{border-color:var(--o);box-shadow:0 0 60px rgba(252,154,25,.25)}
+    .t2 .cb{background:linear-gradient(135deg,rgba(252,154,25,.3),rgba(252,154,25,.05));border:1px solid rgba(252,154,25,.45)}
+    .t2 .ft{background:#04060b;border-top:1px solid rgba(252,154,25,.45)}.t2 .nw small,.t2 .nw h3{font-family:var(--f)}
+    .t2 .fl a{box-shadow:0 0 28px rgba(252,154,25,.6)}
+    
+    /* ===== MẪU 3: THÂN THIỆN, GẦN GŨI, NĂNG ĐỘNG ===== */
+    .t3{--bg:#fffaf2;--tx:#3d2f28;--mu:#80695c;--cd:#fff;--bd:2px solid #3d2f28;--cr:28px;--r:99px;--bt:#fff;--f:Nunito,sans-serif;--fh:Nunito,sans-serif;--hw:900;--sp:90px;--w:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fffaf2&#x27; d=&#x27;M0 40C240 0 480 70 720 40s480-40 720 0v30H0z&#x27;/%3E%3C/svg%3E&quot;)}
+    .t3 .hd{top:14px;left:14px;right:14px;border-radius:99px;background:#fff;border:2px solid #3d2f28;box-shadow:4px 4px 0 #3d2f28}.t3 .hdi{padding:0 14px 0 22px;height:66px}
+    .t3 .hero{background:#fff3df}.t3 .hero::before{content:&quot;&quot;;position:absolute;right:-120px;top:-100px;width:560px;height:560px;background:#ffd699;border-radius:46% 54% 60% 40%/50% 40% 60% 50%;animation:mv 10s ease-in-out infinite alternate}
+    .t3 .hero::after{content:&quot;&quot;;position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--w) 0 0/100% 100%;z-index:2}
+    .t3 .hv{order:-1;animation:fl 5s ease-in-out infinite}.t3 .hero p{color:#6b574b}
+    .t3 h1 b{background:var(--o);color:#fff;padding:0 .22em;border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+    .t3 .dm{box-shadow:5px 5px 0 #3d2f28;padding:6px}.t3 .btn{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28}.t3 .btn:hover{box-shadow:1px 1px 0 #3d2f28;transform:translate(2px,2px)}
+    .t3 .card,.t3 details{box-shadow:5px 5px 0 #3d2f28}.t3 .card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 #3d2f28}
+    .t3 .sg .sv:nth-child(3n+1),.t3 .po:nth-child(odd){background:#ffe9c7}.t3 .sg .sv:nth-child(3n+2){background:#d8f1e4}.t3 .sg .sv:nth-child(3n),.t3 .po:nth-child(even){background:#fde0e6}
+    .t3 .hot{background:#ffe9c7}.t3 .tm:nth-child(2){background:#d8f1e4}.t3 .tm:nth-child(3){background:#fde0e6}.t3 .av{border:2px solid #3d2f28}
+    .t3 .cb{border:2px solid #3d2f28;box-shadow:6px 6px 0 #3d2f28}.t3 .tag{border:2px solid #3d2f28}
+    .t3 .ft{background:var(--o);color:#fff;margin-top:70px}.t3 .ft::before{content:&quot;&quot;;position:absolute;left:0;right:0;top:-69px;height:70px;background:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fc9a19&#x27; d=&#x27;M0 30C240 70 480 0 720 30s480 40 720 0v40H0z&#x27;/%3E%3C/svg%3E&quot;) 0 0/100% 100%}
+    .t3 .ft a:hover{color:#3d2f28}.t3 .fl a{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28;animation:fl 3s ease-in-out infinite}.t3 .fl .top{animation:none}
+    
+    @media(max-width:900px){
+    .mb{display:block}nav{display:none}.hd.open nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);color:var(--tx);padding:18px 24px;border-radius:0 0 16px 16px}
+    .hdi&gt;.btn{display:none}.hero .w,.wy,.ft .fg,.pg{grid-template-columns:1fr}.g3,.t2 .g3.sg{grid-template-columns:1fr}.t2 .sg .sv:nth-child(n){grid-column:auto}
+    .t3 .hv{order:0}.hero .w{padding-top:100px;min-height:auto}.t3 .hd{border-radius:28px}}
+    &lt;/style&gt;&lt;/head&gt;
+    &lt;body class=&quot;t1&quot;&gt;
+    &lt;header class=&quot;hd&quot; id=&quot;hd&quot;&gt;&lt;div class=&quot;w hdi&quot;&gt;&lt;a class=&quot;lg&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/logo.png&quot; alt=&quot;Hoster.vn&quot;&gt;&lt;/a&gt;
+    &lt;nav&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Tên miền&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Web hosting&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Email hosting&lt;/a&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Máy chủ&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Dịch vụ&lt;/a&gt;&lt;a href=&quot;#tai-sao&quot;&gt;Đại lý&lt;/a&gt;&lt;a href=&quot;#faq&quot;&gt;Hỗ trợ&lt;/a&gt;&lt;/nav&gt;
+    &lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;button class=&quot;mb&quot; aria-label=&quot;Menu&quot;&gt;☰&lt;/button&gt;&lt;/div&gt;&lt;/header&gt;
+    
+    &lt;section class=&quot;hero&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div&gt;
+    &lt;h1&gt;Web hosting, VPS &amp;amp; &lt;b&gt;tên miền&lt;/b&gt; tốc độ cao&lt;/h1&gt;
+    &lt;p&gt;Hạ tầng ổn định, hỗ trợ 24/7, dùng thử 7 ngày. Kiểm tra tên miền của bạn ngay hôm nay.&lt;/p&gt;
+    &lt;form class=&quot;dm&quot; onsubmit=&quot;return false&quot;&gt;&lt;input placeholder=&quot;Nhập tên miền, ví dụ: congty.vn&quot; aria-label=&quot;Tên miền&quot;&gt;&lt;button class=&quot;btn&quot;&gt;Kiểm tra&lt;/button&gt;&lt;/form&gt;
+    &lt;div class=&quot;tr&quot;&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Uptime 99.9%&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hỗ trợ 24/7&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hoàn tiền 30 ngày&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;img class=&quot;hv&quot; src=&quot;hoster/Banner-image.png&quot; alt=&quot;Hạ tầng Hoster.vn&quot;&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;dich-vu&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Dịch vụ của chúng tôi&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Giải pháp hạ tầng số trọn gói cho doanh nghiệp và cá nhân.&lt;/p&gt;
+    &lt;div class=&quot;g3 sg&quot;&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/domain.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tên miền&lt;/h3&gt;&lt;p&gt;Đăng ký, gia hạn và bảo mật tên miền cho website.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/web-hosting.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Web hosting&lt;/h3&gt;&lt;p&gt;Tốc độ cao, uptime 99.9%, có cPanel và SSL.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/email.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Email business&lt;/h3&gt;&lt;p&gt;Email theo tên miền, bảo mật cao, chống spam.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/vps.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ VPS&lt;/h3&gt;&lt;p&gt;Máy chủ ảo hiệu năng cao, cấu hình linh hoạt.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/servers.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ riêng&lt;/h3&gt;&lt;p&gt;Dành cho doanh nghiệp cần hiệu năng cao.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/system-integration.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tích hợp hệ thống&lt;/h3&gt;&lt;p&gt;Tư vấn, triển khai giải pháp tích hợp CNTT.&lt;/p&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;bang-gia&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Bảng giá hosting&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Chọn gói phù hợp, nâng cấp bất cứ lúc nào.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Khởi đầu&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;49.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;5 GB SSD&lt;/li&gt;&lt;li&gt;1 website&lt;/li&gt;&lt;li&gt;SSL miễn phí&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl hot rv&quot;&gt;&lt;em class=&quot;tag&quot;&gt;Phổ biến&lt;/em&gt;&lt;h3&gt;Doanh nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;129.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;30 GB SSD&lt;/li&gt;&lt;li&gt;5 website&lt;/li&gt;&lt;li&gt;Sao lưu hằng ngày&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Chuyên nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;299.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;100 GB SSD&lt;/li&gt;&lt;li&gt;Không giới hạn website&lt;/li&gt;&lt;li&gt;Hỗ trợ ưu tiên&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Giá và cấu hình chỉ là dữ liệu minh họa để dựng giao diện.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tai-sao&quot;&gt;&lt;div class=&quot;w wy&quot;&gt;&lt;div class=&quot;rv&quot;&gt;&lt;h2&gt;Tại sao chọn Hoster Việt Nam?&lt;/h2&gt;&lt;p&gt;Sản phẩm giá trị cao, dịch vụ hỗ trợ hiệu quả với chi phí phù hợp nhất cho doanh nghiệp của bạn.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Nhận tư vấn&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;pg&quot;&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Dung-thu-dich-vu-07-ngay.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Dùng thử 07 ngày&lt;/h3&gt;&lt;p&gt;Trải nghiệm trước khi đăng ký chính thức.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Hoan-tra-lai-tien-1.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hoàn trả tiền&lt;/h3&gt;&lt;p&gt;Hoàn tiền trong 30 ngày nếu chưa hài lòng.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Ho-tro-chuyen-doi-2.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hỗ trợ chuyển đổi&lt;/h3&gt;&lt;p&gt;Chuyển từ nhà cung cấp khác về Hoster.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/He-thong-tuong-lua.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tường lửa&lt;/h3&gt;&lt;p&gt;Phòng thủ IP cho tất cả khách hàng.&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;faq&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Câu hỏi thường gặp&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Những điều khách hàng hay hỏi trước khi đăng ký.&lt;/p&gt;
+    &lt;div class=&quot;fq&quot;&gt;
+    &lt;details class=&quot;rv&quot; open&gt;&lt;summary&gt;Web hosting là gì?&lt;/summary&gt;&lt;p&gt;Là dịch vụ cung cấp không gian lưu trữ và băng thông để website của bạn hoạt động trên Internet 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Tôi có thể dùng thử dịch vụ không?&lt;/summary&gt;&lt;p&gt;Có. Hoster hỗ trợ dùng thử 7 ngày và hoàn tiền trong 30 ngày nếu bạn chưa hài lòng.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Chọn hosting Windows hay Linux?&lt;/summary&gt;&lt;p&gt;Website PHP/WordPress thường dùng Linux; ứng dụng .NET cần Windows. Đội ngũ Hoster sẽ tư vấn theo nhu cầu.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Hoster có hỗ trợ chuyển website từ nhà cung cấp khác?&lt;/summary&gt;&lt;p&gt;Có, chúng tôi hỗ trợ toàn bộ việc chuyển đổi về hệ thống Hoster.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Làm sao liên hệ hỗ trợ kỹ thuật?&lt;/summary&gt;&lt;p&gt;Gọi 0225.710.6.222 hoặc email contact@hoster.vn, hỗ trợ 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;danh-gia&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Khách hàng nói gì về Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Sự hài lòng của khách hàng là thước đo của chúng tôi.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Website chạy nhanh, hỗ trợ trả lời rất sớm khi mình cần chuyển hosting.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;A&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng A&lt;/b&gt;&lt;small&gt;Chủ shop online&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Giá hợp lý, cấu hình rõ ràng. Dùng thử 7 ngày giúp mình yên tâm trước khi mua.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;B&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng B&lt;/b&gt;&lt;small&gt;Doanh nghiệp vừa&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Email doanh nghiệp ổn định, chống spam tốt, cả đội làm việc thuận tiện hơn.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;C&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng C&lt;/b&gt;&lt;small&gt;Công ty dịch vụ&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Nội dung đánh giá mang tính minh họa, thay bằng đánh giá thật khi triển khai.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tin-tuc&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Tin mới từ Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Cập nhật công nghệ và hướng dẫn hữu ích.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Gmail-them-tinh-nang-tu-dich-van-ban-ho-tro-tieng-Viet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Gmail thêm tính năng tự dịch văn bản, hỗ trợ tiếng Việt&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Dich-vu-Web-va-nhung-dieu-can-biet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Dịch vụ Web và những điều cần biết&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/cPanel-phien-ban-moi-11.38-ho-tro-SSL-tren-Share-IP.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;cPanel 11.38 hỗ trợ SSL trên Share IP&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;cta&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;cb rv&quot;&gt;&lt;h2&gt;Sẵn sàng đưa website của bạn lên mạng?&lt;/h2&gt;&lt;p&gt;Liên hệ ngay để được tư vấn gói dịch vụ phù hợp, miễn phí.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;tel:02257106222&quot;&gt;Gọi 0225.710.6.222&lt;/a&gt;&lt;a class=&quot;btn gh&quot; href=&quot;mailto:contact@hoster.vn&quot;&gt;Gửi email&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;footer class=&quot;ft&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;fg&quot;&gt;
+    &lt;div&gt;&lt;h4&gt;Hoster Việt Nam&lt;/h4&gt;&lt;p&gt;&lt;b&gt;Văn phòng:&lt;/b&gt; Tầng 4 tòa nhà Hatradimex, 22 Lý Tự Trọng, Hồng Bàng, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trụ sở:&lt;/b&gt; 162 Hai Bà Trưng, Lê Chân, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Điện thoại:&lt;/b&gt; 0225.710.6.222 / 0936.247.365&lt;/p&gt;&lt;p&gt;&lt;b&gt;Email:&lt;/b&gt; contact@hoster.vn&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Thông tin cần biết&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Quy định sử dụng&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hướng dẫn thanh toán&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn tên miền&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn hosting&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Hỗ trợ&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#faq&quot;&gt;Câu hỏi thường gặp&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Bảng giá&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#tin-tuc&quot;&gt;Tin tức&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;div class=&quot;cp&quot;&gt;© 2026 Hoster Việt Nam. Mọi quyền được bảo lưu.&lt;/div&gt;&lt;/div&gt;&lt;/footer&gt;
+    
+    &lt;div class=&quot;fl&quot;&gt;&lt;a class=&quot;top&quot; id=&quot;tp&quot; href=&quot;#&quot; aria-label=&quot;Lên đầu trang&quot;&gt;↑&lt;/a&gt;&lt;a class=&quot;ph&quot; href=&quot;tel:02257106222&quot; aria-label=&quot;Gọi ngay&quot;&gt;☎&lt;/a&gt;&lt;/div&gt;
+    &lt;script&gt;
+    var h=document.getElementById(&#x27;hd&#x27;),t=document.getElementById(&#x27;tp&#x27;);
+    addEventListener(&#x27;scroll&#x27;,function(){h.classList.toggle(&#x27;sc&#x27;,scrollY&gt;40);t.classList.toggle(&#x27;on&#x27;,scrollY&gt;600)});
+    document.querySelector(&#x27;.mb&#x27;).onclick=function(){h.classList.toggle(&#x27;open&#x27;)};
+    document.querySelectorAll(&#x27;nav a&#x27;).forEach(function(a){a.onclick=function(){h.classList.remove(&#x27;open&#x27;)}});
+    var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add(&#x27;in&#x27;)})},{threshold:.12});
+    document.querySelectorAll(&#x27;.rv&#x27;).forEach(function(e){io.observe(e)});
+    &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+    " class=on></iframe><iframe id="f2" title="Mẫu 2 – Hiện đại, công nghệ" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;vi&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+    &lt;title&gt;Hoster.vn – Mẫu 2 – Hiện đại, công nghệ&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;700&amp;family=Nunito:wght@600;800;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+    :root{--o:#fc9a19;--od:#e5830a}
+    body{font:16px/1.65 var(--f);color:var(--tx);background:var(--bg);overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .w{max-width:1180px;margin:auto;padding:0 24px}
+    section{padding:var(--sp) 0;position:relative}
+    h2{font:var(--hw) clamp(26px,3.4vw,40px)/1.2 var(--fh);text-align:center;margin-bottom:12px}
+    .sub{text-align:center;color:var(--mu);max-width:620px;margin:0 auto 44px}
+    .btn{display:inline-block;background:var(--o);color:var(--bt);padding:13px 28px;border-radius:var(--r);font:700 15px var(--f);border:0;cursor:pointer;transition:.25s}
+    .btn:hover{background:var(--od);transform:translateY(-2px)}
+    .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+    .hd{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+    .hdi{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+    .lg img{height:40px}nav{display:flex;gap:22px;font-size:14.5px;font-weight:600}nav a:hover{color:var(--o)}
+    .mb{display:none;background:0;border:0;font-size:26px;color:inherit;cursor:pointer}
+    .hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;min-height:100vh;padding-top:110px;padding-bottom:70px;position:relative;z-index:1}
+    .hero{padding:0;overflow:hidden}
+    .hero h1{font:var(--hw) clamp(32px,4.6vw,56px)/1.12 var(--fh);letter-spacing:-.02em}
+    .hero h1 b{color:var(--o)}.hero p{margin:18px 0 26px;color:var(--mu);font-size:18px;max-width:520px}
+    .dm{display:flex;max-width:520px;background:var(--cd);border:var(--bd);border-radius:var(--r);overflow:hidden;padding:5px}
+    .dm input{flex:1;min-width:0;border:0;background:0;padding:0 14px;font:inherit;color:var(--tx);outline:0}
+    .tr{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:13.5px;font-weight:600;color:var(--mu)}
+    .tr i{color:var(--o);font-style:normal;margin-right:6px}
+    .hv{max-height:480px;margin:auto}
+    .card{background:var(--cd);border:var(--bd);border-radius:var(--cr);padding:30px;transition:.3s;display:block}
+    .sv{text-align:center}.sv img{width:46px;height:46px;margin:0 auto 14px;transition:.3s}
+    .sv h3,.pl h3,.po h3,.nw h3{font:700 18px var(--fh)}.sv p,.po p{color:var(--mu);font-size:14.5px;margin-top:6px}
+    .pl{position:relative}.pl .pr{font:var(--hw) 34px var(--fh);margin:10px 0}.pl small{font-size:14px;color:var(--mu);font-weight:500}
+    .pl ul{list-style:none;margin:16px 0 24px}.pl li{padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:15px}.pl li:before{content:&quot;✓ &quot;;color:var(--o);font-weight:800}
+    .tag{position:absolute;top:-13px;right:20px;background:var(--o);color:#fff;font:700 12px var(--f);padding:4px 14px;border-radius:99px;font-style:normal}
+    .nt{text-align:center;color:var(--mu);font-size:13px;margin-top:18px}
+    .wy{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.wy h2{text-align:left}.wy p{color:var(--mu);margin:8px 0 24px}
+    .pg{display:grid;grid-template-columns:1fr 1fr;gap:18px}.po img{width:58px;height:58px;object-fit:contain;margin-bottom:12px}.po{padding:24px}
+    .fq{max-width:800px;margin:auto;display:grid;gap:12px}
+    details{background:var(--cd);border:var(--bd);border-radius:calc(var(--cr)*.7);padding:18px 24px}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    summary:after{content:&quot;+&quot;;color:var(--o);font-size:22px;line-height:1}details[open] summary:after{content:&quot;–&quot;}details p{color:var(--mu);margin-top:10px}
+    .tm blockquote{font-size:15.5px}.tm figcaption{display:flex;gap:12px;align-items:center;margin-top:18px}
+    .av{width:44px;height:44px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-weight:800}
+    .tm small{display:block;color:var(--mu)}
+    .nw{padding:0;overflow:hidden}.nw img{width:100%;height:170px;object-fit:cover}.nw div{padding:20px}.nw small{color:var(--o);font-weight:700}.nw h3{font-size:16px;margin-top:4px}
+    .cb{text-align:center;padding:56px 24px;border-radius:var(--cr);background:var(--o);color:#fff}.cb h2{color:#fff;-webkit-text-fill-color:#fff}.cb p{margin-bottom:24px;opacity:.95}
+    .cb .btn{background:#fff;color:#111;margin:4px}.cb .btn.gh{background:transparent;color:#fff;border:2px solid #fff}
+    .ft{padding:70px 0 26px;color:var(--tx);position:relative}.ft .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;font-size:14.5px}
+    .ft h4{font:700 17px var(--fh);margin-bottom:12px}.ft li{list-style:none;padding:3px 0}.ft a:hover{color:var(--o)}.ft p{margin-bottom:6px}
+    .ft .cp{margin-top:34px;padding-top:18px;border-top:1px solid rgba(128,128,128,.25);font-size:13px;opacity:.8}
+    .fl{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}
+    .fl a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--o);color:#fff;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+    .top{opacity:0;pointer-events:none;transition:.3s}.top.on{opacity:1;pointer-events:auto}
+    .ph{animation:pl 2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(252,154,25,.6)}100%{box-shadow:0 0 0 18px transparent}}
+    @keyframes fl{50%{transform:translateY(-14px) rotate(1deg)}}@keyframes mv{to{border-radius:60% 40% 40% 60%/40% 60% 40% 60%;transform:rotate(12deg)}}
+    
+    /* ===== MẪU 1: AN TOÀN, CHUYÊN NGHIỆP, SẠCH SẼ ===== */
+    .t1{--bg:#fff;--tx:#2b2f3a;--mu:#667085;--cd:#fff;--bd:1px solid #e6e9ef;--cr:12px;--r:6px;--bt:#fff;--f:Montserrat,sans-serif;--fh:Montserrat,sans-serif;--hw:700;--sp:88px}
+    .t1 .hd{background:#fff;border-bottom:1px solid #eef0f4}.t1 .hd.sc{box-shadow:0 4px 24px rgba(16,24,40,.08)}
+    .t1 .hero{background:#fff url(&quot;hoster/banner-slider.jpg&quot;) no-repeat right top/auto 100%}
+    .t1 .dm{box-shadow:0 8px 30px rgba(16,24,40,.08)}
+    .t1 .rv{opacity:1;transform:none}.t1 .alt{background:#f6f7f9}
+    .t1 .sv:hover{background:var(--o);border-color:var(--o);color:#fff}.t1 .sv:hover img{filter:brightness(0) invert(1)}.t1 .sv:hover p{color:#fff}
+    .t1 .hot{border:2px solid var(--o);box-shadow:0 14px 40px rgba(252,154,25,.18)}
+    .t1 .ft{background:#fff5e6}.t1 .fl a{box-shadow:0 6px 16px rgba(16,24,40,.2)}
+    
+    /* ===== MẪU 2: HIỆN ĐẠI, CÔNG NGHỆ, TƯƠNG LAI ===== */
+    .t2{--bg:#070a12;--tx:#d9deea;--mu:#8b96ad;--cd:rgba(255,255,255,.04);--bd:1px solid rgba(255,255,255,.1);--cr:16px;--r:10px;--bt:#0a0d14;--f:&#x27;Space Grotesk&#x27;,sans-serif;--fh:&#x27;Space Grotesk&#x27;,sans-serif;--hw:700;--sp:96px}
+    .t2 .hd{top:12px;left:50%;right:auto;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));border-radius:16px;background:rgba(10,13,22,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1)}
+    .t2 .hdi{padding:0 20px}.t2 .hd.sc{background:rgba(7,10,18,.88)}
+    .t2 .hero{background:radial-gradient(700px 420px at 80% 8%,rgba(252,154,25,.3),transparent 60%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px}
+    .t2 .hero .w{grid-template-columns:1fr;text-align:center;justify-items:center}.t2 .hero p,.t2 .dm{margin-left:auto;margin-right:auto}.t2 .tr{justify-content:center}
+    .t2 .hv{background:#fff;border-radius:24px;padding:20px;max-height:360px;box-shadow:0 0 0 1px rgba(252,154,25,.5),0 0 90px rgba(252,154,25,.35)}
+    .t2 h1,.t2 h2{background:linear-gradient(90deg,#fff,#ffd596 60%,var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .t2 h1 b{-webkit-text-fill-color:var(--o)}.t2 .btn{box-shadow:0 0 28px rgba(252,154,25,.45)}
+    .t2 .g3.sg{grid-template-columns:repeat(4,1fr)}.t2 .sg .sv:nth-child(1),.t2 .sg .sv:nth-child(6){grid-column:span 2}
+    .t2 .sv img{filter:brightness(0) invert(1)}.t2 .card:hover,.t2 details:hover{border-color:rgba(252,154,25,.7);box-shadow:0 0 40px rgba(252,154,25,.16);transform:translateY(-4px)}
+    .t2 .alt{background:linear-gradient(180deg,transparent,rgba(252,154,25,.06),transparent)}
+    .t2 .hot{border-color:var(--o);box-shadow:0 0 60px rgba(252,154,25,.25)}
+    .t2 .cb{background:linear-gradient(135deg,rgba(252,154,25,.3),rgba(252,154,25,.05));border:1px solid rgba(252,154,25,.45)}
+    .t2 .ft{background:#04060b;border-top:1px solid rgba(252,154,25,.45)}.t2 .nw small,.t2 .nw h3{font-family:var(--f)}
+    .t2 .fl a{box-shadow:0 0 28px rgba(252,154,25,.6)}
+    
+    /* ===== MẪU 3: THÂN THIỆN, GẦN GŨI, NĂNG ĐỘNG ===== */
+    .t3{--bg:#fffaf2;--tx:#3d2f28;--mu:#80695c;--cd:#fff;--bd:2px solid #3d2f28;--cr:28px;--r:99px;--bt:#fff;--f:Nunito,sans-serif;--fh:Nunito,sans-serif;--hw:900;--sp:90px;--w:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fffaf2&#x27; d=&#x27;M0 40C240 0 480 70 720 40s480-40 720 0v30H0z&#x27;/%3E%3C/svg%3E&quot;)}
+    .t3 .hd{top:14px;left:14px;right:14px;border-radius:99px;background:#fff;border:2px solid #3d2f28;box-shadow:4px 4px 0 #3d2f28}.t3 .hdi{padding:0 14px 0 22px;height:66px}
+    .t3 .hero{background:#fff3df}.t3 .hero::before{content:&quot;&quot;;position:absolute;right:-120px;top:-100px;width:560px;height:560px;background:#ffd699;border-radius:46% 54% 60% 40%/50% 40% 60% 50%;animation:mv 10s ease-in-out infinite alternate}
+    .t3 .hero::after{content:&quot;&quot;;position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--w) 0 0/100% 100%;z-index:2}
+    .t3 .hv{order:-1;animation:fl 5s ease-in-out infinite}.t3 .hero p{color:#6b574b}
+    .t3 h1 b{background:var(--o);color:#fff;padding:0 .22em;border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+    .t3 .dm{box-shadow:5px 5px 0 #3d2f28;padding:6px}.t3 .btn{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28}.t3 .btn:hover{box-shadow:1px 1px 0 #3d2f28;transform:translate(2px,2px)}
+    .t3 .card,.t3 details{box-shadow:5px 5px 0 #3d2f28}.t3 .card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 #3d2f28}
+    .t3 .sg .sv:nth-child(3n+1),.t3 .po:nth-child(odd){background:#ffe9c7}.t3 .sg .sv:nth-child(3n+2){background:#d8f1e4}.t3 .sg .sv:nth-child(3n),.t3 .po:nth-child(even){background:#fde0e6}
+    .t3 .hot{background:#ffe9c7}.t3 .tm:nth-child(2){background:#d8f1e4}.t3 .tm:nth-child(3){background:#fde0e6}.t3 .av{border:2px solid #3d2f28}
+    .t3 .cb{border:2px solid #3d2f28;box-shadow:6px 6px 0 #3d2f28}.t3 .tag{border:2px solid #3d2f28}
+    .t3 .ft{background:var(--o);color:#fff;margin-top:70px}.t3 .ft::before{content:&quot;&quot;;position:absolute;left:0;right:0;top:-69px;height:70px;background:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fc9a19&#x27; d=&#x27;M0 30C240 70 480 0 720 30s480 40 720 0v40H0z&#x27;/%3E%3C/svg%3E&quot;) 0 0/100% 100%}
+    .t3 .ft a:hover{color:#3d2f28}.t3 .fl a{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28;animation:fl 3s ease-in-out infinite}.t3 .fl .top{animation:none}
+    
+    @media(max-width:900px){
+    .mb{display:block}nav{display:none}.hd.open nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);color:var(--tx);padding:18px 24px;border-radius:0 0 16px 16px}
+    .hdi&gt;.btn{display:none}.hero .w,.wy,.ft .fg,.pg{grid-template-columns:1fr}.g3,.t2 .g3.sg{grid-template-columns:1fr}.t2 .sg .sv:nth-child(n){grid-column:auto}
+    .t3 .hv{order:0}.hero .w{padding-top:100px;min-height:auto}.t3 .hd{border-radius:28px}}
+    &lt;/style&gt;&lt;/head&gt;
+    &lt;body class=&quot;t2&quot;&gt;
+    &lt;header class=&quot;hd&quot; id=&quot;hd&quot;&gt;&lt;div class=&quot;w hdi&quot;&gt;&lt;a class=&quot;lg&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/logo.png&quot; alt=&quot;Hoster.vn&quot;&gt;&lt;/a&gt;
+    &lt;nav&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Tên miền&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Web hosting&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Email hosting&lt;/a&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Máy chủ&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Dịch vụ&lt;/a&gt;&lt;a href=&quot;#tai-sao&quot;&gt;Đại lý&lt;/a&gt;&lt;a href=&quot;#faq&quot;&gt;Hỗ trợ&lt;/a&gt;&lt;/nav&gt;
+    &lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;button class=&quot;mb&quot; aria-label=&quot;Menu&quot;&gt;☰&lt;/button&gt;&lt;/div&gt;&lt;/header&gt;
+    
+    &lt;section class=&quot;hero&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div&gt;
+    &lt;h1&gt;Web hosting, VPS &amp;amp; &lt;b&gt;tên miền&lt;/b&gt; tốc độ cao&lt;/h1&gt;
+    &lt;p&gt;Hạ tầng ổn định, hỗ trợ 24/7, dùng thử 7 ngày. Kiểm tra tên miền của bạn ngay hôm nay.&lt;/p&gt;
+    &lt;form class=&quot;dm&quot; onsubmit=&quot;return false&quot;&gt;&lt;input placeholder=&quot;Nhập tên miền, ví dụ: congty.vn&quot; aria-label=&quot;Tên miền&quot;&gt;&lt;button class=&quot;btn&quot;&gt;Kiểm tra&lt;/button&gt;&lt;/form&gt;
+    &lt;div class=&quot;tr&quot;&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Uptime 99.9%&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hỗ trợ 24/7&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hoàn tiền 30 ngày&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;img class=&quot;hv&quot; src=&quot;hoster/Banner-image.png&quot; alt=&quot;Hạ tầng Hoster.vn&quot;&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;dich-vu&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Dịch vụ của chúng tôi&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Giải pháp hạ tầng số trọn gói cho doanh nghiệp và cá nhân.&lt;/p&gt;
+    &lt;div class=&quot;g3 sg&quot;&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/domain.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tên miền&lt;/h3&gt;&lt;p&gt;Đăng ký, gia hạn và bảo mật tên miền cho website.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/web-hosting.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Web hosting&lt;/h3&gt;&lt;p&gt;Tốc độ cao, uptime 99.9%, có cPanel và SSL.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/email.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Email business&lt;/h3&gt;&lt;p&gt;Email theo tên miền, bảo mật cao, chống spam.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/vps.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ VPS&lt;/h3&gt;&lt;p&gt;Máy chủ ảo hiệu năng cao, cấu hình linh hoạt.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/servers.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ riêng&lt;/h3&gt;&lt;p&gt;Dành cho doanh nghiệp cần hiệu năng cao.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/system-integration.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tích hợp hệ thống&lt;/h3&gt;&lt;p&gt;Tư vấn, triển khai giải pháp tích hợp CNTT.&lt;/p&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;bang-gia&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Bảng giá hosting&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Chọn gói phù hợp, nâng cấp bất cứ lúc nào.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Khởi đầu&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;49.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;5 GB SSD&lt;/li&gt;&lt;li&gt;1 website&lt;/li&gt;&lt;li&gt;SSL miễn phí&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl hot rv&quot;&gt;&lt;em class=&quot;tag&quot;&gt;Phổ biến&lt;/em&gt;&lt;h3&gt;Doanh nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;129.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;30 GB SSD&lt;/li&gt;&lt;li&gt;5 website&lt;/li&gt;&lt;li&gt;Sao lưu hằng ngày&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Chuyên nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;299.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;100 GB SSD&lt;/li&gt;&lt;li&gt;Không giới hạn website&lt;/li&gt;&lt;li&gt;Hỗ trợ ưu tiên&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Giá và cấu hình chỉ là dữ liệu minh họa để dựng giao diện.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tai-sao&quot;&gt;&lt;div class=&quot;w wy&quot;&gt;&lt;div class=&quot;rv&quot;&gt;&lt;h2&gt;Tại sao chọn Hoster Việt Nam?&lt;/h2&gt;&lt;p&gt;Sản phẩm giá trị cao, dịch vụ hỗ trợ hiệu quả với chi phí phù hợp nhất cho doanh nghiệp của bạn.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Nhận tư vấn&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;pg&quot;&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Dung-thu-dich-vu-07-ngay.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Dùng thử 07 ngày&lt;/h3&gt;&lt;p&gt;Trải nghiệm trước khi đăng ký chính thức.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Hoan-tra-lai-tien-1.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hoàn trả tiền&lt;/h3&gt;&lt;p&gt;Hoàn tiền trong 30 ngày nếu chưa hài lòng.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Ho-tro-chuyen-doi-2.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hỗ trợ chuyển đổi&lt;/h3&gt;&lt;p&gt;Chuyển từ nhà cung cấp khác về Hoster.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/He-thong-tuong-lua.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tường lửa&lt;/h3&gt;&lt;p&gt;Phòng thủ IP cho tất cả khách hàng.&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;faq&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Câu hỏi thường gặp&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Những điều khách hàng hay hỏi trước khi đăng ký.&lt;/p&gt;
+    &lt;div class=&quot;fq&quot;&gt;
+    &lt;details class=&quot;rv&quot; open&gt;&lt;summary&gt;Web hosting là gì?&lt;/summary&gt;&lt;p&gt;Là dịch vụ cung cấp không gian lưu trữ và băng thông để website của bạn hoạt động trên Internet 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Tôi có thể dùng thử dịch vụ không?&lt;/summary&gt;&lt;p&gt;Có. Hoster hỗ trợ dùng thử 7 ngày và hoàn tiền trong 30 ngày nếu bạn chưa hài lòng.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Chọn hosting Windows hay Linux?&lt;/summary&gt;&lt;p&gt;Website PHP/WordPress thường dùng Linux; ứng dụng .NET cần Windows. Đội ngũ Hoster sẽ tư vấn theo nhu cầu.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Hoster có hỗ trợ chuyển website từ nhà cung cấp khác?&lt;/summary&gt;&lt;p&gt;Có, chúng tôi hỗ trợ toàn bộ việc chuyển đổi về hệ thống Hoster.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Làm sao liên hệ hỗ trợ kỹ thuật?&lt;/summary&gt;&lt;p&gt;Gọi 0225.710.6.222 hoặc email contact@hoster.vn, hỗ trợ 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;danh-gia&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Khách hàng nói gì về Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Sự hài lòng của khách hàng là thước đo của chúng tôi.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Website chạy nhanh, hỗ trợ trả lời rất sớm khi mình cần chuyển hosting.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;A&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng A&lt;/b&gt;&lt;small&gt;Chủ shop online&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Giá hợp lý, cấu hình rõ ràng. Dùng thử 7 ngày giúp mình yên tâm trước khi mua.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;B&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng B&lt;/b&gt;&lt;small&gt;Doanh nghiệp vừa&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Email doanh nghiệp ổn định, chống spam tốt, cả đội làm việc thuận tiện hơn.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;C&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng C&lt;/b&gt;&lt;small&gt;Công ty dịch vụ&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Nội dung đánh giá mang tính minh họa, thay bằng đánh giá thật khi triển khai.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tin-tuc&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Tin mới từ Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Cập nhật công nghệ và hướng dẫn hữu ích.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Gmail-them-tinh-nang-tu-dich-van-ban-ho-tro-tieng-Viet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Gmail thêm tính năng tự dịch văn bản, hỗ trợ tiếng Việt&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Dich-vu-Web-va-nhung-dieu-can-biet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Dịch vụ Web và những điều cần biết&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/cPanel-phien-ban-moi-11.38-ho-tro-SSL-tren-Share-IP.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;cPanel 11.38 hỗ trợ SSL trên Share IP&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;cta&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;cb rv&quot;&gt;&lt;h2&gt;Sẵn sàng đưa website của bạn lên mạng?&lt;/h2&gt;&lt;p&gt;Liên hệ ngay để được tư vấn gói dịch vụ phù hợp, miễn phí.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;tel:02257106222&quot;&gt;Gọi 0225.710.6.222&lt;/a&gt;&lt;a class=&quot;btn gh&quot; href=&quot;mailto:contact@hoster.vn&quot;&gt;Gửi email&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;footer class=&quot;ft&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;fg&quot;&gt;
+    &lt;div&gt;&lt;h4&gt;Hoster Việt Nam&lt;/h4&gt;&lt;p&gt;&lt;b&gt;Văn phòng:&lt;/b&gt; Tầng 4 tòa nhà Hatradimex, 22 Lý Tự Trọng, Hồng Bàng, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trụ sở:&lt;/b&gt; 162 Hai Bà Trưng, Lê Chân, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Điện thoại:&lt;/b&gt; 0225.710.6.222 / 0936.247.365&lt;/p&gt;&lt;p&gt;&lt;b&gt;Email:&lt;/b&gt; contact@hoster.vn&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Thông tin cần biết&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Quy định sử dụng&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hướng dẫn thanh toán&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn tên miền&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn hosting&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Hỗ trợ&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#faq&quot;&gt;Câu hỏi thường gặp&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Bảng giá&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#tin-tuc&quot;&gt;Tin tức&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;div class=&quot;cp&quot;&gt;© 2026 Hoster Việt Nam. Mọi quyền được bảo lưu.&lt;/div&gt;&lt;/div&gt;&lt;/footer&gt;
+    
+    &lt;div class=&quot;fl&quot;&gt;&lt;a class=&quot;top&quot; id=&quot;tp&quot; href=&quot;#&quot; aria-label=&quot;Lên đầu trang&quot;&gt;↑&lt;/a&gt;&lt;a class=&quot;ph&quot; href=&quot;tel:02257106222&quot; aria-label=&quot;Gọi ngay&quot;&gt;☎&lt;/a&gt;&lt;/div&gt;
+    &lt;script&gt;
+    var h=document.getElementById(&#x27;hd&#x27;),t=document.getElementById(&#x27;tp&#x27;);
+    addEventListener(&#x27;scroll&#x27;,function(){h.classList.toggle(&#x27;sc&#x27;,scrollY&gt;40);t.classList.toggle(&#x27;on&#x27;,scrollY&gt;600)});
+    document.querySelector(&#x27;.mb&#x27;).onclick=function(){h.classList.toggle(&#x27;open&#x27;)};
+    document.querySelectorAll(&#x27;nav a&#x27;).forEach(function(a){a.onclick=function(){h.classList.remove(&#x27;open&#x27;)}});
+    var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add(&#x27;in&#x27;)})},{threshold:.12});
+    document.querySelectorAll(&#x27;.rv&#x27;).forEach(function(e){io.observe(e)});
+    &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+    "></iframe><iframe id="f3" title="Mẫu 3 – Thân thiện, năng động" srcdoc="&lt;!DOCTYPE html&gt;&lt;html lang=&quot;vi&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+    &lt;title&gt;Hoster.vn – Mẫu 3 – Thân thiện, năng động&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;700&amp;family=Nunito:wght@600;800;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+    :root{--o:#fc9a19;--od:#e5830a}
+    body{font:16px/1.65 var(--f);color:var(--tx);background:var(--bg);overflow-x:hidden}
+    a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .w{max-width:1180px;margin:auto;padding:0 24px}
+    section{padding:var(--sp) 0;position:relative}
+    h2{font:var(--hw) clamp(26px,3.4vw,40px)/1.2 var(--fh);text-align:center;margin-bottom:12px}
+    .sub{text-align:center;color:var(--mu);max-width:620px;margin:0 auto 44px}
+    .btn{display:inline-block;background:var(--o);color:var(--bt);padding:13px 28px;border-radius:var(--r);font:700 15px var(--f);border:0;cursor:pointer;transition:.25s}
+    .btn:hover{background:var(--od);transform:translateY(-2px)}
+    .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+    .hd{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+    .hdi{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+    .lg img{height:40px}nav{display:flex;gap:22px;font-size:14.5px;font-weight:600}nav a:hover{color:var(--o)}
+    .mb{display:none;background:0;border:0;font-size:26px;color:inherit;cursor:pointer}
+    .hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;min-height:100vh;padding-top:110px;padding-bottom:70px;position:relative;z-index:1}
+    .hero{padding:0;overflow:hidden}
+    .hero h1{font:var(--hw) clamp(32px,4.6vw,56px)/1.12 var(--fh);letter-spacing:-.02em}
+    .hero h1 b{color:var(--o)}.hero p{margin:18px 0 26px;color:var(--mu);font-size:18px;max-width:520px}
+    .dm{display:flex;max-width:520px;background:var(--cd);border:var(--bd);border-radius:var(--r);overflow:hidden;padding:5px}
+    .dm input{flex:1;min-width:0;border:0;background:0;padding:0 14px;font:inherit;color:var(--tx);outline:0}
+    .tr{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:13.5px;font-weight:600;color:var(--mu)}
+    .tr i{color:var(--o);font-style:normal;margin-right:6px}
+    .hv{max-height:480px;margin:auto}
+    .card{background:var(--cd);border:var(--bd);border-radius:var(--cr);padding:30px;transition:.3s;display:block}
+    .sv{text-align:center}.sv img{width:46px;height:46px;margin:0 auto 14px;transition:.3s}
+    .sv h3,.pl h3,.po h3,.nw h3{font:700 18px var(--fh)}.sv p,.po p{color:var(--mu);font-size:14.5px;margin-top:6px}
+    .pl{position:relative}.pl .pr{font:var(--hw) 34px var(--fh);margin:10px 0}.pl small{font-size:14px;color:var(--mu);font-weight:500}
+    .pl ul{list-style:none;margin:16px 0 24px}.pl li{padding:8px 0;border-bottom:1px solid rgba(128,128,128,.2);font-size:15px}.pl li:before{content:&quot;✓ &quot;;color:var(--o);font-weight:800}
+    .tag{position:absolute;top:-13px;right:20px;background:var(--o);color:#fff;font:700 12px var(--f);padding:4px 14px;border-radius:99px;font-style:normal}
+    .nt{text-align:center;color:var(--mu);font-size:13px;margin-top:18px}
+    .wy{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}.wy h2{text-align:left}.wy p{color:var(--mu);margin:8px 0 24px}
+    .pg{display:grid;grid-template-columns:1fr 1fr;gap:18px}.po img{width:58px;height:58px;object-fit:contain;margin-bottom:12px}.po{padding:24px}
+    .fq{max-width:800px;margin:auto;display:grid;gap:12px}
+    details{background:var(--cd);border:var(--bd);border-radius:calc(var(--cr)*.7);padding:18px 24px}
+    summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+    summary:after{content:&quot;+&quot;;color:var(--o);font-size:22px;line-height:1}details[open] summary:after{content:&quot;–&quot;}details p{color:var(--mu);margin-top:10px}
+    .tm blockquote{font-size:15.5px}.tm figcaption{display:flex;gap:12px;align-items:center;margin-top:18px}
+    .av{width:44px;height:44px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-weight:800}
+    .tm small{display:block;color:var(--mu)}
+    .nw{padding:0;overflow:hidden}.nw img{width:100%;height:170px;object-fit:cover}.nw div{padding:20px}.nw small{color:var(--o);font-weight:700}.nw h3{font-size:16px;margin-top:4px}
+    .cb{text-align:center;padding:56px 24px;border-radius:var(--cr);background:var(--o);color:#fff}.cb h2{color:#fff;-webkit-text-fill-color:#fff}.cb p{margin-bottom:24px;opacity:.95}
+    .cb .btn{background:#fff;color:#111;margin:4px}.cb .btn.gh{background:transparent;color:#fff;border:2px solid #fff}
+    .ft{padding:70px 0 26px;color:var(--tx);position:relative}.ft .fg{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px;font-size:14.5px}
+    .ft h4{font:700 17px var(--fh);margin-bottom:12px}.ft li{list-style:none;padding:3px 0}.ft a:hover{color:var(--o)}.ft p{margin-bottom:6px}
+    .ft .cp{margin-top:34px;padding-top:18px;border-top:1px solid rgba(128,128,128,.25);font-size:13px;opacity:.8}
+    .fl{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}
+    .fl a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--o);color:#fff;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+    .top{opacity:0;pointer-events:none;transition:.3s}.top.on{opacity:1;pointer-events:auto}
+    .ph{animation:pl 2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(252,154,25,.6)}100%{box-shadow:0 0 0 18px transparent}}
+    @keyframes fl{50%{transform:translateY(-14px) rotate(1deg)}}@keyframes mv{to{border-radius:60% 40% 40% 60%/40% 60% 40% 60%;transform:rotate(12deg)}}
+    
+    /* ===== MẪU 1: AN TOÀN, CHUYÊN NGHIỆP, SẠCH SẼ ===== */
+    .t1{--bg:#fff;--tx:#2b2f3a;--mu:#667085;--cd:#fff;--bd:1px solid #e6e9ef;--cr:12px;--r:6px;--bt:#fff;--f:Montserrat,sans-serif;--fh:Montserrat,sans-serif;--hw:700;--sp:88px}
+    .t1 .hd{background:#fff;border-bottom:1px solid #eef0f4}.t1 .hd.sc{box-shadow:0 4px 24px rgba(16,24,40,.08)}
+    .t1 .hero{background:#fff url(&quot;hoster/banner-slider.jpg&quot;) no-repeat right top/auto 100%}
+    .t1 .dm{box-shadow:0 8px 30px rgba(16,24,40,.08)}
+    .t1 .rv{opacity:1;transform:none}.t1 .alt{background:#f6f7f9}
+    .t1 .sv:hover{background:var(--o);border-color:var(--o);color:#fff}.t1 .sv:hover img{filter:brightness(0) invert(1)}.t1 .sv:hover p{color:#fff}
+    .t1 .hot{border:2px solid var(--o);box-shadow:0 14px 40px rgba(252,154,25,.18)}
+    .t1 .ft{background:#fff5e6}.t1 .fl a{box-shadow:0 6px 16px rgba(16,24,40,.2)}
+    
+    /* ===== MẪU 2: HIỆN ĐẠI, CÔNG NGHỆ, TƯƠNG LAI ===== */
+    .t2{--bg:#070a12;--tx:#d9deea;--mu:#8b96ad;--cd:rgba(255,255,255,.04);--bd:1px solid rgba(255,255,255,.1);--cr:16px;--r:10px;--bt:#0a0d14;--f:&#x27;Space Grotesk&#x27;,sans-serif;--fh:&#x27;Space Grotesk&#x27;,sans-serif;--hw:700;--sp:96px}
+    .t2 .hd{top:12px;left:50%;right:auto;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));border-radius:16px;background:rgba(10,13,22,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1)}
+    .t2 .hdi{padding:0 20px}.t2 .hd.sc{background:rgba(7,10,18,.88)}
+    .t2 .hero{background:radial-gradient(700px 420px at 80% 8%,rgba(252,154,25,.3),transparent 60%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/48px 48px}
+    .t2 .hero .w{grid-template-columns:1fr;text-align:center;justify-items:center}.t2 .hero p,.t2 .dm{margin-left:auto;margin-right:auto}.t2 .tr{justify-content:center}
+    .t2 .hv{background:#fff;border-radius:24px;padding:20px;max-height:360px;box-shadow:0 0 0 1px rgba(252,154,25,.5),0 0 90px rgba(252,154,25,.35)}
+    .t2 h1,.t2 h2{background:linear-gradient(90deg,#fff,#ffd596 60%,var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .t2 h1 b{-webkit-text-fill-color:var(--o)}.t2 .btn{box-shadow:0 0 28px rgba(252,154,25,.45)}
+    .t2 .g3.sg{grid-template-columns:repeat(4,1fr)}.t2 .sg .sv:nth-child(1),.t2 .sg .sv:nth-child(6){grid-column:span 2}
+    .t2 .sv img{filter:brightness(0) invert(1)}.t2 .card:hover,.t2 details:hover{border-color:rgba(252,154,25,.7);box-shadow:0 0 40px rgba(252,154,25,.16);transform:translateY(-4px)}
+    .t2 .alt{background:linear-gradient(180deg,transparent,rgba(252,154,25,.06),transparent)}
+    .t2 .hot{border-color:var(--o);box-shadow:0 0 60px rgba(252,154,25,.25)}
+    .t2 .cb{background:linear-gradient(135deg,rgba(252,154,25,.3),rgba(252,154,25,.05));border:1px solid rgba(252,154,25,.45)}
+    .t2 .ft{background:#04060b;border-top:1px solid rgba(252,154,25,.45)}.t2 .nw small,.t2 .nw h3{font-family:var(--f)}
+    .t2 .fl a{box-shadow:0 0 28px rgba(252,154,25,.6)}
+    
+    /* ===== MẪU 3: THÂN THIỆN, GẦN GŨI, NĂNG ĐỘNG ===== */
+    .t3{--bg:#fffaf2;--tx:#3d2f28;--mu:#80695c;--cd:#fff;--bd:2px solid #3d2f28;--cr:28px;--r:99px;--bt:#fff;--f:Nunito,sans-serif;--fh:Nunito,sans-serif;--hw:900;--sp:90px;--w:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fffaf2&#x27; d=&#x27;M0 40C240 0 480 70 720 40s480-40 720 0v30H0z&#x27;/%3E%3C/svg%3E&quot;)}
+    .t3 .hd{top:14px;left:14px;right:14px;border-radius:99px;background:#fff;border:2px solid #3d2f28;box-shadow:4px 4px 0 #3d2f28}.t3 .hdi{padding:0 14px 0 22px;height:66px}
+    .t3 .hero{background:#fff3df}.t3 .hero::before{content:&quot;&quot;;position:absolute;right:-120px;top:-100px;width:560px;height:560px;background:#ffd699;border-radius:46% 54% 60% 40%/50% 40% 60% 50%;animation:mv 10s ease-in-out infinite alternate}
+    .t3 .hero::after{content:&quot;&quot;;position:absolute;left:0;right:0;bottom:-1px;height:70px;background:var(--w) 0 0/100% 100%;z-index:2}
+    .t3 .hv{order:-1;animation:fl 5s ease-in-out infinite}.t3 .hero p{color:#6b574b}
+    .t3 h1 b{background:var(--o);color:#fff;padding:0 .22em;border-radius:14px;display:inline-block;transform:rotate(-2deg)}
+    .t3 .dm{box-shadow:5px 5px 0 #3d2f28;padding:6px}.t3 .btn{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28}.t3 .btn:hover{box-shadow:1px 1px 0 #3d2f28;transform:translate(2px,2px)}
+    .t3 .card,.t3 details{box-shadow:5px 5px 0 #3d2f28}.t3 .card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 #3d2f28}
+    .t3 .sg .sv:nth-child(3n+1),.t3 .po:nth-child(odd){background:#ffe9c7}.t3 .sg .sv:nth-child(3n+2){background:#d8f1e4}.t3 .sg .sv:nth-child(3n),.t3 .po:nth-child(even){background:#fde0e6}
+    .t3 .hot{background:#ffe9c7}.t3 .tm:nth-child(2){background:#d8f1e4}.t3 .tm:nth-child(3){background:#fde0e6}.t3 .av{border:2px solid #3d2f28}
+    .t3 .cb{border:2px solid #3d2f28;box-shadow:6px 6px 0 #3d2f28}.t3 .tag{border:2px solid #3d2f28}
+    .t3 .ft{background:var(--o);color:#fff;margin-top:70px}.t3 .ft::before{content:&quot;&quot;;position:absolute;left:0;right:0;top:-69px;height:70px;background:url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 1440 70&#x27; preserveAspectRatio=&#x27;none&#x27;%3E%3Cpath fill=&#x27;%23fc9a19&#x27; d=&#x27;M0 30C240 70 480 0 720 30s480 40 720 0v40H0z&#x27;/%3E%3C/svg%3E&quot;) 0 0/100% 100%}
+    .t3 .ft a:hover{color:#3d2f28}.t3 .fl a{border:2px solid #3d2f28;box-shadow:3px 3px 0 #3d2f28;animation:fl 3s ease-in-out infinite}.t3 .fl .top{animation:none}
+    
+    @media(max-width:900px){
+    .mb{display:block}nav{display:none}.hd.open nav{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);color:var(--tx);padding:18px 24px;border-radius:0 0 16px 16px}
+    .hdi&gt;.btn{display:none}.hero .w,.wy,.ft .fg,.pg{grid-template-columns:1fr}.g3,.t2 .g3.sg{grid-template-columns:1fr}.t2 .sg .sv:nth-child(n){grid-column:auto}
+    .t3 .hv{order:0}.hero .w{padding-top:100px;min-height:auto}.t3 .hd{border-radius:28px}}
+    &lt;/style&gt;&lt;/head&gt;
+    &lt;body class=&quot;t3&quot;&gt;
+    &lt;header class=&quot;hd&quot; id=&quot;hd&quot;&gt;&lt;div class=&quot;w hdi&quot;&gt;&lt;a class=&quot;lg&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/logo.png&quot; alt=&quot;Hoster.vn&quot;&gt;&lt;/a&gt;
+    &lt;nav&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Tên miền&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Web hosting&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Email hosting&lt;/a&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Máy chủ&lt;/a&gt;&lt;a href=&quot;#dich-vu&quot;&gt;Dịch vụ&lt;/a&gt;&lt;a href=&quot;#tai-sao&quot;&gt;Đại lý&lt;/a&gt;&lt;a href=&quot;#faq&quot;&gt;Hỗ trợ&lt;/a&gt;&lt;/nav&gt;
+    &lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;button class=&quot;mb&quot; aria-label=&quot;Menu&quot;&gt;☰&lt;/button&gt;&lt;/div&gt;&lt;/header&gt;
+    
+    &lt;section class=&quot;hero&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div&gt;
+    &lt;h1&gt;Web hosting, VPS &amp;amp; &lt;b&gt;tên miền&lt;/b&gt; tốc độ cao&lt;/h1&gt;
+    &lt;p&gt;Hạ tầng ổn định, hỗ trợ 24/7, dùng thử 7 ngày. Kiểm tra tên miền của bạn ngay hôm nay.&lt;/p&gt;
+    &lt;form class=&quot;dm&quot; onsubmit=&quot;return false&quot;&gt;&lt;input placeholder=&quot;Nhập tên miền, ví dụ: congty.vn&quot; aria-label=&quot;Tên miền&quot;&gt;&lt;button class=&quot;btn&quot;&gt;Kiểm tra&lt;/button&gt;&lt;/form&gt;
+    &lt;div class=&quot;tr&quot;&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Uptime 99.9%&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hỗ trợ 24/7&lt;/span&gt;&lt;span&gt;&lt;i&gt;✓&lt;/i&gt;Hoàn tiền 30 ngày&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;img class=&quot;hv&quot; src=&quot;hoster/Banner-image.png&quot; alt=&quot;Hạ tầng Hoster.vn&quot;&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;dich-vu&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Dịch vụ của chúng tôi&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Giải pháp hạ tầng số trọn gói cho doanh nghiệp và cá nhân.&lt;/p&gt;
+    &lt;div class=&quot;g3 sg&quot;&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/domain.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tên miền&lt;/h3&gt;&lt;p&gt;Đăng ký, gia hạn và bảo mật tên miền cho website.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/web-hosting.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Web hosting&lt;/h3&gt;&lt;p&gt;Tốc độ cao, uptime 99.9%, có cPanel và SSL.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/email.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Email business&lt;/h3&gt;&lt;p&gt;Email theo tên miền, bảo mật cao, chống spam.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/vps.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ VPS&lt;/h3&gt;&lt;p&gt;Máy chủ ảo hiệu năng cao, cấu hình linh hoạt.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/servers.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Máy chủ riêng&lt;/h3&gt;&lt;p&gt;Dành cho doanh nghiệp cần hiệu năng cao.&lt;/p&gt;&lt;/a&gt;
+    &lt;a class=&quot;card sv rv&quot; href=&quot;#cta&quot;&gt;&lt;img src=&quot;hoster/system-integration.svg&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tích hợp hệ thống&lt;/h3&gt;&lt;p&gt;Tư vấn, triển khai giải pháp tích hợp CNTT.&lt;/p&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;bang-gia&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Bảng giá hosting&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Chọn gói phù hợp, nâng cấp bất cứ lúc nào.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Khởi đầu&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;49.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;5 GB SSD&lt;/li&gt;&lt;li&gt;1 website&lt;/li&gt;&lt;li&gt;SSL miễn phí&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl hot rv&quot;&gt;&lt;em class=&quot;tag&quot;&gt;Phổ biến&lt;/em&gt;&lt;h3&gt;Doanh nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;129.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;30 GB SSD&lt;/li&gt;&lt;li&gt;5 website&lt;/li&gt;&lt;li&gt;Sao lưu hằng ngày&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;card pl rv&quot;&gt;&lt;h3&gt;Chuyên nghiệp&lt;/h3&gt;&lt;div class=&quot;pr&quot;&gt;299.000đ&lt;small&gt;/tháng&lt;/small&gt;&lt;/div&gt;&lt;ul&gt;&lt;li&gt;100 GB SSD&lt;/li&gt;&lt;li&gt;Không giới hạn website&lt;/li&gt;&lt;li&gt;Hỗ trợ ưu tiên&lt;/li&gt;&lt;/ul&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Chọn gói&lt;/a&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Giá và cấu hình chỉ là dữ liệu minh họa để dựng giao diện.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tai-sao&quot;&gt;&lt;div class=&quot;w wy&quot;&gt;&lt;div class=&quot;rv&quot;&gt;&lt;h2&gt;Tại sao chọn Hoster Việt Nam?&lt;/h2&gt;&lt;p&gt;Sản phẩm giá trị cao, dịch vụ hỗ trợ hiệu quả với chi phí phù hợp nhất cho doanh nghiệp của bạn.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;#cta&quot;&gt;Nhận tư vấn&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;pg&quot;&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Dung-thu-dich-vu-07-ngay.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Dùng thử 07 ngày&lt;/h3&gt;&lt;p&gt;Trải nghiệm trước khi đăng ký chính thức.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Hoan-tra-lai-tien-1.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hoàn trả tiền&lt;/h3&gt;&lt;p&gt;Hoàn tiền trong 30 ngày nếu chưa hài lòng.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/Ho-tro-chuyen-doi-2.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Hỗ trợ chuyển đổi&lt;/h3&gt;&lt;p&gt;Chuyển từ nhà cung cấp khác về Hoster.&lt;/p&gt;&lt;/div&gt;
+    &lt;div class=&quot;card po rv&quot;&gt;&lt;img src=&quot;hoster/He-thong-tuong-lua.png&quot; alt=&quot;&quot;&gt;&lt;h3&gt;Tường lửa&lt;/h3&gt;&lt;p&gt;Phòng thủ IP cho tất cả khách hàng.&lt;/p&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;faq&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Câu hỏi thường gặp&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Những điều khách hàng hay hỏi trước khi đăng ký.&lt;/p&gt;
+    &lt;div class=&quot;fq&quot;&gt;
+    &lt;details class=&quot;rv&quot; open&gt;&lt;summary&gt;Web hosting là gì?&lt;/summary&gt;&lt;p&gt;Là dịch vụ cung cấp không gian lưu trữ và băng thông để website của bạn hoạt động trên Internet 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Tôi có thể dùng thử dịch vụ không?&lt;/summary&gt;&lt;p&gt;Có. Hoster hỗ trợ dùng thử 7 ngày và hoàn tiền trong 30 ngày nếu bạn chưa hài lòng.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Chọn hosting Windows hay Linux?&lt;/summary&gt;&lt;p&gt;Website PHP/WordPress thường dùng Linux; ứng dụng .NET cần Windows. Đội ngũ Hoster sẽ tư vấn theo nhu cầu.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Hoster có hỗ trợ chuyển website từ nhà cung cấp khác?&lt;/summary&gt;&lt;p&gt;Có, chúng tôi hỗ trợ toàn bộ việc chuyển đổi về hệ thống Hoster.&lt;/p&gt;&lt;/details&gt;
+    &lt;details class=&quot;rv&quot;&gt;&lt;summary&gt;Làm sao liên hệ hỗ trợ kỹ thuật?&lt;/summary&gt;&lt;p&gt;Gọi 0225.710.6.222 hoặc email contact@hoster.vn, hỗ trợ 24/7.&lt;/p&gt;&lt;/details&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;danh-gia&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Khách hàng nói gì về Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Sự hài lòng của khách hàng là thước đo của chúng tôi.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Website chạy nhanh, hỗ trợ trả lời rất sớm khi mình cần chuyển hosting.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;A&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng A&lt;/b&gt;&lt;small&gt;Chủ shop online&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Giá hợp lý, cấu hình rõ ràng. Dùng thử 7 ngày giúp mình yên tâm trước khi mua.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;B&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng B&lt;/b&gt;&lt;small&gt;Doanh nghiệp vừa&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;figure class=&quot;card tm rv&quot;&gt;&lt;blockquote&gt;“Email doanh nghiệp ổn định, chống spam tốt, cả đội làm việc thuận tiện hơn.”&lt;/blockquote&gt;&lt;figcaption&gt;&lt;span class=&quot;av&quot;&gt;C&lt;/span&gt;&lt;div&gt;&lt;b&gt;Khách hàng C&lt;/b&gt;&lt;small&gt;Công ty dịch vụ&lt;/small&gt;&lt;/div&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+    &lt;/div&gt;&lt;p class=&quot;nt&quot;&gt;Nội dung đánh giá mang tính minh họa, thay bằng đánh giá thật khi triển khai.&lt;/p&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;tin-tuc&quot; class=&quot;alt&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;h2 class=&quot;rv&quot;&gt;Tin mới từ Hoster&lt;/h2&gt;&lt;p class=&quot;sub rv&quot;&gt;Cập nhật công nghệ và hướng dẫn hữu ích.&lt;/p&gt;
+    &lt;div class=&quot;g3&quot;&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Gmail-them-tinh-nang-tu-dich-van-ban-ho-tro-tieng-Viet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Gmail thêm tính năng tự dịch văn bản, hỗ trợ tiếng Việt&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/Dich-vu-Web-va-nhung-dieu-can-biet.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;Dịch vụ Web và những điều cần biết&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;a class=&quot;card nw rv&quot; href=&quot;#&quot;&gt;&lt;img src=&quot;hoster/cPanel-phien-ban-moi-11.38-ho-tro-SSL-tren-Share-IP.jpg&quot; alt=&quot;&quot;&gt;&lt;div&gt;&lt;small&gt;10/01/2025&lt;/small&gt;&lt;h3&gt;cPanel 11.38 hỗ trợ SSL trên Share IP&lt;/h3&gt;&lt;/div&gt;&lt;/a&gt;
+    &lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;section id=&quot;cta&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;cb rv&quot;&gt;&lt;h2&gt;Sẵn sàng đưa website của bạn lên mạng?&lt;/h2&gt;&lt;p&gt;Liên hệ ngay để được tư vấn gói dịch vụ phù hợp, miễn phí.&lt;/p&gt;&lt;a class=&quot;btn&quot; href=&quot;tel:02257106222&quot;&gt;Gọi 0225.710.6.222&lt;/a&gt;&lt;a class=&quot;btn gh&quot; href=&quot;mailto:contact@hoster.vn&quot;&gt;Gửi email&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
+    
+    &lt;footer class=&quot;ft&quot;&gt;&lt;div class=&quot;w&quot;&gt;&lt;div class=&quot;fg&quot;&gt;
+    &lt;div&gt;&lt;h4&gt;Hoster Việt Nam&lt;/h4&gt;&lt;p&gt;&lt;b&gt;Văn phòng:&lt;/b&gt; Tầng 4 tòa nhà Hatradimex, 22 Lý Tự Trọng, Hồng Bàng, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Trụ sở:&lt;/b&gt; 162 Hai Bà Trưng, Lê Chân, Hải Phòng&lt;/p&gt;&lt;p&gt;&lt;b&gt;Điện thoại:&lt;/b&gt; 0225.710.6.222 / 0936.247.365&lt;/p&gt;&lt;p&gt;&lt;b&gt;Email:&lt;/b&gt; contact@hoster.vn&lt;/p&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Thông tin cần biết&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Quy định sử dụng&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Hướng dẫn thanh toán&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn tên miền&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Tư vấn chọn hosting&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;h4&gt;Hỗ trợ&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;#faq&quot;&gt;Câu hỏi thường gặp&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#bang-gia&quot;&gt;Bảng giá&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#tin-tuc&quot;&gt;Tin tức&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;#cta&quot;&gt;Liên hệ&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;
+    &lt;/div&gt;&lt;div class=&quot;cp&quot;&gt;© 2026 Hoster Việt Nam. Mọi quyền được bảo lưu.&lt;/div&gt;&lt;/div&gt;&lt;/footer&gt;
+    
+    &lt;div class=&quot;fl&quot;&gt;&lt;a class=&quot;top&quot; id=&quot;tp&quot; href=&quot;#&quot; aria-label=&quot;Lên đầu trang&quot;&gt;↑&lt;/a&gt;&lt;a class=&quot;ph&quot; href=&quot;tel:02257106222&quot; aria-label=&quot;Gọi ngay&quot;&gt;☎&lt;/a&gt;&lt;/div&gt;
+    &lt;script&gt;
+    var h=document.getElementById(&#x27;hd&#x27;),t=document.getElementById(&#x27;tp&#x27;);
+    addEventListener(&#x27;scroll&#x27;,function(){h.classList.toggle(&#x27;sc&#x27;,scrollY&gt;40);t.classList.toggle(&#x27;on&#x27;,scrollY&gt;600)});
+    document.querySelector(&#x27;.mb&#x27;).onclick=function(){h.classList.toggle(&#x27;open&#x27;)};
+    document.querySelectorAll(&#x27;nav a&#x27;).forEach(function(a){a.onclick=function(){h.classList.remove(&#x27;open&#x27;)}});
+    var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add(&#x27;in&#x27;)})},{threshold:.12});
+    document.querySelectorAll(&#x27;.rv&#x27;).forEach(function(e){io.observe(e)});
+    &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+    "></iframe>
+    <script>document.querySelectorAll('.bar button').forEach(function (b) { b.onclick = function () { document.querySelectorAll('.bar button,iframe').forEach(function (e) { e.classList.remove('on') }); b.classList.add('on'); document.getElementById('f' + b.dataset.i).classList.add('on'); document.getElementById('op').href = 'mau-' + b.dataset.i } })</script>
+</body>
+
+</html>
