@@ -8,6 +8,8 @@ export type ServiceCategory =
   | 'email-hosting'
   | 'email-server'
   | 'vps'
+  | 'dedicated'
+  | 'database'
 
 export interface ServicePlanItem {
   slug: string
@@ -40,6 +42,8 @@ export const SERVICE_CATEGORY_LABELS: Record<ServiceCategory, string> = {
   'email-hosting': 'Email Hosting',
   'email-server': 'Email Server',
   vps: 'Máy chủ ảo (VPS)',
+  dedicated: 'Máy chủ riêng (Dedicated)',
+  database: 'Máy chủ Cơ sở dữ liệu',
 }
 
 /**
@@ -546,6 +550,126 @@ export const SERVICE_PLANS: ServicePlanItem[] = [
     price: 1337000,
     billingUnit: '/tháng',
     specs: ['Liên hệ chi tiết cấu hình mở rộng', 'Bandwidth: Không giới hạn', 'Hỗ trợ kỹ thuật 24/7'],
+  },
+
+  // Máy chủ riêng (Dedicated Server)
+  {
+    slug: 'mcr-intel',
+    name: 'MCR Intel',
+    category: 'dedicated',
+    subtitle: 'Máy chủ riêng Intel',
+    price: 1970000,
+    billingUnit: '/tháng',
+    specs: [
+      'CPU: Intel Xeon E3-1220 V2 (3.1GHz, 8MB Cache, 4C/4T)',
+      'Disk: 500 GB SATA',
+      'RAM: 4 GB',
+      'Bandwidth: Không giới hạn',
+      '01 IP tĩnh, toàn quyền Root/Administrator',
+    ],
+    note: '3T: 1.970.000đ/th • 6T: 1.740.000đ/th • 12T: 1.620.000đ/th',
+  },
+  {
+    slug: 'mcr-hp',
+    name: 'MCR HP',
+    category: 'dedicated',
+    subtitle: 'Máy chủ riêng HP',
+    price: 3210000,
+    billingUnit: '/tháng',
+    featured: true,
+    badge: 'Khuyên dùng',
+    specs: [
+      'CPU: Intel Xeon E3-1220 V3 (3.1GHz, 8MB Cache, 4C/4T)',
+      'Disk: 500 GB SATA',
+      'RAM: 4 GB',
+      'Bandwidth: Không giới hạn',
+      '01 IP tĩnh, toàn quyền Root/Administrator',
+    ],
+    note: '3T: 3.210.000đ/th • 6T: 2.840.000đ/th • 12T: 2.650.000đ/th',
+  },
+  {
+    slug: 'mcr-dell',
+    name: 'MCR Dell',
+    category: 'dedicated',
+    subtitle: 'Máy chủ riêng Dell',
+    price: 3650000,
+    billingUnit: '/tháng',
+    specs: [
+      'CPU: Intel Xeon E3-1220 V3 (3.1GHz, 8MB Cache, 4C/4T)',
+      'Disk: 500 GB SATA',
+      'RAM: 4 GB',
+      'Bandwidth: Không giới hạn',
+      '01 IP tĩnh, toàn quyền Root/Administrator',
+    ],
+    note: '3T: 3.650.000đ/th • 6T: 3.230.000đ/th • 12T: 3.020.000đ/th',
+  },
+
+  // Máy chủ Cơ sở dữ liệu (Database Hosting)
+  {
+    slug: 'dbh-bronze',
+    name: 'DBH Bronze',
+    category: 'database',
+    subtitle: 'Database Hosting gói ĐỒNG — cá nhân, startup',
+    price: 100000,
+    billingUnit: '/tháng',
+    specs: [
+      'Dung lượng: 2 GB',
+      'Bộ nhớ (RAM): 8 GB',
+      'Lưu lượng: Không giới hạn',
+      'Số lượng database: 1',
+      'Số lượng user: 2',
+      'Số lượng kết nối: 10',
+    ],
+  },
+  {
+    slug: 'dbh-silver',
+    name: 'DBH Silver',
+    category: 'database',
+    subtitle: 'Database Hosting gói BẠC — doanh nghiệp vừa và nhỏ',
+    price: 250000,
+    billingUnit: '/tháng',
+    featured: true,
+    badge: 'Phổ biến',
+    specs: [
+      'Dung lượng: 6 GB',
+      'Bộ nhớ (RAM): 8 GB',
+      'Lưu lượng: Không giới hạn',
+      'Số lượng database: 3',
+      'Số lượng user: 6',
+      'Số lượng kết nối: 60',
+    ],
+  },
+  {
+    slug: 'dbh-gold',
+    name: 'DBH Gold',
+    category: 'database',
+    subtitle: 'Database Hosting gói VÀNG — doanh nghiệp',
+    price: 350000,
+    billingUnit: '/tháng',
+    specs: [
+      'Dung lượng: 10 GB',
+      'Bộ nhớ (RAM): 8 GB',
+      'Lưu lượng: Không giới hạn',
+      'Số lượng database: 5',
+      'Số lượng user: 20',
+      'Số lượng kết nối: 200',
+    ],
+  },
+  {
+    slug: 'dbh-platinum',
+    name: 'DBH Platinum',
+    category: 'database',
+    subtitle: 'Database Hosting gói BẠCH KIM — nhiều nhân sự',
+    price: 600000,
+    billingUnit: '/tháng',
+    specs: [
+      'Dung lượng: 20 GB',
+      'Bộ nhớ (RAM): 8 GB',
+      'Lưu lượng: Không giới hạn',
+      'Số lượng database: 10',
+      'Số lượng user: Không giới hạn',
+      'Số lượng kết nối: Không giới hạn',
+    ],
   },
 ]
 

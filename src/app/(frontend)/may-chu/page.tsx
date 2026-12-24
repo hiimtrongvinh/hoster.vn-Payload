@@ -22,14 +22,14 @@ const SERVER_LINES = [
   {
     title: 'Máy chủ riêng (Dedicated)',
     href: '/may-chu/rieng',
-    priceFrom: 'Liên hệ báo giá',
+    priceFrom: '1.970.000đ/tháng',
     icon: Server,
     desc: 'Toàn quyền khai thác phần cứng vật lý dành cho hệ thống tải lớn và yêu cầu bảo mật cao.',
   },
   {
     title: 'Máy chủ Cơ sở dữ liệu',
     href: '/may-chu/co-so-du-lieu',
-    priceFrom: 'Liên hệ báo giá',
+    priceFrom: '100.000đ/tháng',
     icon: Database,
     desc: 'Tối ưu I/O và bộ nhớ cho MySQL, PostgreSQL, SQL Server và các hệ thống ERP/CRM.',
   },

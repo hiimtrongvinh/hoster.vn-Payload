@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import React from 'react'
-import { Building, Landmark, ReceiptText } from 'lucide-react'
+import { Building, Landmark, Phone } from 'lucide-react'
 
 import { SITE_INFO } from '@/data/siteStructure'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
@@ -8,24 +8,19 @@ import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Hướng dẫn thanh toán | Hoster.vn',
-  description: 'Các hình thức thanh toán dịch vụ tên miền, hosting, email và máy chủ tại Hoster Việt Nam.',
+  description: 'Thông tin thanh toán trực tiếp và tài khoản chuyển khoản ngân hàng chính thức của Hoster Việt Nam.',
 }
 
-const METHODS = [
+const BANK_ACCOUNTS = [
   {
-    icon: Landmark,
-    title: 'Chuyển khoản ngân hàng',
-    desc: 'Thanh toán nhanh qua chuyển khoản 24/7. Nội dung chuyển khoản ghi rõ: Tên miền / Mã dịch vụ + Số điện thoại liên hệ.',
+    bank: 'Ngân hàng TMCP Kỹ thương Việt Nam (Techcombank) – Chi nhánh Hải Phòng',
+    owner: 'HOÀNG VĂN CÔNG',
+    accountNumber: '19035 384 203 018',
   },
   {
-    icon: Building,
-    title: 'Thanh toán trực tiếp tại văn phòng',
-    desc: `Đến trực tiếp văn phòng giao dịch: ${SITE_INFO.office} trong giờ hành chính để được tư vấn và thanh toán.`,
-  },
-  {
-    icon: ReceiptText,
-    title: 'Xuất hóa đơn GTGT (VAT)',
-    desc: 'Quý khách vui lòng cung cấp tên công ty, mã số thuế, địa chỉ và email nhận hóa đơn điện tử khi đăng ký dịch vụ.',
+    bank: 'Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank) – Chi nhánh Hải Phòng',
+    owner: 'CÔNG TY CỔ PHẦN CÔNG NGHỆ VÀ TRUYỀN THÔNG DUYÊN HẢI',
+    accountNumber: '0031 0001 85024',
   },
 ]
 
@@ -39,25 +34,70 @@ export default function ThanhToanPage() {
         ]}
         eyebrow="Thanh toán"
         title="Hướng dẫn thanh toán dịch vụ"
-        description="Quy trình thanh toán minh bạch, xác nhận nhanh và hỗ trợ đầy đủ hóa đơn điện tử cho doanh nghiệp."
+        description="Cảm ơn Quý khách đã sử dụng dịch vụ của Hoster Việt Nam. Quý khách có thể thanh toán trực tiếp tại văn phòng hoặc chuyển khoản ngân hàng."
       />
 
       <section className="py-16">
-        <div className="mx-auto grid max-w-[1220px] gap-6 px-6 md:grid-cols-3">
-          {METHODS.map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
-              <Icon className="h-9 w-9 text-[#fc9a19]" />
-              <h2 className="mt-4 text-[19px] font-bold text-[#1f2430]">{title}</h2>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{desc}</p>
+        <div className="mx-auto max-w-[1060px] space-y-8 px-6">
+          {/* Method 1 */}
+          <div className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
+            <div className="flex items-start gap-3.5">
+              <Building className="mt-1 h-7 w-7 shrink-0 text-[#fc9a19]" />
+              <div>
+                <h2 className="text-[20px] font-bold text-[#1f2430]">
+                  1. Trực tiếp tại văn phòng Hoster Việt Nam
+                </h2>
+                <p className="mt-2 text-[15px] text-[#475467]">
+                  <b>Địa chỉ:</b> {SITE_INFO.office}
+                </p>
+                <p className="mt-1 text-[15px] text-[#475467]">
+                  <b>Điện thoại:</b> {SITE_INFO.phone} / {SITE_INFO.hotline}
+                </p>
+              </div>
             </div>
-          ))}
-        </div>
-        <div className="mx-auto mt-8 max-w-[1220px] px-6">
-          <div className="rounded-2xl border border-[#fde8c5] bg-[#fffaf2] p-6 text-[14.5px] text-[#475467]">
-            * Để đảm bảo an toàn giao dịch, vui lòng liên hệ hotline{' '}
-            <b className="text-[#1f2430]">{SITE_INFO.phone}</b> hoặc email{' '}
-            <b className="text-[#1f2430]">{SITE_INFO.email}</b> để xác nhận thông tin số tài khoản
-            chính thức trước khi chuyển khoản.
+          </div>
+
+          {/* Method 2 */}
+          <div className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
+            <div className="flex items-center gap-3">
+              <Landmark className="h-7 w-7 text-[#fc9a19]" />
+              <h2 className="text-[20px] font-bold text-[#1f2430]">2. Chuyển khoản qua ngân hàng</h2>
+            </div>
+
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              {BANK_ACCOUNTS.map((acc) => (
+                <div
+                  key={acc.accountNumber}
+                  className="rounded-xl border border-[#fde8c5] bg-[#fffaf2] p-5"
+                >
+                  <div className="text-[13px] font-semibold uppercase tracking-wide text-[#c76a00]">
+                    Chủ tài khoản
+                  </div>
+                  <div className="mt-1 text-[15.5px] font-bold text-[#1f2430]">{acc.owner}</div>
+
+                  <div className="mt-4 text-[13px] font-semibold uppercase tracking-wide text-[#c76a00]">
+                    Số tài khoản
+                  </div>
+                  <div className="mt-1 text-[22px] font-extrabold tracking-wider text-[#d97706]">
+                    {acc.accountNumber}
+                  </div>
+
+                  <div className="mt-3 text-[14px] text-[#475467]">{acc.bank}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Hotline note */}
+          <div className="flex items-start gap-3 rounded-2xl border border-[#e6e9ef] bg-[#f9fafb] p-6 text-[14.5px] text-[#475467]">
+            <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#fc9a19]" />
+            <p>
+              Nếu Quý khách cần hỗ trợ xác nhận giao dịch hoặc xuất hóa đơn VAT, vui lòng gọi{' '}
+              <a href="tel:0936247365" className="font-bold text-[#1f2430] hover:text-[#e5830a]">
+                Hotline: {SITE_INFO.hotline}
+              </a>
+              . Chúng tôi hân hạnh phục vụ 24x7x365.
+            </p>
           </div>
         </div>
       </section>
@@ -66,4 +106,3 @@ export default function ThanhToanPage() {
     </>
   )
 }
-
