@@ -19,8 +19,8 @@ export function Footer() {
         </svg>
       </div>
 
-      <div className="bg-[#fff5e6] px-6 pb-8 pt-6">
-        <div className="mx-auto grid max-w-[1220px] gap-10 lg:grid-cols-[1.35fr_1fr_1fr]">
+      <div className="bg-[#fff5e6] pb-8 pt-6">
+        <div className="mx-auto grid max-w-[1220px] gap-10 px-6 lg:grid-cols-[1.35fr_1fr_1fr]">
           <div>
             <Link href="/" className="inline-block">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -69,7 +69,7 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mx-auto mt-10 flex max-w-[1220px] flex-col justify-between gap-3 border-t border-black/10 pt-5 text-[13px] text-[#667085] sm:flex-row sm:items-center">
+        <div className="mx-auto mt-10 flex max-w-[1220px] flex-col justify-between gap-3 border-t border-black/10 px-6 pt-5 text-[13px] text-[#667085] sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {SITE_INFO.name}. Mọi quyền được bảo lưu.
           </p>
