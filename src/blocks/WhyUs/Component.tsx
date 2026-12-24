@@ -12,12 +12,12 @@ export const WhyUsBlock: React.FC<Props> = ({ heading, content, buttonLabel, but
             </svg>
         </div>
 
-        <div className="bg-[#fc9a19] px-6 py-10 text-black">
-            <div className="mx-auto grid max-w-[1180px] items-center gap-10 lg:grid-cols-2">
+        <div className="bg-[#fc9a19] py-10 text-black">
+            <div className="mx-auto grid max-w-[1220px] items-center gap-10 px-6 lg:grid-cols-2">
                 <div>
-                    <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-tight tracking-tight">{heading}</h2>
+                    <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-tight tracking-tight text-balance">{heading}</h2>
                     {(content || '').split('\n').map((p, i) => (
-                        <p key={i} className="mt-4 max-w-[480px] text-[17px] leading-relaxed">{p}</p>
+                        <p key={i} className="mt-4 max-w-[520px] text-[17px] leading-relaxed text-balance">{p}</p>
                     ))}
                     {buttonLabel && (
                         <a

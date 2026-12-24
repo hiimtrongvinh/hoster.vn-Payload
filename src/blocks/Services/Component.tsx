@@ -5,17 +5,17 @@ import type { ServicesBlock as Props } from '@/payload-types'
 export const ServicesBlock: React.FC<Props> = ({ heading, intro, items }) => (
     <section
         id="dich-vu"
-        className="bg-[#f1f2f5] px-6 py-20 text-[#3a3a40]"
+        className="bg-[#f1f2f5] py-20 text-[#3a3a40]"
         style={{
             backgroundImage: 'radial-gradient(#d9dce3 1.5px, transparent 1.5px)',
             backgroundSize: '22px 22px',
         }}
     >
-        <div className="mx-auto max-w-[1180px]">
-            <h2 className="text-center text-[clamp(26px,3.4vw,38px)] font-bold tracking-tight text-black">
+        <div className="mx-auto max-w-[1220px] px-6">
+            <h2 className="text-center text-[clamp(26px,3.4vw,38px)] font-bold tracking-tight text-black text-balance">
                 {heading}
             </h2>
-            {intro && <p className="mx-auto mt-3 max-w-[680px] text-center text-[#667085]">{intro}</p>}
+            {intro && <p className="mx-auto mt-3 max-w-[680px] text-center text-[#667085] text-balance">{intro}</p>}
             <div className="mt-11 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {(items || []).map((it, i) => (
                     <a
@@ -31,8 +31,8 @@ export const ServicesBlock: React.FC<Props> = ({ heading, intro, items }) => (
                                 className="h-11 w-11 transition group-hover:brightness-0 group-hover:invert"
                             />
                         </div>
-                        <h3 className="mt-5 text-lg font-bold text-black transition group-hover:text-white">{it.title}</h3>
-                        <p className="mt-1.5 text-sm text-[#667085] transition group-hover:text-white">{it.description}</p>
+                        <h3 className="mt-5 text-lg font-bold text-black text-balance transition group-hover:text-white">{it.title}</h3>
+                        <p className="mt-1.5 text-sm leading-relaxed text-[#667085] text-balance transition group-hover:text-white">{it.description}</p>
                     </a>
                 ))}
             </div>

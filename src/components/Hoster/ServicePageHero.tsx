@@ -57,10 +57,10 @@ export const ServicePageHero: React.FC<ServicePageHeroProps> = ({
               {eyebrow}
             </span>
           )}
-          <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+          <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] text-balance md:text-[44px]">
             {title}
           </h1>
-          <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] md:text-[18px]">
+          <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-balance md:text-[18px]">
             {description}
           </p>
 

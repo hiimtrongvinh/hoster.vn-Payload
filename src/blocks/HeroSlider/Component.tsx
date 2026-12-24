@@ -75,7 +75,8 @@ export const HeroSliderBlock: React.FC<HeroSliderBlockProps> = ({ slides }) => {
 
     return (
         <section
-            className="relative -mt-16 min-h-[100svh] overflow-hidden bg-white text-[#3a3a40] lg:h-[100svh] lg:min-h-[560px]" aria-roledescription="carousel"
+            className="relative min-h-[calc(100svh-74px)] overflow-hidden bg-white text-[#3a3a40] lg:h-[calc(100svh-74px)] lg:min-h-[540px]"
+            aria-roledescription="carousel"
             aria-label="Giới thiệu"
             style={{
                 backgroundImage: 'url(/hoster/banner-slider.jpg)',
@@ -103,38 +104,40 @@ export const HeroSliderBlock: React.FC<HeroSliderBlockProps> = ({ slides }) => {
                 {items.map((slide, i) => {
                     const lines = (slide.title || '').split('\n')
                     return (
-                        <div key={slide.id || i} className="min-w-full shrink-0 snap-start snap-always lg:h-full">                            <div className="mx-auto grid max-w-[1320px] items-center gap-8 px-8 pb-20 pt-28 lg:h-full lg:grid-cols-2 lg:gap-12 lg:pb-16 lg:pt-24">                                <div>
-                            <h2 className="text-[clamp(24px,7vw,52px)] font-extrabold leading-[1.15] tracking-tight text-black lg:text-[clamp(24px,3.9vw,56px)]">
-                                {lines.map((line, k) => (
-                                    <span
-                                        key={k}
-                                        className={`block whitespace-nowrap ${slide.accentLine === k + 1 ? 'text-[#fc9a19]' : ''
-                                            }`}
-                                    >
-                                        {line}
-                                    </span>
-                                ))}
-                            </h2>
-                            {slide.description && (
-                                <p className="mt-5 max-w-[480px] text-lg leading-relaxed">{slide.description}</p>
-                            )}
-                            {slide.buttonLabel && (
-                                <a
-                                    href={slide.buttonLink || '#'}
-                                    className="mt-8 inline-flex items-center rounded bg-[#fc9a19] px-8 py-3 font-semibold text-white transition-colors hover:bg-[#e8870a]"
-                                >
-                                    {slide.buttonLabel} →
-                                </a>
-                            )}
-                        </div>
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img
-                                src={slide.imagePath}
-                                alt={slide.imageAlt || ''}
-                                draggable={false}
-                                className="pointer-events-none mx-auto max-h-[min(500px,55svh)] w-full select-none object-contain"
-                            />
-                        </div>
+                        <div key={slide.id || i} className="min-w-full shrink-0 snap-start snap-always lg:h-full">
+                            <div className="mx-auto grid max-w-[1220px] items-center gap-8 px-6 pb-16 pt-12 lg:h-full lg:grid-cols-2 lg:gap-12 lg:py-10">
+                                <div>
+                                    <h2 className="text-[clamp(26px,6.5vw,52px)] font-extrabold leading-[1.15] tracking-tight text-black text-balance lg:text-[clamp(28px,3.8vw,54px)]">
+                                        {lines.map((line, k) => (
+                                            <span
+                                                key={k}
+                                                className={`block ${slide.accentLine === k + 1 ? 'text-[#fc9a19]' : ''
+                                                    }`}
+                                            >
+                                                {line}
+                                            </span>
+                                        ))}
+                                    </h2>
+                                    {slide.description && (
+                                        <p className="mt-5 max-w-[520px] text-lg leading-relaxed text-balance">{slide.description}</p>
+                                    )}
+                                    {slide.buttonLabel && (
+                                        <a
+                                            href={slide.buttonLink || '#'}
+                                            className="mt-8 inline-flex items-center rounded-lg bg-[#fc9a19] px-8 py-3 font-semibold text-white transition-colors hover:bg-[#e8870a]"
+                                        >
+                                            {slide.buttonLabel} →
+                                        </a>
+                                    )}
+                                </div>
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                <img
+                                    src={slide.imagePath}
+                                    alt={slide.imageAlt || ''}
+                                    draggable={false}
+                                    className="pointer-events-none mx-auto max-h-[min(480px,calc(100svh-180px))] w-full select-none object-contain"
+                                />
+                            </div>
                         </div>
                     )
                 })}
