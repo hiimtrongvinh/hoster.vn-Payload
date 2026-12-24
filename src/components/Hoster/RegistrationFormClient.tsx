@@ -1,0 +1,249 @@
+'use client'
+
+import React, { useMemo, useState } from 'react'
+import { useSearchParams } from 'next/navigation'
+import { CheckCircle2 } from 'lucide-react'
+
+import {
+  formatVND,
+  SERVICE_CATEGORY_LABELS,
+  SERVICE_PLANS,
+} from '@/data/pricing'
+
+export const RegistrationFormClient: React.FC = () => {
+  const searchParams = useSearchParams()
+  const preselectedPlan = searchParams.get('dich-vu') || ''
+  const preselectedDomain = searchParams.get('ten-mien') || ''
+
+  const [fullName, setFullName] = useState('')
+  const [phone, setPhone] = useState('')
+  const [email, setEmail] = useState('')
+  const [selectedService, setSelectedService] = useState(
+    preselectedPlan || (preselectedDomain ? 'ten-mien' : 'ls-silver'),
+  )
+  const [period, setPeriod] = useState('12')
+  const [domain, setDomain] = useState(preselectedDomain)
+  const [note, setNote] = useState('')
+  const [submitted, setSubmitted] = useState(false)
+
+  const planObj = useMemo(
+    () => SERVICE_PLANS.find((p) => p.slug === selectedService),
+    [selectedService],
+  )
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault()
+    setSubmitted(true)
+  }
+
+  if (submitted) {
+    return (
+      <div className="mx-auto max-w-[640px] rounded-2xl border border-emerald-200 bg-emerald-50/70 p-8 text-center">
+        <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-600" />
+        <h2 className="mt-4 text-[24px] font-bold text-[#1f2430]">Đã ghi nhận yêu cầu đăng ký!</h2>
+        <p className="mt-2 text-[15px] text-[#475467]">
+          Cảm ơn <b>{fullName || 'Quý khách'}</b>. Đội ngũ Hoster Việt Nam sẽ liên hệ qua số{' '}
+          <b>{phone}</b> hoặc email <b>{email}</b> trong giờ làm việc để xác nhận dịch vụ{' '}
+          <b>{planObj ? planObj.name : domain || selectedService}</b>.
+        </p>
+        <p className="mt-3 text-[12.5px] text-[#667085]">
+          * Bản demo hiện hiển thị xác nhận phía client; có thể nối thẳng vào Payload Form Submissions khi cấu hình database production.
+        </p>
+        <button
+          type="button"
+          onClick={() => setSubmitted(false)}
+          className="mt-6 rounded-lg bg-[#fc9a19] px-6 py-2.5 text-[14.5px] font-semibold text-white hover:bg-[#e5830a]"
+        >
+          Gửi yêu cầu khác
+        </button>
+      </div>
+    )
+  }
+
+  const inputClass =
+    'mt-1.5 w-full rounded-lg border border-[#d0d5dd] bg-white px-3.5 py-2.5 text-[15px] text-[#1f2430] outline-none transition-colors focus:border-[#fc9a19] focus:ring-2 focus:ring-[#fc9a19]/20'
+
+  return (
+    <div className="grid gap-8 lg:grid-cols-[1.4fr_0.9fr]">
+      <form
+        onSubmit={handleSubmit}
+        className="rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-[0_6px_28px_rgba(16,24,40,0.05)] md:p-8"
+      >
+        <h2 className="text-[22px] font-bold text-[#1f2430]">Thông tin đăng ký dịch vụ</h2>
+        <p className="mt-1 text-[14px] text-[#667085]">
+          Form hợp nhất thay thế 12 trang đăng ký rời rạc trước đây — chọn nhanh gói dịch vụ bất kỳ.
+        </p>
+
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          <div>
+            <label htmlFor="reg-name" className="text-[14px] font-semibold text-[#344054]">
+              Họ và tên *
+            </label>
+            <input
+              id="reg-name"
+              required
+              value={fullName}
+              onChange={(e) => setFullName(e.target.value)}
+              placeholder="Nguyễn Văn A"
+              className={inputClass}
+            />
+          </div>
+          <div>
+            <label htmlFor="reg-phone" className="text-[14px] font-semibold text-[#344054]">
+              Số điện thoại *
+            </label>
+            <input
+              id="reg-phone"
+              required
+              type="tel"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              placeholder="09xx xxx xxx"
+              className={inputClass}
+            />
+          </div>
+        </div>
+
+        <div className="mt-5">
+          <label htmlFor="reg-email" className="text-[14px] font-semibold text-[#344054]">
+            Email liên hệ *
+          </label>
+          <input
+            id="reg-email"
+            required
+            type="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            placeholder="you@company.vn"
+            className={inputClass}
+          />
+        </div>
+
+        <div className="mt-5 grid gap-5 sm:grid-cols-2">
+          <div>
+            <label htmlFor="reg-service" className="text-[14px] font-semibold text-[#344054]">
+              Dịch vụ / Gói quan tâm *
+            </label>
+            <select
+              id="reg-service"
+              value={selectedService}
+              onChange={(e) => setSelectedService(e.target.value)}
+              className={inputClass}
+            >
+              <option value="ten-mien">Đăng ký / Chuyển tên miền</option>
+              <option value="may-chu-rieng">Máy chủ riêng (Dedicated Server)</option>
+              <option value="may-chu-csdl">Máy chủ Cơ sở dữ liệu</option>
+              <option value="tich-hop-he-thong">Tư vấn Tích hợp hệ thống</option>
+              {Object.entries(SERVICE_CATEGORY_LABELS).map(([cat, label]) => (
+                <optgroup key={cat} label={label}>
+                  {SERVICE_PLANS.filter((p) => p.category === cat).map((plan) => (
+                    <option key={plan.slug} value={plan.slug}>
+                      {plan.name} — {formatVND(plan.price)}
+                      {plan.billingUnit}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+          </div>
+          <div>
+            <label htmlFor="reg-period" className="text-[14px] font-semibold text-[#344054]">
+              Chu kỳ thanh toán
+            </label>
+            <select
+              id="reg-period"
+              value={period}
+              onChange={(e) => setPeriod(e.target.value)}
+              className={inputClass}
+            >
+              <option value="3">03 tháng</option>
+              <option value="6">06 tháng</option>
+              <option value="12">12 tháng</option>
+              <option value="24">24 tháng</option>
+            </select>
+          </div>
+        </div>
+
+        <div className="mt-5">
+          <label htmlFor="reg-domain" className="text-[14px] font-semibold text-[#344054]">
+            Tên miền (nếu có)
+          </label>
+          <input
+            id="reg-domain"
+            value={domain}
+            onChange={(e) => setDomain(e.target.value)}
+            placeholder="vd: congtycuaban.vn"
+            className={inputClass}
+          />
+        </div>
+
+        <div className="mt-5">
+          <label htmlFor="reg-note" className="text-[14px] font-semibold text-[#344054]">
+            Ghi chú thêm
+          </label>
+          <textarea
+            id="reg-note"
+            rows={4}
+            value={note}
+            onChange={(e) => setNote(e.target.value)}
+            placeholder="Yêu cầu chuyển dữ liệu, xuất hóa đơn VAT, cấu hình riêng..."
+            className={inputClass}
+          />
+        </div>
+
+        <button
+          type="submit"
+          className="mt-6 w-full rounded-lg bg-[#fc9a19] px-6 py-3.5 text-[15.5px] font-bold text-white shadow-[0_6px_18px_rgba(252,154,25,0.28)] transition-colors hover:bg-[#e5830a]"
+        >
+          Gửi yêu cầu đăng ký
+        </button>
+      </form>
+
+      {/* Summary card */}
+      <aside className="space-y-5">
+        <div className="rounded-2xl border border-[#e6e9ef] bg-[#fffaf2] p-6">
+          <h3 className="text-[17px] font-bold text-[#1f2430]">Tóm tắt lựa chọn</h3>
+          {planObj ? (
+            <div className="mt-4">
+              <div className="text-[12.5px] font-semibold uppercase tracking-wide text-[#c76a00]">
+                {SERVICE_CATEGORY_LABELS[planObj.category]}
+              </div>
+              <div className="mt-1 text-[22px] font-extrabold text-[#1f2430]">{planObj.name}</div>
+              <div className="mt-2 text-[26px] font-extrabold text-[#d97706]">
+                {formatVND(planObj.price)}
+                <span className="ml-1 text-[14px] font-medium text-[#667085]">
+                  {planObj.billingUnit}
+                </span>
+              </div>
+              <ul className="mt-4 space-y-1.5 border-t border-[#fde8c5] pt-4 text-[13.5px] text-[#3a3a40]">
+                {planObj.specs.slice(0, 6).map((s) => (
+                  <li key={s}>✓ {s}</li>
+                ))}
+              </ul>
+              <p className="mt-4 text-[12.5px] text-[#667085]">
+                Chu kỳ dự kiến: <b>{period} tháng</b> (chưa gồm VAT).
+              </p>
+            </div>
+          ) : (
+            <p className="mt-3 text-[14.5px] text-[#475467]">
+              {selectedService === 'ten-mien'
+                ? `Đăng ký / tư vấn tên miền${domain ? `: ${domain}` : ''}.`
+                : 'Đội ngũ Hoster.vn sẽ báo giá chi tiết theo cấu hình và yêu cầu thực tế của bạn.'}
+            </p>
+          )}
+        </div>
+
+        <div className="rounded-2xl border border-[#e6e9ef] bg-white p-6 text-[14px] text-[#475467]">
+          <h4 className="font-bold text-[#1f2430]">Cam kết đi kèm</h4>
+          <ul className="mt-3 space-y-2">
+            <li>✓ Dùng thử dịch vụ 07 ngày miễn phí</li>
+            <li>✓ Hoàn tiền 30 ngày nếu chưa hài lòng</li>
+            <li>✓ Hỗ trợ chuyển đổi dữ liệu miễn phí</li>
+            <li>✓ Hotline kỹ thuật: <b>0225.710.6.222</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  )
+}
+

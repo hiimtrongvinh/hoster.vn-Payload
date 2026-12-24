@@ -3,14 +3,14 @@ import { getServerSideURL } from './getURL'
 
 const defaultOpenGraph: Metadata['openGraph'] = {
   type: 'website',
-  description: 'An open-source website built with Payload and Next.js.',
+  description: 'Dịch vụ Web Hosting tốc độ cao, VPS, Máy chủ riêng, Email doanh nghiệp và Tên miền uy tín từ Hoster Việt Nam.',
   images: [
     {
       url: `${getServerSideURL()}/website-template-OG.webp`,
     },
   ],
-  siteName: 'Payload Website Template',
-  title: 'Payload Website Template',
+  siteName: 'Hoster.vn',
+  title: 'Hoster.vn – Web Hosting, VPS & Tên Miền',
 }
 
 export const mergeOpenGraph = (og?: Metadata['openGraph']): Metadata['openGraph'] => {

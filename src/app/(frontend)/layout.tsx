@@ -7,6 +7,7 @@ import { Montserrat } from 'next/font/google'
 import React from 'react'
 
 import { AdminBar } from '@/components/AdminBar'
+import { FloatingActions } from '@/components/FloatingActions'
 import { Footer } from '@/Footer/Component'
 import { Header } from '@/Header/Component'
 import { Providers } from '@/providers'
@@ -53,8 +54,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           />
 
           <Header />
-          {children}
+          <main className="flex-1 pt-[74px]">{children}</main>
           <Footer />
+          <FloatingActions />
         </Providers>
       </body>
     </html>

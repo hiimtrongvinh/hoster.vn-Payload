@@ -16,6 +16,30 @@ export const Header: GlobalConfig = {
         link({
           appearances: false,
         }),
+        {
+          name: 'children',
+          label: 'Menu con (Dropdown)',
+          type: 'array',
+          admin: {
+            initCollapsed: true,
+          },
+          fields: [
+            {
+              name: 'label',
+              type: 'text',
+              required: true,
+            },
+            {
+              name: 'url',
+              type: 'text',
+              required: true,
+            },
+            {
+              name: 'description',
+              type: 'text',
+            },
+          ],
+        },
       ],
       maxRows: 10,
       admin: {
