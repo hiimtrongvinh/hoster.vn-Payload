@@ -30,6 +30,19 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
     setOpenMobileSub(null)
   }, [pathname])
 
+  useEffect(() => {
+    if (!mobileOpen) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileOpen(false)
+    }
+    document.body.style.overflow = 'hidden'
+    window.addEventListener('keydown', onKeyDown)
+    return () => {
+      document.body.style.overflow = ''
+      window.removeEventListener('keydown', onKeyDown)
+    }
+  }, [mobileOpen])
+
   // Prefer structured dropdown nav; fall back cleanly to CMS items when present with children
   const rawCms = (data as { navItems?: Array<{ link?: { label?: string; url?: string | null }; children?: Array<{ label: string; url: string; description?: string | null }> | null }> })?.navItems
   const hasStructuredCms = Array.isArray(rawCms) && rawCms.some((item) => item?.children && item.children.length > 0)
@@ -95,17 +108,21 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
                   <ChevronDown className="h-3.5 w-3.5 opacity-60 transition-transform duration-200 group-hover:rotate-180" />
                 </Link>
 
-                <div className="invisible absolute left-0 top-full w-[280px] translate-y-2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+                <div className="invisible absolute left-0 top-full w-[280px] translate-y-2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
                   <div className="rounded-xl border border-[#e6e9ef] bg-white p-2 shadow-[0_18px_42px_rgba(16,24,40,0.12)]">
                     {item.children.map((child) => (
                       <Link
                         key={child.href}
                         href={child.href}
-                        className={`block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-[#fff5e6] ${
+                        className={`group/sub block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-[#fff5e6] ${
                           isActive(child.href) ? 'bg-[#fff5e6]' : ''
                         }`}
                       >
-                        <div className="text-[14px] font-semibold text-[#1f2430] hover:text-[#e5830a]">
+                        <div
+                          className={`text-[14px] font-semibold transition-colors group-hover/sub:text-[#e5830a] ${
+                            isActive(child.href) ? 'text-[#e5830a]' : 'text-[#1f2430]'
+                          }`}
+                        >
                           {child.label}
                         </div>
                         {child.description && (
@@ -157,12 +174,15 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
           <div className="flex flex-col divide-y divide-[#f2f4f7]">
             {navItems.map((item) => {
               const expanded = openMobileSub === item.label
+              const active = isActive(item.href) || item.children?.some((c) => isActive(c.href))
               return (
                 <div key={item.label} className="py-2">
                   <div className="flex items-center justify-between">
                     <Link
                       href={item.href}
-                      className="flex-1 py-1.5 text-[15px] font-semibold text-[#2b2f3a]"
+                      className={`flex-1 py-1.5 text-[15px] font-semibold ${
+                        active ? 'text-[#e5830a]' : 'text-[#2b2f3a]'
+                      }`}
                     >
                       {item.label}
                     </Link>
@@ -172,6 +192,7 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
                         onClick={() => setOpenMobileSub(expanded ? null : item.label)}
                         className="rounded-md p-2 text-[#667085]"
                         aria-label={`Mở rộng ${item.label}`}
+                        aria-expanded={expanded}
                       >
                         <ChevronDown
                           className={`h-4 w-4 transition-transform ${expanded ? 'rotate-180 text-[#e5830a]' : ''}`}
@@ -185,7 +206,9 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="block rounded-md px-3 py-2 text-[14px] text-[#475467] hover:bg-[#fff5e6] hover:text-[#e5830a]"
+                          className={`block rounded-md px-3 py-2 text-[14px] hover:bg-[#fff5e6] hover:text-[#e5830a] ${
+                            isActive(child.href) ? 'bg-[#fff5e6] font-semibold text-[#e5830a]' : 'text-[#475467]'
+                          }`}
                         >
                           {child.label}
                         </Link>

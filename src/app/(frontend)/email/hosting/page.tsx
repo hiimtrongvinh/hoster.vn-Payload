@@ -18,7 +18,7 @@ export default async function EmailHostingPage() {
     <>
       <ServicePageHero
         breadcrumbs={[
-          { label: 'Email' },
+          { label: 'Email', href: '/email' },
           { label: 'Email Hosting' },
         ]}
         eyebrow="Email Doanh Nghiệp"

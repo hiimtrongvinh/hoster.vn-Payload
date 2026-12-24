@@ -7,7 +7,8 @@ import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Chương trình Đại lý | Hoster.vn',
-  description: 'Chính sách hợp tác đại lý tên miền, Web Hosting, Email và máy chủ với chiết khấu hấp dẫn từ Hoster Việt Nam.',
+  description:
+    'Chính sách hợp tác đại lý tên miền, Web Hosting, Email và máy chủ với chiết khấu hấp dẫn từ Hoster Việt Nam.',
 }
 
 const BENEFITS = [
@@ -37,7 +38,10 @@ export default function DaiLyPage() {
   return (
     <>
       <ServicePageHero
-        breadcrumbs={[{ label: 'Đại lý' }]}
+        breadcrumbs={[
+          { label: 'Giải pháp', href: '/giai-phap' },
+          { label: 'Chương trình đại lý' },
+        ]}
         eyebrow="Hợp tác phát triển"
         title="Chương trình đại lý Hoster Việt Nam"
         description="Đồng hành cùng các công ty thiết kế website, đơn vị tích hợp CNTT và freelancer cung cấp hạ tầng số uy tín cho khách hàng."
@@ -66,4 +70,3 @@ export default function DaiLyPage() {
     </>
   )
 }
-

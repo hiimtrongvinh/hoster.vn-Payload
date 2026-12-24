@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import React from 'react'
-import { Shield, Lock, Search } from 'lucide-react'
+import { Shield, Lock } from 'lucide-react'
 
 import { DOMAIN_PRICES, formatVND } from '@/data/pricing'
 import { DomainCheckerClient } from '@/components/Hoster/DomainCheckerClient'
@@ -26,17 +26,17 @@ export default function TenMienPage() {
         title="Bảng giá tên miền Việt Nam & Quốc tế"
         description="Bảo vệ thương hiệu trên Internet với tên miền .vn, .com.vn, .com, .net... Thủ tục nhanh gọn, quản lý DNS trực quan, hỗ trợ bảo mật WHOIS."
         highlights={['Đăng ký nhanh chóng', 'Hỗ trợ DNS miễn phí', 'Bảo mật thông tin WHOIS']}
-        primaryCta={{ label: 'Kiểm tra tên miền', href: '/ten-mien/kiem-tra' }}
+        primaryCta={{ label: 'Kiểm tra tên miền', href: '#kiem-tra' }}
         secondaryCta={{ label: 'Đăng ký ngay', href: '/dang-ky?dich-vu=ten-mien' }}
       />
 
-      <section className="bg-[#f9fafb] py-12">
+      <section id="kiem-tra" className="scroll-mt-24 bg-[#f9fafb] py-12">
         <div className="mx-auto max-w-[1220px] px-6">
           <DomainCheckerClient />
         </div>
       </section>
 
-      <section className="py-16">
+      <section id="bang-gia" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-[1220px] space-y-12 px-6">
           {/* VN */}
           <div>
@@ -117,17 +117,7 @@ export default function TenMienPage() {
           </div>
 
           {/* Add-on services */}
-          <div className="grid gap-6 md:grid-cols-3">
-            <Link
-              href="/ten-mien/kiem-tra"
-              className="rounded-2xl border border-[#e6e9ef] bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"
-            >
-              <Search className="h-8 w-8 text-[#fc9a19]" />
-              <h3 className="mt-4 text-[18px] font-bold text-[#1f2430]">Kiểm tra tên miền</h3>
-              <p className="mt-1.5 text-[14px] text-[#667085]">
-                Tra cứu nhanh nhiều đuôi tên miền Việt Nam và Quốc tế cùng lúc.
-              </p>
-            </Link>
+          <div className="grid gap-6 md:grid-cols-2">
             <Link
               href="/ten-mien/bao-mat-thong-tin"
               className="rounded-2xl border border-[#e6e9ef] bg-white p-6 transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"

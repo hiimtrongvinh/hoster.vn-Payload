@@ -7,7 +7,8 @@ import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Tích hợp hệ thống & Giải pháp CNTT | Hoster.vn',
-  description: 'Tư vấn, thiết kế và triển khai hạ tầng mạng, máy chủ, bảo mật và tích hợp hệ thống cho doanh nghiệp.',
+  description:
+    'Tư vấn, thiết kế và triển khai hạ tầng mạng, máy chủ, bảo mật và tích hợp hệ thống cho doanh nghiệp.',
 }
 
 const SOLUTIONS = [
@@ -38,7 +39,7 @@ export default function TichHopHeThongPage() {
     <>
       <ServicePageHero
         breadcrumbs={[
-          { label: 'Giải pháp' },
+          { label: 'Giải pháp', href: '/giai-phap' },
           { label: 'Tích hợp hệ thống' },
         ]}
         eyebrow="Giải pháp doanh nghiệp"
@@ -67,4 +68,3 @@ export default function TichHopHeThongPage() {
     </>
   )
 }
-

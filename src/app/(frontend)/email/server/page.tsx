@@ -30,7 +30,7 @@ export default async function EmailServerPage() {
     <>
       <ServicePageHero
         breadcrumbs={[
-          { label: 'Email', href: '/email/hosting' },
+          { label: 'Email', href: '/email' },
           { label: 'Email Server' },
         ]}
         eyebrow="Mail Server Riêng"
