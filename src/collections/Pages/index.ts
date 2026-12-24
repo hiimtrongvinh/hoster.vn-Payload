@@ -17,8 +17,6 @@ import { Services } from '../../blocks/Services/config'
 import { Policies } from '../../blocks/Policies/config'
 import { WhyUs } from '../../blocks/WhyUs/config'
 import { News } from '../../blocks/News/config'
-import { PricingTable } from '../../blocks/PricingTable/config'
-import { FAQAccordion } from '../../blocks/FAQAccordion/config'
 
 import {
   MetaDescriptionField,
@@ -79,7 +77,7 @@ export const Pages: CollectionConfig<'pages'> = {
             {
               name: 'layout',
               type: 'blocks',
-              blocks: [HeroSlider, Services, Policies, WhyUs, News, PricingTable, FAQAccordion, CallToAction, Content, MediaBlock, Archive, FormBlock], admin: {
+              blocks: [HeroSlider, Services, Policies, WhyUs, News, CallToAction, Content, MediaBlock, Archive, FormBlock], admin: {
                 initCollapsed: true,
               },
             },
