@@ -69,6 +69,7 @@ export interface Config {
   collections: {
     pages: Page;
     posts: Post;
+    'service-plans': ServicePlan;
     media: Media;
     categories: Category;
     users: User;
@@ -91,6 +92,7 @@ export interface Config {
   collectionsSelect: {
     pages: PagesSelect<false> | PagesSelect<true>;
     posts: PostsSelect<false> | PostsSelect<true>;
+    'service-plans': ServicePlansSelect<false> | ServicePlansSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
@@ -904,6 +906,41 @@ export interface Form {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "service-plans".
+ */
+export interface ServicePlan {
+  id: number;
+  name: string;
+  slug: string;
+  category:
+    | 'linux-ssd'
+    | 'linux-hdd'
+    | 'windows-ssd'
+    | 'windows-hdd'
+    | 'reseller-linux'
+    | 'reseller-windows'
+    | 'email-hosting'
+    | 'email-server'
+    | 'vps'
+    | 'dedicated'
+    | 'database';
+  subtitle?: string | null;
+  price: number;
+  billingUnit?: string | null;
+  featured?: boolean | null;
+  badge?: string | null;
+  specs?:
+    | {
+        label: string;
+        id?: string | null;
+      }[]
+    | null;
+  note?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
  */
 export interface Redirect {
@@ -1099,6 +1136,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'posts';
         value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'service-plans';
+        value: number | ServicePlan;
       } | null)
     | ({
         relationTo: 'media';
@@ -1437,6 +1478,29 @@ export interface PostsSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "service-plans_select".
+ */
+export interface ServicePlansSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  category?: T;
+  subtitle?: T;
+  price?: T;
+  billingUnit?: T;
+  featured?: T;
+  badge?: T;
+  specs?:
+    | T
+    | {
+        label?: T;
+        id?: T;
+      };
+  note?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
