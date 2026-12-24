@@ -2,18 +2,13 @@ import Link from 'next/link'
 import React from 'react'
 import { Check } from 'lucide-react'
 
-import {
-  formatVND,
-  getPlansByCategory,
-  type ServiceCategory,
-  type ServicePlanItem,
-} from '@/data/pricing'
+import { formatVND, type ServicePlanItem } from '@/data/pricing'
 
 interface PricingTableBlockProps {
   heading?: string | null
   subheading?: string | null
-  category?: ServiceCategory | null
   footnote?: string | null
+  /** Nhận dữ liệu đã fetch từ Data Layer (`src/lib/getServicePlans.ts`) */
   plans?: ServicePlanItem[]
   className?: string
 }
@@ -21,16 +16,16 @@ interface PricingTableBlockProps {
 export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
   heading,
   subheading,
-  category = 'linux-ssd',
   footnote = 'Đơn giá chưa bao gồm thuế GTGT (VAT).',
-  plans,
+  plans = [],
   className = '',
 }) => {
-  const items = plans ?? getPlansByCategory(category || 'linux-ssd')
+  if (!plans || plans.length === 0) return null
+
   const gridCols =
-    items.length >= 4
+    plans.length >= 4
       ? 'md:grid-cols-2 lg:grid-cols-4'
-      : items.length === 3
+      : plans.length === 3
         ? 'md:grid-cols-3'
         : 'md:grid-cols-2'
 
@@ -49,7 +44,7 @@ export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
         )}
 
         <div className={`grid gap-6 ${gridCols}`}>
-          {items.map((plan) => (
+          {plans.map((plan) => (
             <div
               key={plan.slug}
               className={`relative flex flex-col rounded-2xl bg-white p-6 transition-all duration-300 hover:-translate-y-1 ${
@@ -112,4 +107,3 @@ export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
     </section>
   )
 }
-

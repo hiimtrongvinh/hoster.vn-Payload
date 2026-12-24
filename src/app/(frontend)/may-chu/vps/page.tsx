@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import React from 'react'
 
 import { VPS_ADDONS } from '@/data/pricing'
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { FAQAccordionBlock } from '@/blocks/FAQAccordion/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
@@ -12,7 +13,8 @@ export const metadata: Metadata = {
   description: 'Thuê VPS tốc độ cao, băng thông không giới hạn, dễ nâng cấp SSD, RAM, CPU và IP bổ sung.',
 }
 
-export default function VPSPage() {
+export default async function VPSPage() {
+  const plans = await getServicePlans('vps')
   return (
     <>
       <ServicePageHero
@@ -29,7 +31,7 @@ export default function VPSPage() {
       />
 
       <PricingTableBlock
-        category="vps"
+        plans={plans}
         heading="Bảng giá Máy chủ ảo – VPS"
         subheading="Giảm giá khi thanh toán theo chu kỳ 3 tháng, 6 tháng hoặc 12 tháng."
       />

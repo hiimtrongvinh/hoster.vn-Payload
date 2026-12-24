@@ -7,10 +7,15 @@ import { CheckCircle2 } from 'lucide-react'
 import {
   formatVND,
   SERVICE_CATEGORY_LABELS,
-  SERVICE_PLANS,
+  type ServicePlanItem,
 } from '@/data/pricing'
 
-export const RegistrationFormClient: React.FC = () => {
+interface RegistrationFormClientProps {
+  /** Nhận danh sách gói từ Data Layer (`src/lib/getServicePlans.ts`) */
+  plans: ServicePlanItem[]
+}
+
+export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ plans }) => {
   const searchParams = useSearchParams()
   const preselectedPlan = searchParams.get('dich-vu') || ''
   const preselectedDomain = searchParams.get('ten-mien') || ''
@@ -27,8 +32,8 @@ export const RegistrationFormClient: React.FC = () => {
   const [submitted, setSubmitted] = useState(false)
 
   const planObj = useMemo(
-    () => SERVICE_PLANS.find((p) => p.slug === selectedService),
-    [selectedService],
+    () => plans.find((p) => p.slug === selectedService),
+    [plans, selectedService],
   )
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -136,7 +141,7 @@ export const RegistrationFormClient: React.FC = () => {
               <option value="tich-hop-he-thong">Tư vấn Tích hợp hệ thống</option>
               {Object.entries(SERVICE_CATEGORY_LABELS).map(([cat, label]) => (
                 <optgroup key={cat} label={label}>
-                  {SERVICE_PLANS.filter((p) => p.category === cat).map((plan) => (
+                  {plans.filter((p) => p.category === cat).map((plan) => (
                     <option key={plan.slug} value={plan.slug}>
                       {plan.name} — {formatVND(plan.price)}
                       {plan.billingUnit}

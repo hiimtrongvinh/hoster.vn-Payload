@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import React from 'react'
 import { CheckCircle2 } from 'lucide-react'
 
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
 import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
@@ -23,7 +24,8 @@ const FEATURES = [
   'Chứng thực SPF / DKIM / DomainKeys',
 ]
 
-export default function EmailServerPage() {
+export default async function EmailServerPage() {
+  const plans = await getServicePlans('email-server')
   return (
     <>
       <ServicePageHero
@@ -40,7 +42,7 @@ export default function EmailServerPage() {
       />
 
       <PricingTableBlock
-        category="email-server"
+        plans={plans}
         heading="Bảng giá Email Server Dedicated"
         subheading="Miễn phí khởi tạo — tiết kiệm hơn khi đăng ký chu kỳ dài."
         footnote="Đơn giá chưa bao gồm thuế GTGT (VAT 10%)."

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import React from 'react'
 import { CheckCircle2, Gauge, ShieldCheck, Wrench } from 'lucide-react'
 
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
 import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
@@ -38,7 +39,8 @@ const INFRA_SPECS = [
   'Hỗ trợ hệ điều hành CentOS, Windows Server theo nhu cầu',
 ]
 
-export default function MayChuRiengPage() {
+export default async function MayChuRiengPage() {
+  const plans = await getServicePlans('dedicated')
   return (
     <>
       <ServicePageHero
@@ -55,7 +57,7 @@ export default function MayChuRiengPage() {
       />
 
       <PricingTableBlock
-        category="dedicated"
+        plans={plans}
         heading="Bảng giá thuê Máy chủ riêng"
         subheading="Ưu đãi chi phí theo chu kỳ thanh toán 03, 06 và 12 tháng."
         footnote="Bảng giá chưa bao gồm thuế GTGT (VAT 10%). Đã loại bỏ gói MCR Dell bị lặp và sửa lỗi gõ nhầm giá trên web cũ."

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import React from 'react'
 import { Activity, Database, Shield } from 'lucide-react'
 
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
 import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
@@ -31,7 +32,8 @@ const ITEMS = [
 
 const DBMS = ['Microsoft SQL Server', 'MySQL', 'PostgreSQL']
 
-export default function MayChuCSDLPage() {
+export default async function MayChuCSDLPage() {
+  const plans = await getServicePlans('database')
   return (
     <>
       <ServicePageHero
@@ -48,7 +50,7 @@ export default function MayChuCSDLPage() {
       />
 
       <PricingTableBlock
-        category="database"
+        plans={plans}
         heading="Bảng giá Database Hosting"
         subheading="Chọn gói theo dung lượng, số lượng database và kết nối đồng thời."
         footnote="Bảng giá chưa bao gồm thuế GTGT (VAT 10%)."

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import React from 'react'
 
 import { type ServiceCategory } from '@/data/pricing'
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { FAQAccordionBlock } from '@/blocks/FAQAccordion/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
@@ -103,6 +104,7 @@ export default async function HostingTypePage({
   const { type } = await params
   const info = HOSTING_TYPES[type]
   if (!info) notFound()
+  const plans = await getServicePlans(info.category)
 
   return (
     <>
@@ -142,7 +144,7 @@ export default async function HostingTypePage({
       </div>
 
       <PricingTableBlock
-        category={info.category}
+        plans={plans}
         heading={`Bảng giá ${info.title}`}
         subheading="Chọn gói phù hợp nhu cầu hiện tại — dễ dàng nâng cấp bất cứ lúc nào."
       />

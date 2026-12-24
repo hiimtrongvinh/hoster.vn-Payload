@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import React from 'react'
 
+import { getServicePlans } from '@/lib/getServicePlans'
 import { PricingTableBlock } from '@/blocks/PricingTable/Component'
 import { FAQAccordionBlock } from '@/blocks/FAQAccordion/Component'
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
   description: 'Dịch vụ Email Business bảo mật SSL, chống spam/virus hiệu quả, ổn định cho doanh nghiệp.',
 }
 
-export default function EmailHostingPage() {
+export default async function EmailHostingPage() {
+  const plans = await getServicePlans('email-hosting')
   return (
     <>
       <ServicePageHero
@@ -28,7 +30,7 @@ export default function EmailHostingPage() {
       />
 
       <PricingTableBlock
-        category="email-hosting"
+        plans={plans}
         heading="Bảng giá Email Business"
         subheading="Gói linh hoạt từ 10 đến 50 tài khoản cho doanh nghiệp mọi quy mô."
         footnote="Đơn giá chưa bao gồm thuế GTGT (VAT 10%)."

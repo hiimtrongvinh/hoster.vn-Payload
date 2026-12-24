@@ -35,6 +35,8 @@ export const PricingTable: Block = {
         { label: 'Email Hosting', value: 'email-hosting' },
         { label: 'Email Server', value: 'email-server' },
         { label: 'Máy chủ ảo (VPS)', value: 'vps' },
+        { label: 'Máy chủ riêng (Dedicated)', value: 'dedicated' },
+        { label: 'Máy chủ Cơ sở dữ liệu', value: 'database' },
       ],
     },
     {

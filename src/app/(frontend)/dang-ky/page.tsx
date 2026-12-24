@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import React, { Suspense } from 'react'
 
+import { getAllServicePlans } from '@/lib/getServicePlans'
 import { RegistrationFormClient } from '@/components/Hoster/RegistrationFormClient'
 import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
@@ -9,7 +10,9 @@ export const metadata: Metadata = {
   description: 'Đăng ký nhanh tên miền, Web Hosting, Email doanh nghiệp, VPS và Máy chủ tại Hoster Việt Nam.',
 }
 
-export default function DangKyPage() {
+export default async function DangKyPage() {
+  const plans = await getAllServicePlans()
+
   return (
     <>
       <ServicePageHero
@@ -28,11 +31,10 @@ export default function DangKyPage() {
               </div>
             }
           >
-            <RegistrationFormClient />
+            <RegistrationFormClient plans={plans} />
           </Suspense>
         </div>
       </section>
     </>
   )
 }
-
