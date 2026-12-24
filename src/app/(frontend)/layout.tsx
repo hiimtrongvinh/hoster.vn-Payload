@@ -54,7 +54,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           />
 
           <Header />
-          <main className="flex-1 pt-[74px]">{children}</main>
+          <main className="flex-1">{children}</main>
           <Footer />
           <FloatingActions />
         </Providers>
