@@ -55,8 +55,8 @@ export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
     <header
       className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
         scrolled || mobileOpen
-          ? 'border-[#e6e9ef] bg-white/95 shadow-[0_6px_28px_rgba(16,24,40,0.08)] backdrop-blur-md'
-          : 'border-[#eef0f4] bg-white/90 backdrop-blur-sm'
+          ? 'border-[#e6e9ef] bg-white/98 shadow-[0_4px_20px_rgba(16,24,40,0.06)] backdrop-blur-md'
+          : 'border-transparent bg-white'
       }`}
     >
       <div className="mx-auto flex h-[74px] max-w-[1220px] items-center justify-between gap-4 px-6">
