@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
-
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
+import { ChevronRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Quy định sử dụng dịch vụ | Hoster.vn',
-  description: 'Đầy đủ 11 điều khoản quy định sử dụng dịch vụ của Hoster Việt Nam.',
+  description: 'Điều khoản và quy định sử dụng dịch vụ của Hoster Việt Nam.',
 }
 
 const CLAUSES = [
@@ -28,26 +28,50 @@ const CLAUSES = [
 
 export default function QuyDinhSuDungPage() {
   return (
-    <>
-      <ServicePageHero
-        breadcrumbs={[
-          { label: 'Chính sách' },
-          { label: 'Quy định sử dụng' },
-        ]}
-        eyebrow="Pháp lý & Chính sách"
-        title="Quy định sử dụng dịch vụ của Hoster Việt Nam"
-        description="Hợp nhất đầy đủ 11 điều khoản quy định sử dụng dịch vụ từ hoster.vn."
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
       />
+      <div className="relative mx-auto max-w-[1220px] px-6">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+        >
+          <Link href="/" className="transition-colors hover:text-[#e5830a]">
+            Trang chủ
+          </Link>
+          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+          <span className="text-[#667085]">Chính sách</span>
+          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+          <span className="font-semibold text-[#2b2f3a]">Quy định sử dụng</span>
+        </nav>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-[900px] rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
+        <div className="max-w-3xl">
+          <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+            Pháp lý & Chính sách
+          </span>
+          <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+            Quy định sử dụng dịch vụ
+          </h1>
+          <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+            Các điều khoản và nguyên tắc áp dụng cho toàn bộ khách hàng sử dụng dịch vụ của Hoster
+            Việt Nam.
+          </p>
+        </div>
+
+        <div className="mt-12 rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
           <div className="space-y-4 text-[15px] leading-relaxed text-[#344054]">
             {CLAUSES.map((clause) => {
               const isSub = clause.startsWith('3.')
               return (
                 <p
                   key={clause.slice(0, 12)}
-                  className={isSub ? 'border-l-2 border-[#fde8c5] pl-5 text-[#475467]' : 'font-medium text-[#1f2430]'}
+                  className={
+                    isSub
+                      ? 'border-l-2 border-[#fde8c5] pl-5 text-[#475467]'
+                      : 'font-medium text-[#1f2430]'
+                  }
                 >
                   {clause}
                 </p>
@@ -55,7 +79,7 @@ export default function QuyDinhSuDungPage() {
             })}
           </div>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }

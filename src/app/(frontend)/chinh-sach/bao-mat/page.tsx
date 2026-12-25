@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
+import { ChevronRight } from 'lucide-react'
 
 import { SITE_INFO } from '@/data/siteStructure'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Chính sách bảo mật thông tin | Hoster.vn',
-  description: 'Chính sách thu thập, sử dụng và bảo vệ thông tin cá nhân khách hàng của Hoster Việt Nam (Công ty CP Công nghệ và Truyền thông Duyên Hải).',
+  description:
+    'Chính sách thu thập, sử dụng và bảo vệ thông tin cá nhân khách hàng của Hoster Việt Nam (Công ty CP Công nghệ và Truyền thông Duyên Hải).',
 }
 
 const SECTIONS = [
@@ -46,19 +48,39 @@ const SECTIONS = [
 
 export default function ChinhSachBaoMatPage() {
   return (
-    <>
-      <ServicePageHero
-        breadcrumbs={[
-          { label: 'Chính sách' },
-          { label: 'Chính sách bảo mật' },
-        ]}
-        eyebrow="Pháp lý & Chính sách"
-        title="Chính sách bảo mật thông tin"
-        description="Đầy đủ 8 mục cam kết bảo mật thông tin khách hàng từ hoster.vn."
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
       />
+      <div className="relative mx-auto max-w-[1220px] px-6">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+        >
+          <Link href="/" className="transition-colors hover:text-[#e5830a]">
+            Trang chủ
+          </Link>
+          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+          <span className="text-[#667085]">Chính sách</span>
+          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+          <span className="font-semibold text-[#2b2f3a]">Chính sách bảo mật</span>
+        </nav>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-[900px] space-y-5 px-6">
+        <div className="max-w-3xl">
+          <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+            Pháp lý & Chính sách
+          </span>
+          <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+            Chính sách bảo mật thông tin
+          </h1>
+          <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+            Cam kết minh bạch trong việc thu thập, sử dụng và bảo vệ thông tin cá nhân của khách
+            hàng tại Hoster Việt Nam.
+          </p>
+        </div>
+
+        <div className="mt-12 space-y-5">
           {SECTIONS.map((s) => (
             <div key={s.title} className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
               <h2 className="text-[19px] font-bold text-[#1f2430]">{s.title}</h2>
@@ -68,7 +90,7 @@ export default function ChinhSachBaoMatPage() {
             </div>
           ))}
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }
