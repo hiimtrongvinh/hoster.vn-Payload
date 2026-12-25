@@ -43,7 +43,7 @@ export const ContactFormClient: React.FC = () => {
         e.preventDefault()
         setSent(true)
       }}
-      className="rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm md:p-8"
+      className="flex h-full flex-col rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm md:p-8"
     >
       <h2 className="text-[22px] font-bold text-[#1f2430]">Gửi yêu cầu liên hệ</h2>
       <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -109,7 +109,7 @@ export const ContactFormClient: React.FC = () => {
         </select>
       </div>
 
-      <div className="mt-4">
+      <div className="mt-4 mb-6">
         <label htmlFor="c-msg" className="text-[14px] font-semibold text-[#344054]">
           Nội dung *
         </label>
@@ -126,7 +126,7 @@ export const ContactFormClient: React.FC = () => {
 
       <button
         type="submit"
-        className="mt-6 w-full rounded-lg bg-[#fc9a19] px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-[#e5830a]"
+        className="mt-auto w-full rounded-lg bg-[#fc9a19] px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-[#e5830a]"
       >
         Gửi tin nhắn
       </button>
