@@ -61,16 +61,16 @@ export default function QuyDinhSuDungPage() {
         </div>
 
         <div className="mt-12 rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
-          <div className="space-y-4 text-[15px] leading-relaxed text-[#344054]">
+          <div className="space-y-5 text-[16px] leading-relaxed text-[#344054]">
             {CLAUSES.map((clause) => {
-              const isSub = clause.startsWith('3.')
+              const isSub = /^3\.\d+\./.test(clause)
               return (
                 <p
                   key={clause.slice(0, 12)}
                   className={
                     isSub
-                      ? 'border-l-2 border-[#fde8c5] pl-5 text-[#475467]'
-                      : 'font-medium text-[#1f2430]'
+                      ? 'ml-1 border-l-2 border-[#fde8c5] pl-5 text-[15.5px] text-[#475467]'
+                      : 'font-semibold text-[#1f2430]'
                   }
                 >
                   {clause}
