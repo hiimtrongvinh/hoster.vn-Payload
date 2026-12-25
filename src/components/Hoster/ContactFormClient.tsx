@@ -3,6 +3,20 @@
 import React, { useState } from 'react'
 import { CheckCircle2 } from 'lucide-react'
 
+import { CustomSelect } from '@/components/Hoster/CustomSelect'
+
+const SUBJECT_GROUPS = [
+  {
+    options: [
+      { value: 'Tư vấn dịch vụ Hosting / VPS', label: 'Tư vấn dịch vụ Hosting / VPS' },
+      { value: 'Đăng ký / Chuyển tên miền', label: 'Đăng ký / Chuyển tên miền' },
+      { value: 'Hợp tác đại lý', label: 'Hợp tác đại lý' },
+      { value: 'Tích hợp hệ thống doanh nghiệp', label: 'Tích hợp hệ thống doanh nghiệp' },
+      { value: 'Hỗ trợ kỹ thuật', label: 'Hỗ trợ kỹ thuật' },
+    ],
+  },
+]
+
 export const ContactFormClient: React.FC = () => {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -95,18 +109,12 @@ export const ContactFormClient: React.FC = () => {
         <label htmlFor="c-subject" className="text-[14px] font-semibold text-[#344054]">
           Chủ đề
         </label>
-        <select
+        <CustomSelect
           id="c-subject"
           value={subject}
-          onChange={(e) => setSubject(e.target.value)}
-          className={inputClass}
-        >
-          <option>Tư vấn dịch vụ Hosting / VPS</option>
-          <option>Đăng ký / Chuyển tên miền</option>
-          <option>Hợp tác đại lý</option>
-          <option>Tích hợp hệ thống doanh nghiệp</option>
-          <option>Hỗ trợ kỹ thuật</option>
-        </select>
+          onChange={setSubject}
+          groups={SUBJECT_GROUPS}
+        />
       </div>
 
       <div className="mt-4 mb-6">

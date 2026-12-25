@@ -9,6 +9,18 @@ import {
   SERVICE_CATEGORY_LABELS,
   type ServicePlanItem,
 } from '@/data/pricing'
+import { CustomSelect, type SelectGroup } from '@/components/Hoster/CustomSelect'
+
+const PERIOD_GROUPS: SelectGroup[] = [
+  {
+    options: [
+      { value: '3', label: '03 tháng' },
+      { value: '6', label: '06 tháng' },
+      { value: '12', label: '12 tháng' },
+      { value: '24', label: '24 tháng' },
+    ],
+  },
+]
 
 interface RegistrationFormClientProps {
   /** Nhận danh sách gói từ Data Layer (`src/lib/getServicePlans.ts`) */
@@ -34,6 +46,31 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
   const planObj = useMemo(
     () => plans.find((p) => p.slug === selectedService),
     [plans, selectedService],
+  )
+
+  const serviceGroups = useMemo<SelectGroup[]>(
+    () => [
+      {
+        options: [
+          { value: 'ten-mien', label: 'Đăng ký / Chuyển tên miền' },
+          { value: 'may-chu-rieng', label: 'Máy chủ riêng (Dedicated Server)' },
+          { value: 'may-chu-csdl', label: 'Máy chủ Cơ sở dữ liệu' },
+          { value: 'tich-hop-he-thong', label: 'Tư vấn Tích hợp hệ thống' },
+        ],
+      },
+      ...Object.entries(SERVICE_CATEGORY_LABELS)
+        .map(([cat, label]) => ({
+          label,
+          options: plans
+            .filter((p) => p.category === cat)
+            .map((plan) => ({
+              value: plan.slug,
+              label: `${plan.name} — ${formatVND(plan.price)}${plan.billingUnit}`,
+            })),
+        }))
+        .filter((g) => g.options.length > 0),
+    ],
+    [plans],
   )
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -126,43 +163,23 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
             <label htmlFor="reg-service" className="text-[14px] font-semibold text-[#344054]">
               Dịch vụ / Gói quan tâm *
             </label>
-            <select
+            <CustomSelect
               id="reg-service"
               value={selectedService}
-              onChange={(e) => setSelectedService(e.target.value)}
-              className={inputClass}
-            >
-              <option value="ten-mien">Đăng ký / Chuyển tên miền</option>
-              <option value="may-chu-rieng">Máy chủ riêng (Dedicated Server)</option>
-              <option value="may-chu-csdl">Máy chủ Cơ sở dữ liệu</option>
-              <option value="tich-hop-he-thong">Tư vấn Tích hợp hệ thống</option>
-              {Object.entries(SERVICE_CATEGORY_LABELS).map(([cat, label]) => (
-                <optgroup key={cat} label={label}>
-                  {plans.filter((p) => p.category === cat).map((plan) => (
-                    <option key={plan.slug} value={plan.slug}>
-                      {plan.name} — {formatVND(plan.price)}
-                      {plan.billingUnit}
-                    </option>
-                  ))}
-                </optgroup>
-              ))}
-            </select>
+              onChange={setSelectedService}
+              groups={serviceGroups}
+            />
           </div>
           <div>
             <label htmlFor="reg-period" className="text-[14px] font-semibold text-[#344054]">
               Chu kỳ thanh toán
             </label>
-            <select
+            <CustomSelect
               id="reg-period"
               value={period}
-              onChange={(e) => setPeriod(e.target.value)}
-              className={inputClass}
-            >
-              <option value="3">03 tháng</option>
-              <option value="6">06 tháng</option>
-              <option value="12">12 tháng</option>
-              <option value="24">24 tháng</option>
-            </select>
+              onChange={setPeriod}
+              groups={PERIOD_GROUPS}
+            />
           </div>
         </div>
 
