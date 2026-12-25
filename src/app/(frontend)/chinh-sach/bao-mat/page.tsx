@@ -84,7 +84,7 @@ export default function ChinhSachBaoMatPage() {
           {SECTIONS.map((s) => (
             <div key={s.title} className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
               <h2 className="text-[19px] font-bold text-[#1f2430]">{s.title}</h2>
-              <p className="mt-2.5 whitespace-pre-line text-[15px] leading-relaxed text-[#475467]">
+              <p className="mt-2.5 whitespace-pre-line text-justify text-[15px] leading-relaxed text-[#475467] text-pretty">
                 {s.body}
               </p>
             </div>
