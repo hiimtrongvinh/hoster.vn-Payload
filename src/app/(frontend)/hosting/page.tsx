@@ -1,15 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import React from 'react'
-import { ArrowRight, HardDrive, Layers, Zap } from 'lucide-react'
+import { ArrowRight, CheckCircle2, ChevronRight, HardDrive, Layers, Zap } from 'lucide-react'
 
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 import { FAQAccordionBlock } from '@/blocks/FAQAccordion/Component'
 
 export const metadata: Metadata = {
   title: 'Web Hosting tốc độ cao – Linux, Windows & Reseller | Hoster.vn',
-  description: 'So sánh và chọn gói Web Hosting phù hợp: Linux SSD, Linux HDD, Windows SSD, Windows HDD, Reseller Linux và Windows.',
+  description:
+    'So sánh và chọn gói Web Hosting phù hợp: Linux SSD, Linux HDD, Windows SSD, Windows HDD, Reseller Linux và Windows.',
 }
 
 const HOSTING_LINES = [
@@ -61,19 +61,49 @@ const HOSTING_LINES = [
 export default function HostingOverviewPage() {
   return (
     <>
-      <ServicePageHero
-        breadcrumbs={[{ label: 'Web Hosting' }]}
-        eyebrow="Web Hosting"
-        title="Dịch vụ Web Hosting ổn định, dễ mở rộng"
-        description="Hạ tầng đa dạng từ SSD tốc độ cao đến HDD tiết kiệm và gói Reseller chuyên biệt cho agency. Uptime 99.9%, hỗ trợ kỹ thuật 24/7."
-        highlights={['Uptime 99.9%', 'SSL miễn phí', 'Dùng thử 07 ngày', 'Hoàn tiền 30 ngày']}
-        primaryCta={{ label: 'Xem Linux SSD Hosting', href: '/hosting/linux-ssd' }}
-        secondaryCta={{ label: 'Tư vấn chọn gói', href: '/dang-ky' }}
-      />
+      <section className="relative overflow-hidden border-b border-[#eef0f4] bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
+        />
+        <div className="relative mx-auto max-w-[1220px] px-6">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+          >
+            <Link href="/" className="transition-colors hover:text-[#e5830a]">
+              Trang chủ
+            </Link>
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <span className="font-semibold text-[#2b2f3a]">Web Hosting</span>
+          </nav>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-[1220px] px-6">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="max-w-3xl">
+            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+              Web Hosting
+            </span>
+            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] text-pretty md:text-[44px]">
+              Dịch vụ Web Hosting ổn định, dễ mở rộng
+            </h1>
+            <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+              Hạ tầng đa dạng từ SSD tốc độ cao đến HDD tiết kiệm và gói Reseller chuyên biệt cho
+              agency. Uptime 99.9%, hỗ trợ kỹ thuật 24/7.
+            </p>
+
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2.5 text-[14px] font-semibold text-[#344054]">
+              {['Uptime 99.9%', 'SSL miễn phí', 'Dùng thử 07 ngày', 'Hoàn tiền 30 ngày'].map(
+                (item) => (
+                  <span key={item} className="inline-flex items-center gap-1.5">
+                    <CheckCircle2 className="h-4 w-4 text-[#fc9a19]" />
+                    {item}
+                  </span>
+                ),
+              )}
+            </div>
+          </div>
+
+          {/* Lưới 6 dòng Hosting tích hợp ngay trong cùng section */}
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {HOSTING_LINES.map(({ title, href, priceFrom, tag, icon: Icon, desc }) => (
               <Link
                 key={href}
@@ -128,4 +158,3 @@ export default function HostingOverviewPage() {
     </>
   )
 }
-
