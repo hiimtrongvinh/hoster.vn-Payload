@@ -58,7 +58,7 @@ export const NewsArchiveClient: React.FC<NewsArchiveClientProps> = ({ items }) =
       </div>
 
       {/* Lưới bài viết */}
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {filtered.map((item) => (
           <Link
             key={item.id}
@@ -74,8 +74,8 @@ export const NewsArchiveClient: React.FC<NewsArchiveClientProps> = ({ items }) =
               />
             </div>
 
-            <div className="flex flex-1 flex-col p-6">
-              <div className="flex items-center justify-between gap-2 text-[12.5px]">
+            <div className="flex flex-1 flex-col p-5">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[12px]">
                 <span className="rounded-full bg-[#fff5e6] px-2.5 py-0.5 font-bold text-[#c76a00]">
                   {NEWS_CATEGORY_LABELS[item.category]}
                 </span>
@@ -85,15 +85,11 @@ export const NewsArchiveClient: React.FC<NewsArchiveClientProps> = ({ items }) =
                 </span>
               </div>
 
-              <h2 className="mt-3 text-[17.5px] font-bold leading-snug text-[#1f2430] text-balance group-hover:text-[#d97706]">
+              <h2 className="mt-3 text-[16px] font-bold leading-snug text-[#1f2430] text-balance group-hover:text-[#d97706]">
                 {item.title}
               </h2>
 
-              <p className="mt-2 flex-1 text-[14px] leading-relaxed text-[#475467] text-pretty">
-                {item.excerpt}
-              </p>
-
-              <span className="mt-4 inline-flex items-center text-[13.5px] font-semibold text-[#d97706]">
+              <span className="mt-auto pt-4 inline-flex items-center text-[13.5px] font-semibold text-[#d97706]">
                 Xem chi tiết →
               </span>
             </div>
@@ -103,3 +99,4 @@ export const NewsArchiveClient: React.FC<NewsArchiveClientProps> = ({ items }) =
     </div>
   )
 }
+
