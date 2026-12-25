@@ -199,13 +199,13 @@ export default function TenMienPage() {
       {/* Bảo mật thông tin WHOIS (gộp từ /ten-mien/bao-mat-thong-tin) */}
       <section id="bao-mat-thong-tin" className="scroll-mt-24 bg-[#f9fafb] py-16">
         <div className="mx-auto max-w-[1220px] px-6">
-          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end md:gap-8">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
+            <Shield className="h-3.5 w-3.5" />
+            Bảo vệ quyền riêng tư
+          </div>
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-center md:gap-8">
             <div className="flex-1">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
-                <Shield className="h-3.5 w-3.5" />
-                Bảo vệ quyền riêng tư
-              </div>
-              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] md:text-[32px]">
+              <h2 className="text-[26px] font-bold text-[#1f2430] md:text-[32px]">
                 Bảo mật thông tin tên miền (WHOIS Privacy)
               </h2>
               <p className="mt-2 text-[15px] text-[#475467]">
@@ -224,9 +224,13 @@ export default function TenMienPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {WHOIS_BENEFITS.map(({ icon: Icon, title, desc }) => (
               <div key={title} className="rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm">
-                <Icon className="h-8 w-8 text-[#fc9a19]" />
-                <h3 className="mt-4 text-[17.5px] font-bold text-[#1f2430] text-balance">{title}</h3>
-                <p className="mt-2 text-[14px] leading-relaxed text-[#475467] text-balance">{desc}</p>
+                <div className="flex items-center gap-3.5">
+                  <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#fff5e6]">
+                    <Icon className="h-5 w-5 text-[#fc9a19]" />
+                  </div>
+                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430]">{title}</h3>
+                </div>
+                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467]">{desc}</p>
               </div>
             ))}
           </div>
@@ -236,13 +240,13 @@ export default function TenMienPage() {
       {/* Bảo vệ an toàn tên miền (gộp từ /ten-mien/bao-ve-an-toan) */}
       <section id="bao-ve-an-toan" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-[1220px] px-6">
-          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end md:gap-8">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
+            <Lock className="h-3.5 w-3.5" />
+            An ninh tên miền
+          </div>
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-center md:gap-8">
             <div className="flex-1">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
-                <Lock className="h-3.5 w-3.5" />
-                An ninh tên miền
-              </div>
-              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] md:text-[32px]">
+              <h2 className="text-[26px] font-bold text-[#1f2430] md:text-[32px]">
                 Bảo vệ an toàn tên miền (Registry Lock)
               </h2>
               <p className="mt-2 text-[15px] text-[#475467]">
@@ -261,9 +265,13 @@ export default function TenMienPage() {
           <div className="grid gap-6 md:grid-cols-3">
             {LOCK_FEATURES.map(({ icon: Icon, title, desc }) => (
               <div key={title} className="rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm">
-                <Icon className="h-8 w-8 text-[#fc9a19]" />
-                <h3 className="mt-4 text-[17.5px] font-bold text-[#1f2430] text-balance">{title}</h3>
-                <p className="mt-2 text-[14px] leading-relaxed text-[#475467] text-balance">{desc}</p>
+                <div className="flex items-center gap-3.5">
+                  <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#fff5e6]">
+                    <Icon className="h-5 w-5 text-[#fc9a19]" />
+                  </div>
+                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430]">{title}</h3>
+                </div>
+                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467]">{desc}</p>
               </div>
             ))}
           </div>
