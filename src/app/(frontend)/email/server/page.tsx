@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const FEATURES = [
   'Dung lượng Mail Server: 250 GB',
-  'Số lượng Email Online (POP3 account): Không giới hạn',
+  'Email Online (POP3): Không giới hạn',
   'Email forwarder & Mail List: Không giới hạn',
   'Hỗ trợ Catch All (Email Offline)',
   'Kiểm soát email gửi đi và nhận vào của nhân viên',
@@ -22,6 +22,7 @@ const FEATURES = [
   '01 địa chỉ IP riêng dành cho Mail Server',
   '05 Add-on Domains',
   'Chứng thực SPF / DKIM / DomainKeys',
+  'Hỗ trợ Webmail, Outlook & thiết bị di động',
 ]
 
 export default async function EmailServerPage() {
@@ -47,14 +48,14 @@ export default async function EmailServerPage() {
       />
 
       <section className="bg-[#f6f7f9] py-16">
-        <div className="mx-auto max-w-[1000px] px-6">
+        <div className="mx-auto max-w-[1140px] px-6">
           <h2 className="mb-8 text-center text-[26px] font-bold text-[#1f2430]">
             Tính năng & thông số nổi bật
           </h2>
-          <div className="grid gap-4 rounded-2xl border border-[#e6e9ef] bg-white p-7 sm:grid-cols-2">
+          <div className="grid gap-x-10 gap-y-4 rounded-2xl border border-[#e6e9ef] bg-white p-8 shadow-sm sm:grid-cols-2">
             {FEATURES.map((f) => (
-              <div key={f} className="flex items-start gap-2.5 text-[15px] text-[#344054]">
-                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#fc9a19]" />
+              <div key={f} className="flex items-center gap-3 text-[15px] text-[#344054]">
+                <CheckCircle2 className="h-5 w-5 shrink-0 text-[#fc9a19]" />
                 <span>{f}</span>
               </div>
             ))}
