@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
-import { ServerCog } from 'lucide-react'
+import { ChevronRight, ServerCog } from 'lucide-react'
 
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Hướng dẫn sử dụng Plesk | Hoster.vn',
@@ -20,34 +20,61 @@ const PLESK_TOPICS = [
 export default function PleskDocsPage() {
   return (
     <>
-      <ServicePageHero
-        breadcrumbs={[
-          { label: 'Hỗ trợ', href: '/ho-tro' },
-          { label: 'Hướng dẫn Plesk' },
-        ]}
-        eyebrow="Tài liệu Windows Hosting"
-        title="Hướng dẫn sử dụng Plesk"
-        description="Hệ thống tài liệu được tinh gọn thành 4 nhóm rõ ràng cho khách hàng sử dụng Windows Hosting & Reseller Windows."
-        secondaryCta={{ label: 'Xem hướng dẫn cPanel', href: '/ho-tro/cpanel' }}
-      />
+      <section className="relative overflow-hidden border-b border-[#eef0f4] bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
+        />
+        <div className="relative mx-auto max-w-[1220px] px-6">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+          >
+            <Link href="/" className="transition-colors hover:text-[#e5830a]">
+              Trang chủ
+            </Link>
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <Link href="/ho-tro" className="transition-colors hover:text-[#e5830a]">
+              Hỗ trợ
+            </Link>
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <span className="font-semibold text-[#2b2f3a]">Hướng dẫn Plesk</span>
+          </nav>
 
-      <section className="py-16">
-        <div className="mx-auto grid max-w-[1060px] gap-6 px-6 md:grid-cols-2">
-          {PLESK_TOPICS.map((t, idx) => (
-            <div
-              key={t.title}
-              className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm transition-colors hover:border-[#fc9a19]"
-            >
-              <div className="flex items-center justify-between">
-                <ServerCog className="h-8 w-8 text-[#fc9a19]" />
-                <span className="rounded-full bg-[#fff5e6] px-2.5 py-0.5 text-[12px] font-bold text-[#c76a00]">
-                  Nhóm {idx + 1}
-                </span>
+          <div className="max-w-3xl">
+            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+              Tài liệu Windows Hosting
+            </span>
+            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+              Hướng dẫn sử dụng Plesk
+            </h1>
+            <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+              Tài liệu quản trị Windows Hosting và Reseller Windows qua Plesk, trình bày ngắn gọn
+              giúp bạn thao tác nhanh và chính xác.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {PLESK_TOPICS.map((t, idx) => (
+              <div
+                key={t.title}
+                className="flex flex-col rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm transition-colors hover:border-[#fc9a19]"
+              >
+                <div className="flex items-center justify-between">
+                  <div className="grid h-10 w-10 place-items-center rounded-xl bg-[#fff5e6]">
+                    <ServerCog className="h-5 w-5 text-[#fc9a19]" />
+                  </div>
+                  <span className="rounded-full bg-[#fff5e6] px-2.5 py-0.5 text-[12px] font-bold text-[#c76a00]">
+                    Nhóm {idx + 1}
+                  </span>
+                </div>
+                <h2 className="mt-4 text-[18px] font-bold text-[#1f2430]">{t.title}</h2>
+                <p className="mt-2 text-[14px] leading-relaxed text-[#475467] text-pretty">
+                  {t.desc}
+                </p>
               </div>
-              <h2 className="mt-4 text-[19px] font-bold text-[#1f2430]">{t.title}</h2>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{t.desc}</p>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </section>
 
@@ -59,4 +86,3 @@ export default function PleskDocsPage() {
     </>
   )
 }
-
