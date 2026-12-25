@@ -12,7 +12,7 @@ export const WhyUsBlock: React.FC<Props> = ({ heading, content, buttonLabel, but
             </svg>
         </div>
 
-        <div className="bg-[#fc9a19] py-10 text-black">
+        <div className="bg-[#fc9a19] py-10 text-[#1f2430]">
             <div className="mx-auto grid max-w-[1220px] items-center gap-10 px-6 lg:grid-cols-2">
                 <div>
                     <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-tight tracking-tight text-balance">{heading}</h2>
@@ -22,7 +22,7 @@ export const WhyUsBlock: React.FC<Props> = ({ heading, content, buttonLabel, but
                     {buttonLabel && (
                         <a
                             href={buttonLink || '#'}
-                            className="mt-7 inline-flex rounded bg-white px-7 py-3 text-sm font-semibold uppercase tracking-wide text-[#171d70] transition hover:bg-black hover:text-white"
+                            className="mt-7 inline-flex rounded-lg bg-white px-7 py-3 text-sm font-semibold uppercase tracking-wide text-[#171d70] transition hover:bg-[#1f2430] hover:text-white"
                         >
                             {buttonLabel}
                         </a>
