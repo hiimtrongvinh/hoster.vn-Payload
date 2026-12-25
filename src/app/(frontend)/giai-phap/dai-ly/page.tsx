@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
-import { BadgePercent, Headphones, Layers, ShieldCheck } from 'lucide-react'
+import { BadgePercent, ChevronRight, Headphones, Layers, ShieldCheck } from 'lucide-react'
 
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Chương trình Đại lý | Hoster.vn',
@@ -37,27 +37,60 @@ const BENEFITS = [
 export default function DaiLyPage() {
   return (
     <>
-      <ServicePageHero
-        breadcrumbs={[
-          { label: 'Giải pháp', href: '/giai-phap' },
-          { label: 'Chương trình đại lý' },
-        ]}
-        eyebrow="Hợp tác phát triển"
-        title="Chương trình đại lý Hoster Việt Nam"
-        description="Đồng hành cùng các công ty thiết kế website, đơn vị tích hợp CNTT và freelancer cung cấp hạ tầng số uy tín cho khách hàng."
-        primaryCta={{ label: 'Đăng ký làm đại lý', href: '/dang-ky?dich-vu=rsl-linux-silver' }}
-        secondaryCta={{ label: 'Xem gói Reseller Linux', href: '/hosting/reseller-linux' }}
-      />
+      <section className="relative overflow-hidden border-b border-[#eef0f4] bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
+        />
+        <div className="relative mx-auto max-w-[1220px] px-6">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+          >
+            <Link href="/" className="transition-colors hover:text-[#e5830a]">
+              Trang chủ
+            </Link>
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <Link href="/giai-phap" className="transition-colors hover:text-[#e5830a]">
+              Giải pháp
+            </Link>
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <span className="font-semibold text-[#2b2f3a]">Đại lý</span>
+          </nav>
 
-      <section className="py-16">
-        <div className="mx-auto grid max-w-[1220px] gap-6 px-6 md:grid-cols-2">
-          {BENEFITS.map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">
-              <Icon className="h-9 w-9 text-[#fc9a19]" />
-              <h2 className="mt-4 text-[19px] font-bold text-[#1f2430]">{title}</h2>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{desc}</p>
-            </div>
-          ))}
+          <div className="max-w-3xl">
+            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+              Hợp tác phát triển
+            </span>
+            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+              Chương trình đại lý
+              <br />
+              Hoster Việt Nam
+            </h1>
+            <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+              Đồng hành cùng các công ty thiết kế website, đơn vị tích hợp CNTT và freelancer cung
+              cấp hạ tầng số uy tín cho khách hàng.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {BENEFITS.map(({ icon: Icon, title, desc }) => (
+              <div
+                key={title}
+                className="flex flex-col rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm"
+              >
+                <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#fff5e6]">
+                  <Icon className="h-5 w-5 text-[#fc9a19]" />
+                </div>
+                <h2 className="mt-4 text-[17px] font-bold leading-snug text-[#1f2430] text-balance">
+                  {title}
+                </h2>
+                <p className="mt-2 text-[14px] leading-relaxed text-[#475467] text-pretty">
+                  {desc}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
