@@ -31,7 +31,7 @@ const SOLUTION_LINES = [
 export default function GiaiPhapOverviewPage() {
   return (
     <>
-      <section className="relative overflow-hidden border-b border-[#eef0f4] bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#fffaf2] via-white to-white pt-14 pb-6 md:pt-20 md:pb-8">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
