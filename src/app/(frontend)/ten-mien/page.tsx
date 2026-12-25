@@ -199,16 +199,16 @@ export default function TenMienPage() {
       {/* Bảo mật thông tin WHOIS (gộp từ /ten-mien/bao-mat-thong-tin) */}
       <section id="bao-mat-thong-tin" className="scroll-mt-24 bg-[#f9fafb] py-16">
         <div className="mx-auto max-w-[1220px] px-6">
-          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-            <div className="max-w-2xl">
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end md:gap-8">
+            <div className="flex-1">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
                 <Shield className="h-3.5 w-3.5" />
                 Bảo vệ quyền riêng tư
               </div>
-              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] text-balance md:text-[32px]">
+              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] md:text-[32px]">
                 Bảo mật thông tin tên miền (WHOIS Privacy)
               </h2>
-              <p className="mt-2 text-[15px] text-[#475467] text-balance">
+              <p className="mt-2 text-[15px] text-[#475467]">
                 Giữ kín thông tin cá nhân và doanh nghiệp khi đăng ký tên miền quốc tế, tránh spam và
                 các rủi ro mạo danh.
               </p>
@@ -236,16 +236,16 @@ export default function TenMienPage() {
       {/* Bảo vệ an toàn tên miền (gộp từ /ten-mien/bao-ve-an-toan) */}
       <section id="bao-ve-an-toan" className="scroll-mt-24 py-16">
         <div className="mx-auto max-w-[1220px] px-6">
-          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-            <div className="max-w-2xl">
+          <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end md:gap-8">
+            <div className="flex-1">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#fff0d6] px-3 py-1 text-[12px] font-bold uppercase tracking-wide text-[#c76a00]">
                 <Lock className="h-3.5 w-3.5" />
                 An ninh tên miền
               </div>
-              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] text-balance md:text-[32px]">
+              <h2 className="mt-3 text-[26px] font-bold text-[#1f2430] md:text-[32px]">
                 Bảo vệ an toàn tên miền (Registry Lock)
               </h2>
-              <p className="mt-2 text-[15px] text-[#475467] text-balance">
+              <p className="mt-2 text-[15px] text-[#475467]">
                 Lớp bảo vệ tối đa giúp ngăn chặn việc thay đổi DNS, chuyển nhượng hoặc xóa tên miền
                 trái phép.
               </p>
