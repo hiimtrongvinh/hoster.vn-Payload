@@ -19,7 +19,7 @@ export const ServiceCTABanner: React.FC<ServiceCTABannerProps> = ({
       <div className="mx-auto max-w-[1220px] px-6">
         <div className="rounded-2xl bg-gradient-to-r from-[#fc9a19] to-[#f08200] px-6 py-12 text-center text-white shadow-[0_18px_40px_rgba(252,154,25,0.28)] md:px-12">
           <h2 className="text-[26px] font-extrabold tracking-tight md:text-[34px]">{title}</h2>
-          <p className="mx-auto mt-3 max-w-5xl text-[15.5px] text-white/95 md:text-[16.5px]">
+          <p className="mx-auto mt-3 text-[15.5px] text-white/95 text-balance md:text-[16.5px]">
             {description}
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">

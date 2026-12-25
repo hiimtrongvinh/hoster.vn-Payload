@@ -96,7 +96,7 @@ export default function DaiLyPage() {
 
       <ServiceCTABanner
         title="Nhận bảng giá đại lý chi tiết"
-        description="Liên hệ bộ phận kinh doanh Hoster Việt Nam để được tư vấn chính sách chiết khấu phù hợp với quy mô khách hàng của bạn."
+        description="Liên hệ Hoster Việt Nam để nhận tư vấn chính sách chiết khấu phù hợp với quy mô của bạn."
         primaryHref="/lien-he"
         primaryLabel="Liên hệ hợp tác"
       />
