@@ -113,7 +113,7 @@ export const MOCK_NEWS_ITEMS: NewsItem[] = [
     category: 'tin-tuc-cong-nghe',
     imagePath:
       '/hoster/Tin-tac-dang-chu-y-nhieu-hon-toi-cac-san-va-giao-dich-tai-chinh.jpg',
-    href: '/chinh-sach/cam-ket',
+    href: '/cam-ket',
   },
   {
     id: 'lo-hong-ma-hoa-sim',
@@ -167,7 +167,7 @@ export const MOCK_NEWS_ITEMS: NewsItem[] = [
     date: '08/01/2025',
     category: 'tu-van-ho-tro',
     imagePath: '/hoster/Quy-dinh-su-dung-Hosting.jpg',
-    href: '/chinh-sach/quy-dinh-su-dung',
+    href: '/quy-dinh-su-dung',
   },
   {
     id: 'tu-van-thiet-ke-website',
@@ -180,3 +180,4 @@ export const MOCK_NEWS_ITEMS: NewsItem[] = [
     href: '/giai-phap/tich-hop-he-thong',
   },
 ]
+

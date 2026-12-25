@@ -42,8 +42,6 @@ export default function QuyDinhSuDungPage() {
             Trang chủ
           </Link>
           <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
-          <span className="text-[#667085]">Chính sách</span>
-          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
           <span className="font-semibold text-[#2b2f3a]">Quy định sử dụng</span>
         </nav>
 

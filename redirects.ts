@@ -41,5 +41,20 @@ export const redirects: NextConfig['redirects'] = async () => {
       destination: '/giai-phap/dai-ly',
       permanent: true,
     },
+    {
+      source: '/chinh-sach/cam-ket',
+      destination: '/cam-ket',
+      permanent: true,
+    },
+    {
+      source: '/chinh-sach/quy-dinh-su-dung',
+      destination: '/quy-dinh-su-dung',
+      permanent: true,
+    },
+    {
+      source: '/chinh-sach/bao-mat',
+      destination: '/chinh-sach-bao-mat',
+      permanent: true,
+    },
   ]
 }

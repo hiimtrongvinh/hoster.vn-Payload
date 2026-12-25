@@ -74,13 +74,13 @@ export function Footer() {
             © {new Date().getFullYear()} {SITE_INFO.name}. Mọi quyền được bảo lưu.
           </p>
           <div className="flex flex-wrap gap-4">
-            <Link href="/chinh-sach/cam-ket" className="font-semibold text-[#d97706] hover:underline">
+            <Link href="/cam-ket" className="font-semibold text-[#d97706] hover:underline">
               Cam kết chất lượng
             </Link>
-            <Link href="/chinh-sach/quy-dinh-su-dung" className="font-semibold text-[#d97706] hover:underline">
+            <Link href="/quy-dinh-su-dung" className="font-semibold text-[#d97706] hover:underline">
               Quy định sử dụng
             </Link>
-            <Link href="/chinh-sach/bao-mat" className="font-semibold text-[#d97706] hover:underline">
+            <Link href="/chinh-sach-bao-mat" className="font-semibold text-[#d97706] hover:underline">
               Chính sách bảo mật
             </Link>
             <Link href="/lien-he" className="font-semibold text-[#d97706] hover:underline">
