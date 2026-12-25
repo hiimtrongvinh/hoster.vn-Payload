@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import React from 'react'
-import { Building2, Mail, MapPin, Phone } from 'lucide-react'
+import { Building2, ChevronRight, Mail, MapPin, Phone } from 'lucide-react'
 
 import { SITE_INFO } from '@/data/siteStructure'
 import { ContactFormClient } from '@/components/Hoster/ContactFormClient'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Liên hệ | Hoster.vn',
@@ -13,16 +13,37 @@ export const metadata: Metadata = {
 
 export default function LienHePage() {
   return (
-    <>
-      <ServicePageHero
-        breadcrumbs={[{ label: 'Liên hệ' }]}
-        eyebrow="Hỗ trợ & Tư vấn"
-        title="Liên hệ Hoster Việt Nam"
-        description="Chúng tôi luôn sẵn sàng tư vấn giải pháp Tên miền, Hosting, Email, VPS và Máy chủ phù hợp nhất với nhu cầu của bạn."
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
       />
+      <div className="relative mx-auto max-w-[1220px] px-6">
+        <nav
+          aria-label="Breadcrumb"
+          className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+        >
+          <Link href="/" className="transition-colors hover:text-[#e5830a]">
+            Trang chủ
+          </Link>
+          <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+          <span className="font-semibold text-[#2b2f3a]">Liên hệ</span>
+        </nav>
 
-      <section className="py-14 md:py-16">
-        <div className="mx-auto grid max-w-[1220px] items-stretch gap-8 px-6 lg:grid-cols-[1.08fr_1.15fr]">
+        <div className="max-w-3xl">
+          <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+            Hỗ trợ & Tư vấn
+          </span>
+          <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+            Liên hệ Hoster Việt Nam
+          </h1>
+          <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+            Chúng tôi luôn sẵn sàng tư vấn giải pháp Tên miền, Hosting, Email, VPS và Máy chủ phù
+            hợp nhất với nhu cầu của bạn.
+          </p>
+        </div>
+
+        <div className="mt-12 grid items-stretch gap-8 lg:grid-cols-[1.08fr_1.15fr]">
           <div className="flex flex-col gap-5">
             <div className="flex flex-1 items-center rounded-2xl border border-[#fde8c5] bg-[#fffaf2] p-7">
               <div className="flex items-start gap-4">
@@ -100,7 +121,7 @@ export default function LienHePage() {
 
           <ContactFormClient />
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }
