@@ -82,8 +82,10 @@ export default function HostingOverviewPage() {
             <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
               Web Hosting
             </span>
-            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] text-pretty md:text-[44px]">
-              Dịch vụ Web Hosting ổn định, dễ mở rộng
+            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+              Dịch vụ Web Hosting
+              <br />
+              ổn định, dễ mở rộng
             </h1>
             <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
               Hạ tầng đa dạng từ SSD tốc độ cao đến HDD tiết kiệm và gói Reseller chuyên biệt cho

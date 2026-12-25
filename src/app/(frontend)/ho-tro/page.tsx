@@ -3,6 +3,7 @@ import Link from 'next/link'
 import React from 'react'
 import {
   BookOpen,
+  ChevronRight,
   CreditCard,
   FileText,
   Newspaper,
@@ -11,11 +12,11 @@ import {
 } from 'lucide-react'
 
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
-import { ServicePageHero } from '@/components/Hoster/ServicePageHero'
 
 export const metadata: Metadata = {
   title: 'Trung tâm Hỗ trợ | Hoster.vn',
-  description: 'Tài liệu hướng dẫn sử dụng cPanel, Plesk, hướng dẫn thanh toán, văn bản biểu mẫu và tin tức kỹ thuật.',
+  description:
+    'Tài liệu hướng dẫn sử dụng cPanel, Plesk, hướng dẫn thanh toán, văn bản biểu mẫu và tin tức kỹ thuật.',
 }
 
 const SUPPORT_CARDS = [
@@ -60,30 +61,53 @@ const SUPPORT_CARDS = [
 export default function HoTroPage() {
   return (
     <>
-      <ServicePageHero
-        breadcrumbs={[{ label: 'Hỗ trợ' }]}
-        eyebrow="Trung tâm hỗ trợ"
-        title="Chúng tôi có thể giúp gì cho bạn?"
-        description="Tài liệu hướng dẫn kỹ thuật được gom nhóm gọn gàng, không trùng lặp, giúp bạn nhanh chóng tìm thấy điều mình cần."
-        primaryCta={{ label: 'Liên hệ kỹ thuật', href: '/lien-he' }}
-        secondaryCta={{ label: 'Hướng dẫn cPanel', href: '/ho-tro/cpanel' }}
-      />
-
-      <section className="py-16">
-        <div className="mx-auto grid max-w-[1220px] gap-6 px-6 md:grid-cols-2 lg:grid-cols-3">
-          {SUPPORT_CARDS.map(({ icon: Icon, title, href, desc }) => (
-            <Link
-              key={href}
-              href={href}
-              className="group rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"
-            >
-              <Icon className="h-9 w-9 text-[#fc9a19]" />
-              <h2 className="mt-4 text-[19px] font-bold text-[#1f2430] group-hover:text-[#d97706]">
-                {title}
-              </h2>
-              <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{desc}</p>
+      <section className="relative overflow-hidden border-b border-[#eef0f4] bg-gradient-to-b from-[#fffaf2] via-white to-white py-14 md:py-20">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[#fc9a19]/10 blur-3xl"
+        />
+        <div className="relative mx-auto max-w-[1220px] px-6">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-1.5 text-[13.5px] text-[#667085]"
+          >
+            <Link href="/" className="transition-colors hover:text-[#e5830a]">
+              Trang chủ
             </Link>
-          ))}
+            <ChevronRight className="h-3.5 w-3.5 text-[#98a2b3]" />
+            <span className="font-semibold text-[#2b2f3a]">Hỗ trợ</span>
+          </nav>
+
+          <div className="max-w-3xl">
+            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
+              Trung tâm hỗ trợ
+            </span>
+            <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
+              Chúng tôi có thể
+              <br />
+              giúp gì cho bạn?
+            </h1>
+            <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
+              Tài liệu hướng dẫn kỹ thuật được gom nhóm gọn gàng, không trùng lặp, giúp bạn nhanh
+              chóng tìm thấy điều mình cần.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {SUPPORT_CARDS.map(({ icon: Icon, title, href, desc }) => (
+              <Link
+                key={href}
+                href={href}
+                className="group rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"
+              >
+                <Icon className="h-9 w-9 text-[#fc9a19]" />
+                <h2 className="mt-4 text-[19px] font-bold text-[#1f2430] group-hover:text-[#d97706]">
+                  {title}
+                </h2>
+                <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{desc}</p>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -96,4 +120,3 @@ export default function HoTroPage() {
     </>
   )
 }
-
