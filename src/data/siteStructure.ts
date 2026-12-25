@@ -13,8 +13,8 @@ export type NavItem = {
 export const SITE_INFO = {
   name: 'Hoster Việt Nam',
   shortName: 'Hoster.vn',
-  office: 'Tầng 4 tòa nhà Hatradimex, 22 Lý Tự Trọng, phường Minh Khai, quận Hồng Bàng, TP Hải Phòng',
-  headquarters: '162 Hai Bà Trưng, phường An Biên, quận Lê Chân, TP Hải Phòng',
+  office: 'Tầng 4 tòa nhà Hatradimex, 22 Lý Tự Trọng, phường Hồng Bàng, TP Hải Phòng',
+  headquarters: '162 Hai Bà Trưng, phường Lê Chân, TP Hải Phòng',
   phone: '0225.710.6.222',
   hotline: '0936.247.365',
   email: 'contact@hoster.vn',
