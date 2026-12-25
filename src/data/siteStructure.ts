@@ -98,7 +98,6 @@ export const FOOTER_COLUMNS = [
       { label: 'Hướng dẫn sử dụng Plesk', href: '/ho-tro/plesk' },
       { label: 'Hướng dẫn thanh toán', href: '/ho-tro/thanh-toan' },
       { label: 'Văn bản & Biểu mẫu', href: '/ho-tro/bieu-mau' },
-      { label: 'Cam kết chất lượng', href: '/chinh-sach/cam-ket' },
     ],
   },
 ]

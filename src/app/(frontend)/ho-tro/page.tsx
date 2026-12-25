@@ -1,22 +1,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import React from 'react'
-import {
-  BookOpen,
-  ChevronRight,
-  CreditCard,
-  FileText,
-  Newspaper,
-  ServerCog,
-  ShieldCheck,
-} from 'lucide-react'
+import { BookOpen, ChevronRight, CreditCard, FileText, ServerCog } from 'lucide-react'
 
 import { ServiceCTABanner } from '@/components/Hoster/ServiceCTABanner'
 
 export const metadata: Metadata = {
   title: 'Trung tâm Hỗ trợ | Hoster.vn',
   description:
-    'Tài liệu hướng dẫn sử dụng cPanel, Plesk, hướng dẫn thanh toán, văn bản biểu mẫu và tin tức kỹ thuật.',
+    'Tài liệu hướng dẫn sử dụng cPanel, Plesk, hướng dẫn thanh toán và văn bản biểu mẫu.',
 }
 
 const SUPPORT_CARDS = [
@@ -43,18 +35,6 @@ const SUPPORT_CARDS = [
     title: 'Văn bản & Biểu mẫu',
     href: '/ho-tro/bieu-mau',
     desc: 'Tổng hợp biểu mẫu đăng ký, chuyển nhượng tên miền, thay đổi thông tin và hợp đồng dịch vụ.',
-  },
-  {
-    icon: ShieldCheck,
-    title: 'Cam kết chất lượng',
-    href: '/chinh-sach/cam-ket',
-    desc: 'Dùng thử 07 ngày, hoàn tiền 30 ngày, hỗ trợ chuyển dữ liệu miễn phí và hệ thống tường lửa.',
-  },
-  {
-    icon: Newspaper,
-    title: 'Tin tức & Kiến thức',
-    href: '/posts',
-    desc: 'Cập nhật công nghệ, thông báo dịch vụ và các bài viết hướng dẫn mới từ Hoster.vn.',
   },
 ]
 
@@ -88,23 +68,27 @@ export default function HoTroPage() {
               giúp gì cho bạn?
             </h1>
             <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
-              Tài liệu hướng dẫn kỹ thuật được gom nhóm gọn gàng, không trùng lặp, giúp bạn nhanh
-              chóng tìm thấy điều mình cần.
+              Tài liệu hướng dẫn kỹ thuật được phân nhóm rõ ràng giúp bạn nhanh chóng tìm thấy điều
+              mình cần.
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {SUPPORT_CARDS.map(({ icon: Icon, title, href, desc }) => (
               <Link
                 key={href}
                 href={href}
-                className="group rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"
+                className="group flex flex-col rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-[#fc9a19] hover:shadow-md"
               >
-                <Icon className="h-9 w-9 text-[#fc9a19]" />
-                <h2 className="mt-4 text-[19px] font-bold text-[#1f2430] group-hover:text-[#d97706]">
+                <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#fff5e6]">
+                  <Icon className="h-5 w-5 text-[#fc9a19]" />
+                </div>
+                <h2 className="mt-4 text-[17.5px] font-bold leading-snug text-[#1f2430] text-balance group-hover:text-[#d97706]">
                   {title}
                 </h2>
-                <p className="mt-2 text-[14.5px] leading-relaxed text-[#475467]">{desc}</p>
+                <p className="mt-2 text-[14px] leading-relaxed text-[#475467] text-pretty">
+                  {desc}
+                </p>
               </Link>
             ))}
           </div>
