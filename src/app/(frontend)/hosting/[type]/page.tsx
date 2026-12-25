@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import React from 'react'
 
@@ -69,15 +68,6 @@ const HOSTING_TYPES: Record<string, HostingMeta> = {
   },
 }
 
-const HOSTING_TABS = [
-  { slug: 'linux-ssd', label: 'Linux SSD' },
-  { slug: 'linux-hdd', label: 'Linux HDD' },
-  { slug: 'windows-ssd', label: 'Windows SSD' },
-  { slug: 'windows-hdd', label: 'Windows HDD' },
-  { slug: 'reseller-linux', label: 'Reseller Linux' },
-  { slug: 'reseller-windows', label: 'Reseller Windows' },
-]
-
 export function generateStaticParams() {
   return Object.keys(HOSTING_TYPES).map((type) => ({ type }))
 }
@@ -117,31 +107,7 @@ export default async function HostingTypePage({
         title={info.title}
         description={info.description}
         highlights={info.highlights}
-        primaryCta={{ label: 'Đăng ký ngay', href: '/dang-ky' }}
-        secondaryCta={{ label: 'So sánh tất cả gói', href: '/hosting' }}
       />
-
-      {/* Quick switcher tabs */}
-      <div className="border-b border-[#eef0f4] bg-white">
-        <div className="mx-auto flex max-w-[1220px] gap-2 overflow-x-auto px-6 py-3.5">
-          {HOSTING_TABS.map((t) => {
-            const active = t.slug === type
-            return (
-              <Link
-                key={t.slug}
-                href={`/hosting/${t.slug}`}
-                className={`shrink-0 rounded-full px-4 py-1.5 text-[13.5px] font-semibold transition-colors ${
-                  active
-                    ? 'bg-[#fc9a19] text-white'
-                    : 'bg-[#f2f4f7] text-[#344054] hover:bg-[#fff0d6] hover:text-[#c76a00]'
-                }`}
-              >
-                {t.label}
-              </Link>
-            )
-          })}
-        </div>
-      </div>
 
       <PricingTableBlock
         plans={plans}

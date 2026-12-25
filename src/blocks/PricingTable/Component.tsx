@@ -33,7 +33,7 @@ export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
     <section className={`py-16 md:py-20 ${className}`}>
       <div className="mx-auto max-w-[1220px] px-6">
         {(heading || subheading) && (
-          <div className="mx-auto mb-12 max-w-2xl text-center">
+          <div className="mx-auto mb-12 max-w-4xl text-center">
             {heading && (
               <h2 className="text-[28px] font-bold tracking-tight text-[#1f2430] md:text-[36px]">
                 {heading}
