@@ -86,19 +86,26 @@ export const DomainCheckerClient: React.FC<{ align?: 'center' | 'left' }> = ({
 
       {error && <p className="mt-3 text-[14px] font-medium text-red-600">{error}</p>}
 
+      {/* Dải chip giá 1 dòng (~4 chip hiển thị), trượt ngang quay vòng mượt mà */}
       <div
-        className={`mt-4 flex flex-wrap gap-2 text-[13px] text-[#475467] ${
-          align === 'left' ? 'justify-start' : 'justify-center'
-        }`}
+        className="marquee-wrap relative mt-4 overflow-hidden"
+        style={{
+          maskImage: 'linear-gradient(to right, transparent, black 6%, black 94%, transparent)',
+          WebkitMaskImage:
+            'linear-gradient(to right, transparent, black 6%, black 94%, transparent)',
+        }}
       >
-        {SUGGEST_TLDS.map((t) => (
-          <span
-            key={t.ext}
-            className="rounded-full border border-[#e6e9ef] bg-white px-3 py-1 font-medium"
-          >
-            <b className="text-[#1f2430]">{t.ext}</b> · {t.price}
-          </span>
-        ))}
+        <div className="animate-marquee-x items-center gap-2.5 text-[13px] text-[#475467]">
+          {[...SUGGEST_TLDS, ...SUGGEST_TLDS].map((t, idx) => (
+            <span
+              key={`${t.ext}-${idx}`}
+              aria-hidden={idx >= SUGGEST_TLDS.length}
+              className="shrink-0 whitespace-nowrap rounded-full border border-[#e6e9ef] bg-white px-3.5 py-1.5 font-medium shadow-[0_1px_4px_rgba(16,24,40,0.04)]"
+            >
+              <b className="text-[#1f2430]">{t.ext}</b> · {t.price}
+            </span>
+          ))}
+        </div>
       </div>
 
       {results && (
