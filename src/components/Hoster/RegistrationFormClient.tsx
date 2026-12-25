@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
-import { CheckCircle2 } from 'lucide-react'
+import { Check, CheckCircle2 } from 'lucide-react'
 
 import {
   formatVND,
@@ -69,15 +69,12 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
     'mt-1.5 w-full rounded-lg border border-[#d0d5dd] bg-white px-3.5 py-2.5 text-[15px] text-[#1f2430] outline-none transition-colors focus:border-[#fc9a19] focus:ring-2 focus:ring-[#fc9a19]/20'
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1.4fr_0.9fr]">
+    <div className="grid items-stretch gap-8 lg:grid-cols-[1.4fr_0.9fr]">
       <form
         onSubmit={handleSubmit}
-        className="rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-[0_6px_28px_rgba(16,24,40,0.05)] md:p-8"
+        className="flex flex-col rounded-2xl border border-[#e6e9ef] bg-white p-6 shadow-[0_6px_28px_rgba(16,24,40,0.05)] md:p-8"
       >
         <h2 className="text-[22px] font-bold text-[#1f2430]">Thông tin đăng ký dịch vụ</h2>
-        <p className="mt-1 text-[14px] text-[#667085]">
-          Form hợp nhất thay thế 12 trang đăng ký rời rạc trước đây — chọn nhanh gói dịch vụ bất kỳ.
-        </p>
 
         <div className="mt-6 grid gap-5 sm:grid-cols-2">
           <div>
@@ -182,7 +179,7 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
           />
         </div>
 
-        <div className="mt-5">
+        <div className="mt-5 mb-6">
           <label htmlFor="reg-note" className="text-[14px] font-semibold text-[#344054]">
             Ghi chú thêm
           </label>
@@ -198,39 +195,42 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
 
         <button
           type="submit"
-          className="mt-6 w-full rounded-lg bg-[#fc9a19] px-6 py-3.5 text-[15.5px] font-bold text-white shadow-[0_6px_18px_rgba(252,154,25,0.28)] transition-colors hover:bg-[#e5830a]"
+          className="mt-auto w-full rounded-lg bg-[#fc9a19] px-6 py-3.5 text-[15.5px] font-bold text-white shadow-[0_6px_18px_rgba(252,154,25,0.28)] transition-colors hover:bg-[#e5830a]"
         >
           Gửi yêu cầu đăng ký
         </button>
       </form>
 
       {/* Summary card */}
-      <aside className="space-y-5">
-        <div className="rounded-2xl border border-[#e6e9ef] bg-[#fffaf2] p-6">
-          <h3 className="text-[17px] font-bold text-[#1f2430]">Tóm tắt lựa chọn</h3>
+      <aside className="flex flex-col gap-6">
+        <div className="flex flex-1 flex-col rounded-2xl border border-[#e6e9ef] bg-[#fffaf2] p-7">
+          <h3 className="text-[19px] font-bold text-[#1f2430]">Tóm tắt lựa chọn</h3>
           {planObj ? (
-            <div className="mt-4">
-              <div className="text-[12.5px] font-semibold uppercase tracking-wide text-[#c76a00]">
+            <div className="mt-5 flex flex-1 flex-col">
+              <div className="text-[13px] font-bold uppercase tracking-wide text-[#c76a00]">
                 {SERVICE_CATEGORY_LABELS[planObj.category]}
               </div>
-              <div className="mt-1 text-[22px] font-extrabold text-[#1f2430]">{planObj.name}</div>
-              <div className="mt-2 text-[26px] font-extrabold text-[#d97706]">
+              <div className="mt-1.5 text-[24px] font-extrabold text-[#1f2430]">{planObj.name}</div>
+              <div className="mt-2 text-[30px] font-extrabold leading-none text-[#d97706]">
                 {formatVND(planObj.price)}
-                <span className="ml-1 text-[14px] font-medium text-[#667085]">
+                <span className="ml-1.5 text-[15px] font-medium text-[#667085]">
                   {planObj.billingUnit}
                 </span>
               </div>
-              <ul className="mt-4 space-y-1.5 border-t border-[#fde8c5] pt-4 text-[13.5px] text-[#3a3a40]">
+              <ul className="mt-6 space-y-3 border-t border-[#fde8c5] pt-5 text-[15px] text-[#344054]">
                 {planObj.specs.slice(0, 6).map((s) => (
-                  <li key={s}>✓ {s}</li>
+                  <li key={s} className="flex items-start gap-2.5">
+                    <Check className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#fc9a19]" strokeWidth={2.75} />
+                    <span>{s}</span>
+                  </li>
                 ))}
               </ul>
-              <p className="mt-4 text-[12.5px] text-[#667085]">
-                Chu kỳ dự kiến: <b>{period} tháng</b> (chưa gồm VAT).
+              <p className="mt-auto pt-5 text-[13.5px] text-[#667085]">
+                Chu kỳ dự kiến: <b className="text-[#1f2430]">{period} tháng</b> (chưa gồm VAT).
               </p>
             </div>
           ) : (
-            <p className="mt-3 text-[14.5px] text-[#475467]">
+            <p className="mt-4 text-[15px] leading-relaxed text-[#475467]">
               {selectedService === 'ten-mien'
                 ? `Đăng ký / tư vấn tên miền${domain ? `: ${domain}` : ''}.`
                 : 'Đội ngũ Hoster.vn sẽ báo giá chi tiết theo cấu hình và yêu cầu thực tế của bạn.'}
@@ -238,13 +238,27 @@ export const RegistrationFormClient: React.FC<RegistrationFormClientProps> = ({ 
           )}
         </div>
 
-        <div className="rounded-2xl border border-[#e6e9ef] bg-white p-6 text-[14px] text-[#475467]">
-          <h4 className="font-bold text-[#1f2430]">Cam kết đi kèm</h4>
-          <ul className="mt-3 space-y-2">
-            <li>✓ Dùng thử dịch vụ 07 ngày miễn phí</li>
-            <li>✓ Hoàn tiền 30 ngày nếu chưa hài lòng</li>
-            <li>✓ Hỗ trợ chuyển đổi dữ liệu miễn phí</li>
-            <li>✓ Hotline kỹ thuật: <b>0225.710.6.222</b></li>
+        <div className="rounded-2xl border border-[#e6e9ef] bg-white p-7 text-[15px] text-[#344054]">
+          <h4 className="text-[18px] font-bold text-[#1f2430]">Cam kết đi kèm</h4>
+          <ul className="mt-4 space-y-3">
+            <li className="flex items-start gap-2.5">
+              <Check className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#fc9a19]" strokeWidth={2.75} />
+              <span>Dùng thử dịch vụ 07 ngày miễn phí</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <Check className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#fc9a19]" strokeWidth={2.75} />
+              <span>Hoàn tiền 30 ngày nếu chưa hài lòng</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <Check className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#fc9a19]" strokeWidth={2.75} />
+              <span>Hỗ trợ chuyển đổi dữ liệu miễn phí</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <Check className="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#fc9a19]" strokeWidth={2.75} />
+              <span>
+                Hotline kỹ thuật: <b className="text-[#1f2430]">0225.710.6.222</b>
+              </span>
+            </li>
           </ul>
         </div>
       </aside>
