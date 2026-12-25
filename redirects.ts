@@ -22,6 +22,16 @@ export const redirects: NextConfig['redirects'] = async () => {
       permanent: true,
     },
     {
+      source: '/ten-mien/bao-mat-thong-tin',
+      destination: '/ten-mien#bao-mat-thong-tin',
+      permanent: true,
+    },
+    {
+      source: '/ten-mien/bao-ve-an-toan',
+      destination: '/ten-mien#bao-ve-an-toan',
+      permanent: true,
+    },
+    {
       source: '/dich-vu/tich-hop-he-thong',
       destination: '/giai-phap/tich-hop-he-thong',
       permanent: true,

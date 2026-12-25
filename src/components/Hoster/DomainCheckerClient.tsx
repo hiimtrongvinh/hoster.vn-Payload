@@ -30,7 +30,9 @@ function sanitizeDomainBase(input: string): string {
     .replace(/[^a-z0-9-]/g, '')
 }
 
-export const DomainCheckerClient: React.FC = () => {
+export const DomainCheckerClient: React.FC<{ align?: 'center' | 'left' }> = ({
+  align = 'center',
+}) => {
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<DomainResult[] | null>(null)
   const [error, setError] = useState('')
@@ -58,7 +60,7 @@ export const DomainCheckerClient: React.FC = () => {
   }
 
   return (
-    <div className="mx-auto max-w-[820px]">
+    <div className={align === 'left' ? 'max-w-[760px]' : 'mx-auto max-w-[820px]'}>
       <form
         onSubmit={handleSubmit}
         className="flex flex-col gap-2 rounded-2xl border border-[#e6e9ef] bg-white p-2 shadow-[0_12px_36px_rgba(16,24,40,0.08)] sm:flex-row"
@@ -84,7 +86,11 @@ export const DomainCheckerClient: React.FC = () => {
 
       {error && <p className="mt-3 text-[14px] font-medium text-red-600">{error}</p>}
 
-      <div className="mt-4 flex flex-wrap justify-center gap-2 text-[13px] text-[#475467]">
+      <div
+        className={`mt-4 flex flex-wrap gap-2 text-[13px] text-[#475467] ${
+          align === 'left' ? 'justify-start' : 'justify-center'
+        }`}
+      >
         {SUGGEST_TLDS.map((t) => (
           <span
             key={t.ext}

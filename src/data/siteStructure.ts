@@ -24,10 +24,6 @@ export const DEFAULT_HEADER_NAV: NavItem[] = [
   {
     label: 'Tên miền',
     href: '/ten-mien',
-    children: [
-      { label: 'Bảo mật WHOIS', href: '/ten-mien/bao-mat-thong-tin', description: 'Ẩn thông tin chủ sở hữu' },
-      { label: 'Bảo vệ an toàn tên miền', href: '/ten-mien/bao-ve-an-toan', description: 'Chống chuyển nhượng trái phép' },
-    ],
   },
   {
     label: 'Hosting',
