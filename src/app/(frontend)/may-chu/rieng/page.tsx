@@ -52,8 +52,6 @@ export default async function MayChuRiengPage() {
         title="Máy chủ riêng (Dedicated Server)"
         description="Hoster Việt Nam cung cấp đầy đủ dịch vụ máy chủ: VPS, thuê máy chủ riêng (Intel, HP, Dell) và thuê chỗ đặt máy chủ tại datacenter tiêu chuẩn VDC."
         highlights={['Toàn quyền Root / Admin', '01 IP tĩnh', 'Hỗ trợ 24/7/365']}
-        primaryCta={{ label: 'Đăng ký máy chủ riêng', href: '/dang-ky?dich-vu=mcr-intel' }}
-        secondaryCta={{ label: 'Xem gói VPS', href: '/may-chu/vps' }}
       />
 
       <PricingTableBlock

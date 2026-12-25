@@ -30,8 +30,6 @@ const ITEMS = [
   },
 ]
 
-const DBMS = ['Microsoft SQL Server', 'MySQL', 'PostgreSQL']
-
 export default async function MayChuCSDLPage() {
   const plans = await getServicePlans('database')
   return (
@@ -45,8 +43,6 @@ export default async function MayChuCSDLPage() {
         title="Máy chủ Cơ sở dữ liệu chuyên biệt"
         description="Giải pháp cung cấp cơ sở dữ liệu online với chi phí tiết kiệm và hiệu quả cao cho Microsoft SQL Server, MySQL và PostgreSQL."
         highlights={['Lưu lượng không giới hạn', '8 GB RAM', 'Hỗ trợ MSSQL / MySQL / PostgreSQL']}
-        primaryCta={{ label: 'Đăng ký Database Hosting', href: '/dang-ky?dich-vu=dbh-silver' }}
-        secondaryCta={{ label: 'Xem tất cả dịch vụ máy chủ', href: '/may-chu' }}
       />
 
       <PricingTableBlock
@@ -58,17 +54,6 @@ export default async function MayChuCSDLPage() {
 
       <section className="bg-[#f6f7f9] py-16">
         <div className="mx-auto max-w-[1220px] px-6">
-          <div className="mb-8 flex flex-wrap justify-center gap-3">
-            {DBMS.map((db) => (
-              <span
-                key={db}
-                className="rounded-full border border-[#fde8c5] bg-[#fff5e6] px-5 py-2 text-[14.5px] font-bold text-[#c76a00]"
-              >
-                {db}
-              </span>
-            ))}
-          </div>
-
           <div className="grid gap-6 md:grid-cols-3">
             {ITEMS.map(({ icon: Icon, title, desc }) => (
               <div key={title} className="rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm">

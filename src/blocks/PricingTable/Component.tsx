@@ -8,6 +8,8 @@ interface PricingTableBlockProps {
   heading?: string | null
   subheading?: string | null
   footnote?: string | null
+  /** Số cột tối đa trên desktop (mặc định tự động theo số gói) */
+  columns?: 2 | 3 | 4
   /** Nhận dữ liệu đã fetch từ Data Layer (`src/lib/getServicePlans.ts`) */
   plans?: ServicePlanItem[]
   className?: string
@@ -17,17 +19,24 @@ export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
   heading,
   subheading,
   footnote = 'Đơn giá chưa bao gồm thuế GTGT (VAT).',
+  columns,
   plans = [],
   className = '',
 }) => {
   if (!plans || plans.length === 0) return null
 
   const gridCols =
-    plans.length >= 4
-      ? 'md:grid-cols-2 lg:grid-cols-4'
-      : plans.length === 3
-        ? 'md:grid-cols-3'
-        : 'md:grid-cols-2'
+    columns === 3
+      ? 'md:grid-cols-2 lg:grid-cols-3'
+      : columns === 2
+        ? 'md:grid-cols-2'
+        : columns === 4
+          ? 'md:grid-cols-2 lg:grid-cols-4'
+          : plans.length >= 4
+            ? 'md:grid-cols-2 lg:grid-cols-4'
+            : plans.length === 3
+              ? 'md:grid-cols-3'
+              : 'md:grid-cols-2'
 
   return (
     <section className={`py-16 md:py-20 ${className}`}>
