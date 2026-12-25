@@ -25,8 +25,6 @@ export default async function EmailHostingPage() {
         title="Email Hosting theo tên miền riêng"
         description="Xây dựng hình ảnh chuyên nghiệp với email @tencongty.vn. Chống spam/virus chủ động, bảo mật SSL và truy cập mượt trên Webmail, Outlook, điện thoại."
         highlights={['Chống Spam / Virus', 'Bảo mật SSL', 'Hỗ trợ Outlook & Mobile', 'Hỗ trợ 24/7']}
-        primaryCta={{ label: 'Đăng ký Email Hosting', href: '/dang-ky?dich-vu=eb-silver' }}
-        secondaryCta={{ label: 'Xem Email Server riêng', href: '/email/server' }}
       />
 
       <PricingTableBlock

@@ -37,8 +37,6 @@ export default async function EmailServerPage() {
         title="Email Server Dedicated"
         description="Giải pháp hệ thống thư điện tử độc lập với IP riêng, chứng thực SPF/DKIM và khả năng kiểm soát nội dung cho doanh nghiệp lớn."
         highlights={['IP riêng cho Mail Server', '250 GB lưu trữ', 'Không giới hạn tài khoản POP3']}
-        primaryCta={{ label: 'Đăng ký Email Server', href: '/dang-ky?dich-vu=email-server-12m' }}
-        secondaryCta={{ label: 'Xem Email Hosting', href: '/email/hosting' }}
       />
 
       <PricingTableBlock
