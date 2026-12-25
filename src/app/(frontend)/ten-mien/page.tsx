@@ -123,24 +123,24 @@ export default function TenMienPage() {
               Tên miền Việt Nam không chịu thuế GTGT (VAT).
             </p>
             <div className="overflow-x-auto rounded-2xl border border-[#e6e9ef] bg-white shadow-sm">
-              <table className="w-full min-w-[600px] border-collapse text-left text-[14.5px]">
+              <table className="w-full min-w-[640px] table-fixed border-collapse text-left text-[14.5px]">
                 <thead className="bg-[#fff5e6] text-[#1f2430]">
                   <tr>
-                    <th className="px-5 py-3.5 font-bold">Đuôi tên miền</th>
-                    <th className="px-5 py-3.5 font-bold">Phí khởi tạo</th>
-                    <th className="px-5 py-3.5 font-bold">Phí duy trì / năm</th>
-                    <th className="px-5 py-3.5 text-right font-bold">Thao tác</th>
+                    <th className="w-[42%] px-5 py-3.5 text-left font-bold">Đuôi tên miền</th>
+                    <th className="w-[20%] px-5 py-3.5 text-left font-bold">Phí khởi tạo</th>
+                    <th className="w-[22%] px-5 py-3.5 text-left font-bold">Phí duy trì / năm</th>
+                    <th className="w-[16%] px-5 py-3.5 text-left font-bold">Thao tác</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#f2f4f7]">
                   {vnDomains.map((d) => (
                     <tr key={d.extension} className="hover:bg-[#fffaf2]/70">
-                      <td className="px-5 py-3.5 font-semibold text-[#1f2430]">{d.extension}</td>
-                      <td className="px-5 py-3.5 text-[#475467]">{formatVND(d.setupFee)}</td>
-                      <td className="px-5 py-3.5 font-bold text-[#d97706]">
+                      <td className="px-5 py-3.5 text-left font-semibold text-[#1f2430]">{d.extension}</td>
+                      <td className="px-5 py-3.5 text-left text-[#475467]">{formatVND(d.setupFee)}</td>
+                      <td className="px-5 py-3.5 text-left font-bold text-[#d97706]">
                         {formatVND(d.renewalFee)}
                       </td>
-                      <td className="px-5 py-3.5 text-right">
+                      <td className="px-5 py-3.5 text-left">
                         <Link
                           href={`/dang-ky?dich-vu=ten-mien&ten-mien=${encodeURIComponent(d.extension)}`}
                           className="inline-block rounded-lg border border-[#fc9a19] px-3.5 py-1.5 text-[13px] font-semibold text-[#d97706] transition-colors hover:bg-[#fc9a19] hover:text-white"
@@ -162,24 +162,24 @@ export default function TenMienPage() {
               Giá chưa bao gồm thuế GTGT (VAT 10%).
             </p>
             <div className="overflow-x-auto rounded-2xl border border-[#e6e9ef] bg-white shadow-sm">
-              <table className="w-full min-w-[600px] border-collapse text-left text-[14.5px]">
+              <table className="w-full min-w-[640px] table-fixed border-collapse text-left text-[14.5px]">
                 <thead className="bg-[#f6f7f9] text-[#1f2430]">
                   <tr>
-                    <th className="px-5 py-3.5 font-bold">Đuôi tên miền</th>
-                    <th className="px-5 py-3.5 font-bold">Phí khởi tạo</th>
-                    <th className="px-5 py-3.5 font-bold">Phí duy trì / năm</th>
-                    <th className="px-5 py-3.5 text-right font-bold">Thao tác</th>
+                    <th className="w-[42%] px-5 py-3.5 text-left font-bold">Đuôi tên miền</th>
+                    <th className="w-[20%] px-5 py-3.5 text-left font-bold">Phí khởi tạo</th>
+                    <th className="w-[22%] px-5 py-3.5 text-left font-bold">Phí duy trì / năm</th>
+                    <th className="w-[16%] px-5 py-3.5 text-left font-bold">Thao tác</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#f2f4f7]">
                   {intlDomains.map((d) => (
                     <tr key={d.extension} className="hover:bg-[#f9fafb]">
-                      <td className="px-5 py-3.5 font-semibold text-[#1f2430]">{d.extension}</td>
-                      <td className="px-5 py-3.5 text-[#475467]">{formatVND(d.setupFee)}</td>
-                      <td className="px-5 py-3.5 font-bold text-[#d97706]">
+                      <td className="px-5 py-3.5 text-left font-semibold text-[#1f2430]">{d.extension}</td>
+                      <td className="px-5 py-3.5 text-left text-[#475467]">{formatVND(d.setupFee)}</td>
+                      <td className="px-5 py-3.5 text-left font-bold text-[#d97706]">
                         {formatVND(d.renewalFee)}
                       </td>
-                      <td className="px-5 py-3.5 text-right">
+                      <td className="px-5 py-3.5 text-left">
                         <Link
                           href={`/dang-ky?dich-vu=ten-mien&ten-mien=${encodeURIComponent(d.extension)}`}
                           className="inline-block rounded-lg border border-[#fc9a19] px-3.5 py-1.5 text-[13px] font-semibold text-[#d97706] transition-colors hover:bg-[#fc9a19] hover:text-white"
