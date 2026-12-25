@@ -49,17 +49,17 @@ const LOCK_FEATURES = [
   {
     icon: Lock,
     title: 'Khóa trạng thái ở cấp Registry',
-    desc: 'Ngăn mọi thao tác xóa, sửa bản ghi DNS hoặc chuyển nhà đăng ký khi chưa xác thực đa bước.',
+    desc: 'Ngăn mọi thao tác xóa, sửa DNS hoặc chuyển nhà đăng ký khi chưa qua xác thực.',
   },
   {
     icon: ShieldAlert,
     title: 'Phòng chống tấn công hijack tên miền',
-    desc: 'Đặc biệt quan trọng với website doanh nghiệp, thương mại điện tử và cổng thanh toán.',
+    desc: 'Thiết yếu cho website doanh nghiệp, thương mại điện tử và hệ thống thanh toán.',
   },
   {
     icon: RefreshCw,
     title: 'Xác thực chủ sở hữu khi mở khóa',
-    desc: 'Quy trình xác minh chặt chẽ cùng đội ngũ Hoster.vn khi bạn thực sự cần thay đổi cấu hình.',
+    desc: 'Xác minh chặt chẽ cùng đội ngũ Hoster.vn mỗi khi cần thay đổi cấu hình.',
   },
 ]
 
@@ -228,9 +228,13 @@ export default function TenMienPage() {
                   <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#fff5e6]">
                     <Icon className="h-5 w-5 text-[#fc9a19]" />
                   </div>
-                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430]">{title}</h3>
+                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430] text-balance">
+                    {title}
+                  </h3>
                 </div>
-                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467]">{desc}</p>
+                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467] text-pretty">
+                  {desc}
+                </p>
               </div>
             ))}
           </div>
@@ -269,9 +273,13 @@ export default function TenMienPage() {
                   <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#fff5e6]">
                     <Icon className="h-5 w-5 text-[#fc9a19]" />
                   </div>
-                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430]">{title}</h3>
+                  <h3 className="text-[17px] font-bold leading-snug text-[#1f2430] text-balance">
+                    {title}
+                  </h3>
                 </div>
-                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467]">{desc}</p>
+                <p className="mt-3.5 text-[14px] leading-relaxed text-[#475467] text-pretty">
+                  {desc}
+                </p>
               </div>
             ))}
           </div>
