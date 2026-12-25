@@ -69,11 +69,11 @@ export const PricingTableBlock: React.FC<PricingTableBlockProps> = ({
               )}
 
               <h3 className="text-[19px] font-bold text-[#1f2430]">{plan.name}</h3>
-              <p className="mt-1 min-h-[42px] text-[13.5px] leading-snug text-[#667085] text-pretty">
+              <p className="mt-1 text-[13.5px] leading-snug text-[#667085] text-pretty">
                 {plan.subtitle}
               </p>
 
-              <div className="my-5 flex items-baseline gap-1 whitespace-nowrap border-y border-[#f2f4f7] py-4">
+              <div className="my-4 flex items-baseline gap-1 whitespace-nowrap border-y border-[#f2f4f7] py-3.5">
                 <span className="text-[26px] font-extrabold tracking-tight text-[#1f2430] xl:text-[28px]">
                   {formatVND(plan.price)}
                 </span>

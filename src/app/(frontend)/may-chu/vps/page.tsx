@@ -53,7 +53,7 @@ export default async function VPSPage() {
         plans={plans}
         columns={3}
         heading="Bảng giá Máy chủ ảo – VPS"
-        subheading="Hàng trên là bản tiêu chuẩn, hàng dưới là bản mở rộng (++) tương ứng."
+        subheading="Giảm giá khi thanh toán theo chu kỳ 3 tháng, 6 tháng hoặc 12 tháng."
       />
 
       {/* VPS Add-ons: lưới 4 thẻ */}
