@@ -49,9 +49,6 @@ export default function ThanhToanPage() {
           </nav>
 
           <div className="max-w-3xl">
-            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
-              Thanh toán
-            </span>
             <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
               Hướng dẫn thanh toán dịch vụ
             </h1>

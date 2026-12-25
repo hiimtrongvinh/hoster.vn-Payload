@@ -46,9 +46,6 @@ export default function QuyDinhSuDungPage() {
         </nav>
 
         <div className="max-w-3xl">
-          <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
-            Pháp lý & Chính sách
-          </span>
           <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] md:text-[44px]">
             Quy định sử dụng dịch vụ
           </h1>

@@ -19,7 +19,6 @@ interface ServicePageHeroProps {
 
 export const ServicePageHero: React.FC<ServicePageHeroProps> = ({
   breadcrumbs,
-  eyebrow,
   title,
   description,
   highlights,
@@ -52,11 +51,6 @@ export const ServicePageHero: React.FC<ServicePageHeroProps> = ({
         </nav>
 
         <div className="max-w-3xl">
-          {eyebrow && (
-            <span className="mb-3 inline-flex items-center rounded-full bg-[#fff0d6] px-3.5 py-1 text-[12.5px] font-bold uppercase tracking-wide text-[#c76a00]">
-              {eyebrow}
-            </span>
-          )}
           <h1 className="text-[32px] font-extrabold leading-tight tracking-tight text-[#1f2430] text-balance md:text-[44px]">
             {title}
           </h1>
