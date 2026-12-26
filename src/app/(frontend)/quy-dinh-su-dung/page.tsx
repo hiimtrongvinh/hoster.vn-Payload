@@ -125,21 +125,29 @@ export default function QuyDinhSuDungPage() {
         </div>
 
         <div className="mt-12 rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
-          <div className="space-y-5 text-justify text-[15.5px] leading-relaxed text-[#344054]">
-            {CLAUSES.map((clause) => (
-              <p
-                key={clause.text.slice(0, 14)}
-                className={
-                  clause.level === 2
-                    ? 'ml-6 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
-                    : clause.level === 1
-                      ? 'ml-1 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
-                      : 'font-semibold text-[#1f2430] text-pretty'
-                }
-              >
-                {clause.text}
-              </p>
-            ))}
+          <div className="space-y-4 text-justify text-[15.5px] leading-relaxed text-[#344054]">
+            {CLAUSES.map((clause) => {
+              const m = clause.text.match(/^(\d+(?:\.\d+)*\.)\s*(.*)$/)
+              const num = m?.[1] || ''
+              const rest = m?.[2] || clause.text
+              return (
+                <p
+                  key={clause.text.slice(0, 14)}
+                  className={
+                    clause.level === 2
+                      ? 'ml-6 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
+                      : clause.level === 1
+                        ? 'ml-1 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
+                        : 'text-[#344054] text-pretty'
+                  }
+                >
+                  {num && (
+                    <span className="mr-1.5 font-bold text-[#1f2430]">{num}</span>
+                  )}
+                  {rest}
+                </p>
+              )
+            })}
           </div>
         </div>
       </div>
