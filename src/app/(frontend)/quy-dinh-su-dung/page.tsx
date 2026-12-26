@@ -5,25 +5,95 @@ import { ChevronRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Quy định sử dụng dịch vụ | Hoster.vn',
-  description: 'Điều khoản và quy định sử dụng dịch vụ của Hoster Việt Nam.',
+  description: 'Những quy định cần biết khi sử dụng dịch vụ tên miền và hosting tại Hoster Việt Nam.',
 }
 
-const CLAUSES = [
-  '1. Chúng tôi không chịu trách nhiệm và không bảo đảm về tính chính xác của những thông tin từ bất kỳ ai gửi đến server và cũng không chịu bất cứ trách nhiệm pháp lý hoặc bồi thường thiệt hại nào về việc mất mát hay hư hỏng đối với dữ liệu được lưu trữ trên server.',
-  '2. Người sử dụng có trách nhiệm thực hiện việc duy trì và bảo quản dữ liệu trên server.',
-  '3. Người sử dụng phải tự chịu trách nhiệm và đảm bảo với chúng tôi trong việc sử dụng Website của mình trên server vào những mục đích hợp pháp. Đặc biệt trong những trường hợp sau:',
-  '3.1. Không dùng server vào bất kỳ mục đích/hình thức nào vi phạm pháp luật Việt Nam, đặc biệt về vấn đề bản quyền phần mềm, ca khúc… Đồng thời có trách nhiệm kiểm soát và ngăn cấm người khác làm điều đó trên Website của mình.',
-  '3.2. Người sử dụng không được gửi, tạo liên kết hoặc trung chuyển cho: (a) dữ liệu mang tính bất hợp pháp, đe dọa, lừa dối, thù hằn, xuyên tạc, nói xấu, tục tĩu, khiêu dâm, xúc phạm, thông tin trộm cắp…; (b) dữ liệu cấu thành hoặc khuyến khích hành vi phạm tội, vi phạm luật sáng chế, nhãn hiệu, quyền thiết kế, bản quyền hay quyền sở hữu trí tuệ của bất kỳ cá nhân nào.',
-  '3.3. Người sử dụng không được gửi các hình thức bulk email mang mục đích phá hoại từ server hay mạng của chúng tôi và không khuyến khích bất kỳ website nào đặt trên server sử dụng bulk email.',
-  '3.4. Người sử dụng không sử dụng các chương trình có khả năng làm tắc nghẽn hoặc đình trệ hệ thống, như gây cạn kiệt tài nguyên hệ thống, làm quá tải bộ vi xử lý và bộ nhớ.',
-  '4. Người sử dụng giữ an toàn các thông tin nhận biết, mật khẩu và thông tin mật khác liên quan đến tài khoản, đồng thời lập tức thông báo cho chúng tôi khi phát hiện truy cập trái phép hoặc sơ hở bảo mật.',
-  '5. Người sử dụng tuân thủ các thủ tục mà chúng tôi đưa ra và không dùng server vào những mục đích có thể gây ảnh hưởng đến các khách hàng khác.',
-  '6. Bất kỳ việc truy cập đến những mạng khác được liên kết với mạng của chúng tôi đều phải tuân theo các quy định tương ứng của các mạng đó.',
-  '7. Trong khi chúng tôi nỗ lực dùng các biện pháp có thể nhằm bảo đảm tính toàn vẹn dữ liệu và an toàn cho server, chúng tôi không bảo đảm trong trường hợp server bị phá hoại bởi hacker hay lỗi phần cứng do nhà sản xuất và không chịu trách nhiệm đối với các trường hợp mất mát dữ liệu.',
-  '8. Nếu vi phạm việc thanh toán chi phí hoặc các quy định nêu trên, chúng tôi có thể tạm ngưng dịch vụ và/hoặc ngay lập tức kết thúc hợp đồng mà không thông báo trước.',
-  '9. Chúng tôi không hoàn trả bất kỳ khoản tiền nào do việc ngừng dịch vụ vì lý do vi phạm từ phía người sử dụng ở các mục đã nêu trên.',
-  '10. Chúng tôi có quyền loại bỏ tài khoản mà không thông báo trước nếu người sử dụng vi phạm các mục nêu trên.',
-  '11. Chúng tôi không hoàn lại tiền vì bất cứ lý do gì trừ trường hợp chúng tôi không tiếp tục cung cấp dịch vụ.',
+type Clause = {
+  text: string
+  level: 0 | 1 | 2
+}
+
+const CLAUSES: Clause[] = [
+  {
+    level: 0,
+    text: '1. Sau khi chúng tôi đã cung cấp cho người sử dụng các thông tin của domain và hosting (username, password) thì người sử dụng phải thay đổi ngay lập tức thông tin mới nhận thành thông tin của người sử dụng. Sau khi người sử dụng đã thay đổi thông tin, chúng tôi sẽ không chịu trách nhiệm trong trường hợp người sử dụng để lộ thông tin username và password quản lý do vô tình hay cố ý (trong trường hợp người sử dụng bị mất thông tin username và password thì báo sớm cho chúng tôi biết để chúng tôi có thể lấy lại giúp người sử dụng). Nếu người sử dụng bán lại domain, hosting này cho người khác, người sử dụng phải thông báo và được sự đồng ý của chúng tôi trước khi tiến hành.',
+  },
+  {
+    level: 0,
+    text: '2. Chúng tôi không chịu trách nhiệm và không bảo đảm về tính chính xác của những thông tin từ bất kỳ ai gửi đến server và cũng không chịu bất cứ trách nhiệm pháp lý hoặc bồi thường thiệt hại nào về việc mất mát hay hư hỏng đối với dữ liệu được lưu trữ trên server.',
+  },
+  {
+    level: 0,
+    text: '3. Người sử dụng có trách nhiệm thực hiện việc duy trì và bảo quản dữ liệu trên server.',
+  },
+  {
+    level: 0,
+    text: '4. Người sử dụng phải tự chịu trách nhiệm và đảm bảo với chúng tôi trong việc sử dụng website của mình trên server vào những mục đích hợp pháp. Đặc biệt trong những trường hợp sau:',
+  },
+  {
+    level: 1,
+    text: '4.1. Không dùng server vào bất kỳ mục đích/hình thức nào vi phạm pháp luật Việt Nam, đặc biệt về vấn đề bản quyền phần mềm, ca khúc… Đồng thời có trách nhiệm kiểm soát và ngăn cấm người khác làm điều đó trên website của mình.',
+  },
+  {
+    level: 1,
+    text: '4.2. Người sử dụng không được gửi, tạo liên kết hoặc trung chuyển cho:',
+  },
+  {
+    level: 2,
+    text: '4.2.1. Bất kỳ loại dữ liệu nào mang tính bất hợp pháp, đe dọa, lừa dối, thù hằn, xuyên tạc, nói xấu, tục tĩu, khiêu dâm, xúc phạm… hay các hình thức bị ngăn cấm khác dưới bất kỳ cách thức nào.',
+  },
+  {
+    level: 2,
+    text: '4.2.2. Bất kỳ loại dữ liệu nào cấu thành hoặc khuyến khích các hình thức phạm tội; hoặc các dữ liệu mang tính vi phạm luật sáng chế, nhãn hiệu, quyền thiết kế, bản quyền hay bất kỳ quyền sở hữu trí tuệ hoặc quyền hạn nào của bất kỳ cá nhân nào.',
+  },
+  {
+    level: 1,
+    text: '4.3. Người sử dụng không được gửi các hình thức spam email mang mục đích phá hoại từ server hay mạng của chúng tôi và không được khuyến khích một site nào đó đặt trên server sử dụng spam email. Nếu Hoster.vn phát hiện người sử dụng spam mail thì lập tức ngừng dịch vụ không cần thông báo trước và không hoàn phí. Nếu người sử dụng muốn mở lại dịch vụ thì phải đóng phí phạt tùy theo mức độ.',
+  },
+  {
+    level: 1,
+    text: '4.4. Người sử dụng không sử dụng các chương trình có khả năng làm tắc nghẽn hoặc đình trệ hệ thống, như gây cạn kiệt tài nguyên hệ thống, làm quá tải bộ vi xử lý và bộ nhớ.',
+  },
+  {
+    level: 1,
+    text: '4.5. Bất kỳ file nào lưu trên server đều có thể được tương tác thông qua một siêu liên kết (hyperlink) từ một trang nào đó trên site của bạn.',
+  },
+  {
+    level: 1,
+    text: '4.6. Các bạn không được cài đặt forum, chat rooms, HiveMail, game rooms, MUDs, IRC Bots, online gambling, casino programs, Internet lotteries và các chương trình khác sử dụng nhiều tài nguyên server. Việc này nhằm tránh gây quá tải cho server, làm ảnh hưởng hoặc thiệt hại đến các khách hàng khác của chúng tôi. Trường hợp đặc biệt, khách hàng cần sử dụng các chương trình nói trên phải thông báo và được sự đồng ý của Hoster.vn trước khi tiến hành cài đặt.',
+  },
+  {
+    level: 0,
+    text: '5. Chúng tôi có quyền loại bỏ account mà chúng tôi cho là không phù hợp ở site của bạn mà không thông báo trước. Chúng tôi không chấp nhận các phần mềm mà bạn không chứng minh được bản quyền thuộc về mình, các phần mềm hướng dẫn bẻ khóa, các thông tin xấu hay các loại nhạc (MP3…) không chứng minh được bản quyền của người đưa lên.',
+  },
+  {
+    level: 0,
+    text: '6. Người sử dụng tuân thủ các thủ tục mà chúng tôi đưa ra và không được dùng server vào những mục đích có thể gây ảnh hưởng đến các khách hàng khác của chúng tôi.',
+  },
+  {
+    level: 0,
+    text: '7. Người sử dụng phải đảm bảo đối với tất cả các email được gửi đi phải phù hợp với các luật có thể áp dụng (bao gồm luật bảo vệ thông tin) và dưới các hình thức an toàn.',
+  },
+  {
+    level: 0,
+    text: '8. Bất kỳ việc truy cập đến những mạng khác được liên kết với mạng chúng tôi đều phải tuân theo các luật tương ứng của các mạng đó.',
+  },
+  {
+    level: 0,
+    text: '9. Trong khi chúng tôi dùng các biện pháp có thể và nỗ lực nhằm bảo đảm sự toàn vẹn và an toàn cho server, chúng tôi không đảm bảo trong trường hợp server bị phá hoại từ những người dùng bất hợp pháp hay các hacker và cũng không chịu trách nhiệm đối với các trường hợp mất mát, lầm địa chỉ hoặc các trường hợp lỗi về email khác.',
+  },
+  {
+    level: 0,
+    text: '10. Nếu bạn vi phạm trong việc thanh toán chi phí, vi phạm các quy định nêu trên, chúng tôi có thể tạm ngưng các dịch vụ và/hoặc ngay lập tức kết thúc hợp đồng mà không thông báo trước.',
+  },
+  {
+    level: 0,
+    text: '11. Chúng tôi sẽ không hoàn trả lại bất kỳ khoản tiền nào do việc ngừng dịch vụ vì lý do vi phạm từ phía người sử dụng ở các mục đã nêu trên trừ khi chúng tôi không tiếp tục cung cấp dịch vụ.',
+  },
+  {
+    level: 0,
+    text: '12. Chúng tôi sẽ không hoàn trả lại phí khi người sử dụng muốn ngưng cung cấp dịch vụ vì bất cứ lý do nào.',
+  },
 ]
 
 export default function QuyDinhSuDungPage() {
@@ -50,28 +120,26 @@ export default function QuyDinhSuDungPage() {
             Quy định sử dụng dịch vụ
           </h1>
           <p className="mt-4 text-[16.5px] leading-relaxed text-[#475467] text-pretty md:text-[18px]">
-            Các điều khoản và nguyên tắc áp dụng cho toàn bộ khách hàng sử dụng dịch vụ của Hoster
-            Việt Nam.
+            Những quy định cần biết khi sử dụng dịch vụ tên miền và hosting tại Hoster Việt Nam.
           </p>
         </div>
 
         <div className="mt-12 rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
-          <div className="space-y-5 text-justify text-[16px] leading-relaxed text-[#344054]">
-            {CLAUSES.map((clause) => {
-              const isSub = /^3\.\d+\./.test(clause)
-              return (
-                <p
-                  key={clause.slice(0, 12)}
-                  className={
-                    isSub
-                      ? 'ml-1 border-l-2 border-[#fde8c5] pl-5 text-[15.5px] text-[#475467] text-pretty'
+          <div className="space-y-5 text-justify text-[15.5px] leading-relaxed text-[#344054]">
+            {CLAUSES.map((clause) => (
+              <p
+                key={clause.text.slice(0, 14)}
+                className={
+                  clause.level === 2
+                    ? 'ml-6 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
+                    : clause.level === 1
+                      ? 'ml-1 border-l-2 border-[#fde8c5] pl-5 text-[15px] text-[#475467] text-pretty'
                       : 'font-semibold text-[#1f2430] text-pretty'
-                  }
-                >
-                  {clause}
-                </p>
-              )
-            })}
+                }
+              >
+                {clause.text}
+              </p>
+            ))}
           </div>
         </div>
       </div>

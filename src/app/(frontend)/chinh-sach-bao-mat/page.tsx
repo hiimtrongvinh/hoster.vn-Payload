@@ -117,6 +117,22 @@ export default function ChinhSachBaoMatPage() {
 
         <div className="mt-12 rounded-2xl border border-[#e6e9ef] bg-white p-7 shadow-sm md:p-10">
           <div className="space-y-8 text-justify text-[15.5px] leading-relaxed text-[#344054]">
+            <div className="space-y-3 border-b border-[#f2f4f7] pb-6 text-[#344054]">
+              <p className="text-pretty">
+                <b className="text-[#1f2430]">Hoster Việt Nam</b> luôn tôn trọng sự riêng tư của
+                khách hàng và cam kết bảo vệ những thông tin cá nhân của bạn. Trong tài liệu này,
+                khái niệm “thông tin cá nhân” được hiểu bao gồm tên, địa chỉ, địa chỉ email, số
+                điện thoại hay bất kỳ thông tin cá nhân nào khác mà bạn cung cấp, hoặc bất kỳ thông
+                tin nào về bạn được thu thập theo luật định hiện hành. Mong rằng tài liệu sẽ giúp
+                bạn hiểu rõ những thông tin cá nhân nào mà chúng tôi sẽ thu thập, cũng như cách
+                chúng tôi sử dụng những thông tin này sau đó.
+              </p>
+              <p className="text-pretty">
+                Khi bạn truy cập và sử dụng trang web (bao gồm cả việc đăng ký dịch vụ trực tuyến),
+                chúng tôi hiểu rằng bạn hoàn toàn đồng ý với những điều khoản của chính sách này.
+              </p>
+            </div>
+
             {SECTIONS.map((sec) => (
               <div key={sec.title}>
                 <h2 className="text-left text-[18.5px] font-bold text-[#1f2430]">{sec.title}</h2>
