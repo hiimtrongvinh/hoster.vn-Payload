@@ -56,5 +56,10 @@ export const redirects: NextConfig['redirects'] = async () => {
       destination: '/chinh-sach-bao-mat',
       permanent: true,
     },
+    {
+      source: '/chinh-sach-va-quy-dinh-chung',
+      destination: '/chinh-sach-su-dung',
+      permanent: true,
+    },
   ]
 }

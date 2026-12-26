@@ -77,6 +77,9 @@ export function Footer() {
             <Link href="/cam-ket" className="font-semibold text-[#d97706] hover:underline">
               Cam kết chất lượng
             </Link>
+            <Link href="/chinh-sach-su-dung" className="font-semibold text-[#d97706] hover:underline">
+              Chính sách sử dụng
+            </Link>
             <Link href="/quy-dinh-su-dung" className="font-semibold text-[#d97706] hover:underline">
               Quy định sử dụng
             </Link>
